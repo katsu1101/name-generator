@@ -1,0 +1,31 @@
+[
+  {
+    "regionId": "jp",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "姓 ＋ 名（通常表記）",
+        "template": "{family} {given}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      },
+      {
+        "id": "childhood_name_only",
+        "label": "幼名パーツ（childhood_name）",
+        "template": "{childhood_name}",
+        "formType": "childhood"
+      }
+    ]
+  }
+]
