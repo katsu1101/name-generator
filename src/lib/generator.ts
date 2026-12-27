@@ -15,6 +15,9 @@ import {
 } from "@/types/nameData";
 
 export const REGIONS: RegionMeta[] = regionsData as RegionMeta[];
+
+/** 階層を指定しない（基本データだけで生成する）ことを表す classId */
+export const NO_CLASS_ID = "none";
 export const PATTERNS: RegionPatternGroup[] = patternsData as RegionPatternGroup[];
 
 export function getClassesForRegion(regionId: string): RegionClassData[] {
@@ -133,7 +136,7 @@ export function generateNamesFromSpec(params: {
 
     const classData = regionEntry.classes[classId];
     const baseData = regionEntry.base;
-    if (!classData) return [];
+    if (!classData && classId !== NO_CLASS_ID) return [];
 
     const patternGroup = PATTERNS.find((p) => p.regionId === regionId);
     const pattern =
@@ -149,7 +152,7 @@ export function generateNamesFromSpec(params: {
 
     const buildPools = (key: "family" | "given", targetGender: Gender | "any") => {
         const classPool = filterByCriteria(
-            classData.parts[key] ?? [],
+            classData?.parts[key] ?? [],
             targetGender,
             era
         );

@@ -3,6 +3,7 @@
 import { useState, useMemo } from "react";
 import {
     REGIONS,
+    NO_CLASS_ID,
     getClassesForRegion,
     generateNamesFromSpec,
 } from "@/lib/generator";
@@ -14,9 +15,7 @@ import {
 export function useNameGenerator() {
     const [regionId, setRegionId] = useState<string>(REGIONS[0]?.id ?? "jp");
     const classes = useMemo(() => getClassesForRegion(regionId), [regionId]);
-    const [classId, setClassId] = useState<string>(
-        REGIONS[0]?.default_class_id ?? ""
-    );
+    const [classId, setClassId] = useState<string>(NO_CLASS_ID);
 
     const [gender, setGender] = useState<Gender | "any">("female");
     const [era, setEra] = useState<string>("any");
@@ -25,15 +24,7 @@ export function useNameGenerator() {
 
     const handleRegionChange = (nextRegion: string) => {
         setRegionId(nextRegion);
-        const nextClasses = getClassesForRegion(nextRegion);
-        const preferredClassId = REGIONS.find(
-            (r) => r.id === nextRegion
-        )?.default_class_id;
-        setClassId(
-            nextClasses.find((c) => c.class_id === preferredClassId)?.class_id ??
-                nextClasses[0]?.class_id ??
-                ""
-        );
+        setClassId(NO_CLASS_ID);
     };
 
     const handleGenerate = () => {

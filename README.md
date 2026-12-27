@@ -9,7 +9,7 @@ src/
 ├── types/
 │   └── nameData.ts
 ├── data/
-│   ├── regions.json          地域の一覧（default_class_id で階層の初期値を指定）
+│   ├── regions.json          地域の一覧
 │   ├── region_patterns.json  地域ごとの表示パターン
 │   └── by_region/
 │       ├── index.ts          地域・階層データの一括レジストリ

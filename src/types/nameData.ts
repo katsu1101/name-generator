@@ -39,7 +39,6 @@ export interface RegionMeta {
     id: string;
     name: string;
     description?: string;
-    default_class_id?: string;
 }
 
 export interface RegionPatternItem {
