@@ -1,6 +1,6 @@
 "use client";
 
-import { REGIONS } from "@/lib/generator";
+import { REGIONS, NO_CLASS_ID } from "@/lib/generator";
 import { Gender } from "@/types/nameData";
 import { useNameGenerator } from "@/hooks/useNameGenerator";
 import { NameResultList } from "@/components/NameResultList";
@@ -82,6 +82,7 @@ export default function HomePage() {
                 onChange={(e) => setClassId(e.target.value)}
                 className="select-glass"
               >
+                <option value={NO_CLASS_ID}>階層なし（{NO_CLASS_ID}）</option>
                 {classes.map((c) => (
                   <option key={c.class_id} value={c.class_id}>
                     {c.name_ja}（{c.class_id}）
