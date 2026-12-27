@@ -1,0 +1,1031 @@
+{
+  "region_id": "vn",
+  "class_id": "nobility",
+  "name_ja": "貴族・名門",
+  "parts": {
+    "family": [
+      {
+        "native": "Nguyễn",
+        "katakana": "グエン",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Trần",
+        "katakana": "チャン",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Lê",
+        "katakana": "レ",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Phạm",
+        "katakana": "ファム",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Hoàng",
+        "katakana": "ホアン",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Phan",
+        "katakana": "ファン",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Vũ",
+        "katakana": "ヴー",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Võ",
+        "katakana": "ヴォ",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Đặng",
+        "katakana": "ダン",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Bùi",
+        "katakana": "ブイ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Đỗ",
+        "katakana": "ドー",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Hồ",
+        "katakana": "ホー",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Ngô",
+        "katakana": "ゴー",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Dương",
+        "katakana": "ズオン",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Trương",
+        "katakana": "チュオン",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Trịnh",
+        "katakana": "チン",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Lương",
+        "katakana": "ルオン",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Đào",
+        "katakana": "ダオ",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Đoàn",
+        "katakana": "ドアン",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Đinh",
+        "katakana": "ディン",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Thanh Mai",
+        "katakana": "タイン・マイ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mai",
+            "katakana": "マイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Mai",
+            "katakana": "ベー・マイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ngọc Diệp",
+        "katakana": "ゴック・ディエップ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Diệp",
+            "katakana": "ディエップ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Diệp",
+            "katakana": "ベー・ディエップ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Phương Thảo",
+        "katakana": "フオン・タオ",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Thảo",
+            "katakana": "タオ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Thảo",
+            "katakana": "ベー・タオ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Khánh Huyền",
+        "katakana": "カイン・フエン",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Huyền",
+            "katakana": "フエン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Huyền",
+            "katakana": "ベー・フエン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Minh Thư",
+        "katakana": "ミン・トゥ",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Thư",
+            "katakana": "トゥ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Thư",
+            "katakana": "ベー・トゥ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Anh Thư",
+        "katakana": "アイン・トゥ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Thư",
+            "katakana": "トゥ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Thư",
+            "katakana": "ベー・トゥ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ngọc Trâm",
+        "katakana": "ゴック・チャム",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Trâm",
+            "katakana": "チャム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Trâm",
+            "katakana": "ベー・チャム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Thu Trang",
+        "katakana": "トゥ・チャン",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Trang",
+            "katakana": "チャン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Trang",
+            "katakana": "ベー・チャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hồng Nhung",
+        "katakana": "ホン・ニュン",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nhung",
+            "katakana": "ニュン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Nhung",
+            "katakana": "ベー・ニュン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Thanh Hương",
+        "katakana": "タイン・フオン",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hương",
+            "katakana": "フオン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Hương",
+            "katakana": "ベー・フオン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Lan Anh",
+        "katakana": "ラン・アイン",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Anh",
+            "katakana": "アイン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Anh",
+            "katakana": "ベー・アイン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Mỹ Duyên",
+        "katakana": "ミー・ズエン",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Duyên",
+            "katakana": "ズエン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Duyên",
+            "katakana": "ベー・ズエン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ngọc Lan",
+        "katakana": "ゴック・ラン",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lan",
+            "katakana": "ラン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Lan",
+            "katakana": "ベー・ラン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Phương Chi",
+        "katakana": "フオン・チー",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Chi",
+            "katakana": "チー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Chi",
+            "katakana": "ベー・チー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Khánh Ly",
+        "katakana": "カイン・リー",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ly",
+            "katakana": "リー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Ly",
+            "katakana": "ベー・リー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Diệu Hương",
+        "katakana": "ディエウ・フオン",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hương",
+            "katakana": "フオン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Hương",
+            "katakana": "ベー・フオン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Quốc Anh",
+        "katakana": "クオック・アイン",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Anh",
+            "katakana": "アイン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Anh",
+            "katakana": "ベー・アイン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Minh Tuấn",
+        "katakana": "ミン・トゥアン",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tuấn",
+            "katakana": "トゥアン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Tuấn",
+            "katakana": "ベー・トゥアン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hoàng Anh",
+        "katakana": "ホアン・アイン",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Anh",
+            "katakana": "アイン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Anh",
+            "katakana": "ベー・アイン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Đức Minh",
+        "katakana": "ドゥック・ミン",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Minh",
+            "katakana": "ミン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Minh",
+            "katakana": "ベー・ミン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tuấn Minh",
+        "katakana": "トゥアン・ミン",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Minh",
+            "katakana": "ミン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Minh",
+            "katakana": "ベー・ミン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Quang Minh",
+        "katakana": "クアン・ミン",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Minh",
+            "katakana": "ミン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Minh",
+            "katakana": "ベー・ミン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gia Huy",
+        "katakana": "ザー・フイ",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Huy",
+            "katakana": "フイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Huy",
+            "katakana": "ベー・フイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Minh Khang",
+        "katakana": "ミン・カン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Khang",
+            "katakana": "カン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Khang",
+            "katakana": "ベー・カン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Phúc Lâm",
+        "katakana": "フック・ラム",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lâm",
+            "katakana": "ラム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Lâm",
+            "katakana": "ベー・ラム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hoàng Long",
+        "katakana": "ホアン・ロン",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Long",
+            "katakana": "ロン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Long",
+            "katakana": "ベー・ロン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Quốc Khánh",
+        "katakana": "クオック・カイン",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Khánh",
+            "katakana": "カイン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Khánh",
+            "katakana": "ベー・カイン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Anh Đức",
+        "katakana": "アイン・ドゥック",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Đức",
+            "katakana": "ドゥック",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Đức",
+            "katakana": "ベー・ドゥック",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Minh Hoàng",
+        "katakana": "ミン・ホアン",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hoàng",
+            "katakana": "ホアン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Hoàng",
+            "katakana": "ベー・ホアン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tuấn Khang",
+        "katakana": "トゥアン・カン",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Khang",
+            "katakana": "カン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Khang",
+            "katakana": "ベー・カン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gia Hưng",
+        "katakana": "ザー・フン",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hưng",
+            "katakana": "フン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Hưng",
+            "katakana": "ベー・フン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Đức Huy",
+        "katakana": "ドゥック・フイ",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Huy",
+            "katakana": "フイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "bé Huy",
+            "katakana": "ベー・フイ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

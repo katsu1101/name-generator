@@ -1,0 +1,1031 @@
+{
+  "region_id": "th",
+  "class_id": "nobility",
+  "name_ja": "貴族",
+  "parts": {
+    "family": [
+      {
+        "native": "ณอยุธยา",
+        "katakana": "ナアユタヤー",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ณสงขลา",
+        "katakana": "ナソンクラー",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ณนคร",
+        "katakana": "ナナコーン",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ศรีธวัช",
+        "katakana": "シータワット",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "สิงหเสนี",
+        "katakana": "シンハセーニー",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "อภัยวงศ์",
+        "katakana": "アパイウォン",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "พหลพลพยุหเสนา",
+        "katakana": "パホンポンパユハセーナー",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ธนะรัชต์",
+        "katakana": "タナラット",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "กิตติขจร",
+        "katakana": "キッティカジョーン",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "จารุเสถียร",
+        "katakana": "ジャールサティアン",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ศรานุชิต",
+        "katakana": "サラーヌチット",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "วณิชยฐากูร",
+        "katakana": "ワニチャヤタークーン",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "บุรีรัมย์",
+        "katakana": "ブリーラム",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "สุจริตกุล",
+        "katakana": "スジャリットクン",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "เทพหัสดิน",
+        "katakana": "テーパハッサディン",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ไกรฤกษ์",
+        "katakana": "クライルック",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ณรงค์เดช",
+        "katakana": "ナロンデート",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "พิชเยนทรโยธิน",
+        "katakana": "ピチャイェーントラヨーティン",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "เสนาณรงค์",
+        "katakana": "セーナーナロン",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "วงศ์สุวรรณ",
+        "katakana": "ウォンスワン",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "ละออ",
+        "katakana": "ラオー",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ออ",
+            "katakana": "オー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ออ",
+            "katakana": "オー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อรุณี",
+        "katakana": "アルニー",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "รุณ",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "รุณ",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "วาณี",
+        "katakana": "ワーニー",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ณี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ณี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ศรีสุดา",
+        "katakana": "シースダー",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "สุดา",
+            "katakana": "スダー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "สุดา",
+            "katakana": "スダー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "พูนศุข",
+        "katakana": "プーンスック",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ศุข",
+            "katakana": "スック",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ศุข",
+            "katakana": "スック",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "จารุวรรณ",
+        "katakana": "ジャルワン",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "จารุ",
+            "katakana": "ジャル",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "จารุ",
+            "katakana": "ジャル",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "นวลจันทร์",
+        "katakana": "ヌアンジャン",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "นวล",
+            "katakana": "ヌアン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "นวล",
+            "katakana": "ヌアン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ประไพ",
+        "katakana": "プラパイ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ไพ",
+            "katakana": "パイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ไพ",
+            "katakana": "パイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สอางค์",
+        "katakana": "サアーン",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "อางค์",
+            "katakana": "アーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "อางค์",
+            "katakana": "アーン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "เยาวลักษณ์",
+        "katakana": "ヤオワラック",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "เยาว์",
+            "katakana": "ヤオ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "เยาว์",
+            "katakana": "ヤオ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "วิไล",
+        "katakana": "ウィライ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ไล",
+            "katakana": "ライ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ไล",
+            "katakana": "ライ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อัมพร",
+        "katakana": "アムポーン",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "พร",
+            "katakana": "ポーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "พร",
+            "katakana": "ポーン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สุดารัตน์",
+        "katakana": "スダーラット",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "สุดา",
+            "katakana": "スダー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "สุดา",
+            "katakana": "スダー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "พรรณี",
+        "katakana": "パンニー",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ณี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ณี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "รัชนี",
+        "katakana": "ラチャニー",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "นี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "นี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "กมลา",
+        "katakana": "ガマラー",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ลา",
+            "katakana": "ラー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ลา",
+            "katakana": "ラー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ปรีดี",
+        "katakana": "プリーディー",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ปรี",
+            "katakana": "プリー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ปรี",
+            "katakana": "プリー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "เสนีย์",
+        "katakana": "セーニー",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "นี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "นี",
+            "katakana": "ニー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "คึกฤทธิ์",
+        "katakana": "クックリット",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ฤทธิ์",
+            "katakana": "リット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ฤทธิ์",
+            "katakana": "リット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ธานินทร์",
+        "katakana": "ターニン",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "นิน",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "นิน",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สัญญา",
+        "katakana": "サンヤา",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ญา",
+            "katakana": "ヤー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ญา",
+            "katakana": "ヤー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อานันท์",
+        "katakana": "アーナン",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "นันท์",
+            "katakana": "ナン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "นันท์",
+            "katakana": "ナン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ชวน",
+        "katakana": "チュアン",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "วน",
+            "katakana": "ワン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "วน",
+            "katakana": "ワン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บรรหาร",
+        "katakana": "バンハーン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "หาร",
+            "katakana": "ハーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "หาร",
+            "katakana": "ハーン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ชวลิต",
+        "katakana": "チャワリット",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ลิต",
+            "katakana": "リット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ลิต",
+            "katakana": "リット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สุรยุทธ์",
+        "katakana": "スラユット",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ยุทธ์",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ยุทธ์",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อภิสิทธิ์",
+        "katakana": "アピシット",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "สิทธิ์",
+            "katakana": "シット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "สิทธิ์",
+            "katakana": "シット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ประยุทธ์",
+        "katakana": "プラユット",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ยุทธ์",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ยุทธ์",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อนุทิน",
+        "katakana": "アヌティン",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ทิน",
+            "katakana": "ティン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ทิน",
+            "katakana": "ティン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "เศรษฐา",
+        "katakana": "セーター",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ษฐา",
+            "katakana": "サター",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ษฐา",
+            "katakana": "サター",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "พิธา",
+        "katakana": "ピター",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ธา",
+            "katakana": "ター",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ธา",
+            "katakana": "ター",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ธนาธร",
+        "katakana": "タナートーン",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ธร",
+            "katakana": "トーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ธร",
+            "katakana": "トーン",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

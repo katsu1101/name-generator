@@ -38,5 +38,40 @@
     "id": "in",
     "name": "インド",
     "description": "インドの名前"
+  },
+  {
+    "id": "ru",
+    "name": "ロシア",
+    "description": "ロシアの名前"
+  },
+  {
+    "id": "nordic",
+    "name": "北欧",
+    "description": "北欧の名前"
+  },
+  {
+    "id": "ie",
+    "name": "アイルランド",
+    "description": "アイルランドの名前"
+  },
+  {
+    "id": "es",
+    "name": "スペイン",
+    "description": "スペインの名前"
+  },
+  {
+    "id": "vn",
+    "name": "ベトナム",
+    "description": "ベトナムの名前"
+  },
+  {
+    "id": "id",
+    "name": "インドネシア",
+    "description": "インドネシアの名前"
+  },
+  {
+    "id": "th",
+    "name": "タイ",
+    "description": "タイの名前"
   }
 ]

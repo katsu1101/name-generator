@@ -1,0 +1,1031 @@
+{
+  "region_id": "th",
+  "class_id": "farmer",
+  "name_ja": "農民",
+  "parts": {
+    "family": [
+      {
+        "native": "นาดี",
+        "katakana": "ナーディー",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ทุ่งทอง",
+        "katakana": "トゥントーン",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ข้าวหอม",
+        "katakana": "カオホーム",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ดินดี",
+        "katakana": "ディンディー",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "น้ำดี",
+        "katakana": "ナームディー",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ฝนดี",
+        "katakana": "フォンディー",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "แดดดี",
+        "katakana": "デートディー",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ลมดี",
+        "katakana": "ロムディー",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ป่าดี",
+        "katakana": "パーディー",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "เขาใหญ่",
+        "katakana": "カオヤイ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "หนองบัว",
+        "katakana": "ノーンブア",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "บึงกาฬ",
+        "katakana": "ブンカーン",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "โคกสูง",
+        "katakana": "コークスーン",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "บ้านนา",
+        "katakana": "バーンナー",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ท่าข้าว",
+        "katakana": "ターカオ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "คลองสาน",
+        "katakana": "クローンサーン",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "สวนผัก",
+        "katakana": "スワンパック",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ไร่ทอง",
+        "katakana": "ライトーン",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "นาทอง",
+        "katakana": "ナートーン",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "ทุ่งนา",
+        "katakana": "トゥンナー",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "ข้าว",
+        "katakana": "カオ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ข้าว",
+            "katakana": "カオ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ข้าว",
+            "katakana": "カオ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "น้ำ",
+        "katakana": "ナーム",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "น้ำ",
+            "katakana": "ナーム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "น้ำ",
+            "katakana": "ナーム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ฝน",
+        "katakana": "フォン",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ฝน",
+            "katakana": "フォン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ฝน",
+            "katakana": "フォン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ดาว",
+        "katakana": "ダオ",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ดาว",
+            "katakana": "ダオ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ดาว",
+            "katakana": "ダオ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "เดือน",
+        "katakana": "ドゥアン",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "เดือน",
+            "katakana": "ドゥアン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "เดือน",
+            "katakana": "ドゥアン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ตะวัน",
+        "katakana": "タワン",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "วัน",
+            "katakana": "ワン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "วัน",
+            "katakana": "ワン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บัว",
+        "katakana": "ブア",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "บัว",
+            "katakana": "ブア",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "บัว",
+            "katakana": "ブア",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "พิกุล",
+        "katakana": "ピクン",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "กุล",
+            "katakana": "クン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "กุล",
+            "katakana": "クン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "จำปี",
+        "katakana": "ジャンピー",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ปี",
+            "katakana": "ピー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ปี",
+            "katakana": "ピー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "จำปา",
+        "katakana": "ジャンパー",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ปา",
+            "katakana": "パー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ปา",
+            "katakana": "パー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สายหยุด",
+        "katakana": "サイユット",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "หยุด",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "หยุด",
+            "katakana": "ユット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ราตรี",
+        "katakana": "ラートリー",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ตรี",
+            "katakana": "トリー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ตรี",
+            "katakana": "トリー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "อรุณ",
+        "katakana": "アルン",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "รุณ",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "รุณ",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "สายรุ้ง",
+        "katakana": "サイルン",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "รุ้ง",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "รุ้ง",
+            "katakana": "ルン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "น้ำผึ้ง",
+        "katakana": "ナームプン",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ผึ้ง",
+            "katakana": "プン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ผึ้ง",
+            "katakana": "プン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "น้ำอ้อย",
+        "katakana": "ナームオーイ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "อ้อย",
+            "katakana": "オーイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "อ้อย",
+            "katakana": "オーイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญมา",
+        "katakana": "ブンマー",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "มา",
+            "katakana": "マー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "มา",
+            "katakana": "マー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญส่ง",
+        "katakana": "ブンソン",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ส่ง",
+            "katakana": "ソン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ส่ง",
+            "katakana": "ソン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญช่วย",
+        "katakana": "ブンチュアイ",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ช่วย",
+            "katakana": "チュアイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ช่วย",
+            "katakana": "チュアイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญรอด",
+        "katakana": "ブンロート",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "รอด",
+            "katakana": "ロート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "รอด",
+            "katakana": "ロート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญเลิศ",
+        "katakana": "ブンレート",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "เลิศ",
+            "katakana": "レート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "เลิศ",
+            "katakana": "レート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญธรรม",
+        "katakana": "ブンタム",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ธรรม",
+            "katakana": "タム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ธรรม",
+            "katakana": "タム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญยืน",
+        "katakana": "ブンユーン",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ยืน",
+            "katakana": "ユーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ยืน",
+            "katakana": "ユーン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญทิ้ง",
+        "katakana": "ブンティン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ทิ้ง",
+            "katakana": "ティン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ทิ้ง",
+            "katakana": "ティン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญเกิด",
+        "katakana": "ブンクート",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "เกิด",
+            "katakana": "クート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "เกิด",
+            "katakana": "クート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญปลูก",
+        "katakana": "ブンプラーク",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ปลูก",
+            "katakana": "プラーク",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ปลูก",
+            "katakana": "プラーク",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญชู",
+        "katakana": "ブンチュー",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ชู",
+            "katakana": "チュー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ชู",
+            "katakana": "チュー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญสิน",
+        "katakana": "ブンシン",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "สิน",
+            "katakana": "シン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "สิน",
+            "katakana": "シン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญกอง",
+        "katakana": "ブンコーン",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "กอง",
+            "katakana": "コーン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "กอง",
+            "katakana": "コーン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญลือ",
+        "katakana": "ブンルー",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ลือ",
+            "katakana": "ルー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ลือ",
+            "katakana": "ルー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญเสริม",
+        "katakana": "ブンサーム",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "เสริม",
+            "katakana": "サーム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "เสริม",
+            "katakana": "サーム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "บุญเพ็ง",
+        "katakana": "ブンペン",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ペン",
+            "katakana": "ペン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ペン",
+            "katakana": "ペン",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}
