@@ -24,8 +24,9 @@ export function useNameGenerator() {
     const handleRegionChange = (nextRegion: string) => {
         setRegionId(nextRegion);
         const nextClasses = getClassesForRegion(nextRegion);
+        const preferredClassId = nextRegion === "jp" ? "nobility" : "townsfolk";
         setClassId(
-            nextClasses.find((c) => c.class_id === "nobility")?.class_id ??
+            nextClasses.find((c) => c.class_id === preferredClassId)?.class_id ??
                 nextClasses[0]?.class_id ??
                 ""
         );

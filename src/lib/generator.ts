@@ -10,12 +10,12 @@ import jpPeasant from "@/data/by_region/jp/peasant.json";
 import jpSlave from "@/data/by_region/jp/slave.json";
 
 import enUsBase from "@/data/by_region/en_us/_base.json";
-import enUsRoyalty from "@/data/by_region/en_us/royalty.json";
-import enUsNobility from "@/data/by_region/en_us/nobility.json";
-import enUsKnight from "@/data/by_region/en_us/knight.json";
-import enUsTownsperson from "@/data/by_region/en_us/townsperson.json";
-import enUsPeasant from "@/data/by_region/en_us/peasant.json";
-import enUsSlave from "@/data/by_region/en_us/slave.json";
+import enUsMagnate from "@/data/by_region/en_us/magnate.json";
+import enUsElite from "@/data/by_region/en_us/elite.json";
+import enUsPioneer from "@/data/by_region/en_us/pioneer.json";
+import enUsTownsfolk from "@/data/by_region/en_us/townsfolk.json";
+import enUsFarmer from "@/data/by_region/en_us/farmer.json";
+import enUsLaborer from "@/data/by_region/en_us/laborer.json";
 
 import {
     Gender,
@@ -53,12 +53,12 @@ const REGION_MAP: Record<
     en_us: {
         base: enUsBase as RegionBaseData,
         classes: {
-            royalty: enUsRoyalty as RegionClassData,
-            nobility: enUsNobility as RegionClassData,
-            knight: enUsKnight as RegionClassData,
-            townsperson: enUsTownsperson as RegionClassData,
-            peasant: enUsPeasant as RegionClassData,
-            slave: enUsSlave as RegionClassData,
+            magnate: enUsMagnate as RegionClassData,
+            elite: enUsElite as RegionClassData,
+            pioneer: enUsPioneer as RegionClassData,
+            townsfolk: enUsTownsfolk as RegionClassData,
+            farmer: enUsFarmer as RegionClassData,
+            laborer: enUsLaborer as RegionClassData,
         },
     },
 };
