@@ -14,7 +14,9 @@ import {
 export function useNameGenerator() {
     const [regionId, setRegionId] = useState<string>(REGIONS[0]?.id ?? "jp");
     const classes = useMemo(() => getClassesForRegion(regionId), [regionId]);
-    const [classId, setClassId] = useState<string>("nobility");
+    const [classId, setClassId] = useState<string>(
+        REGIONS[0]?.default_class_id ?? ""
+    );
 
     const [gender, setGender] = useState<Gender | "any">("female");
     const [era, setEra] = useState<string>("any");
@@ -24,7 +26,9 @@ export function useNameGenerator() {
     const handleRegionChange = (nextRegion: string) => {
         setRegionId(nextRegion);
         const nextClasses = getClassesForRegion(nextRegion);
-        const preferredClassId = nextRegion === "jp" ? "nobility" : "townsfolk";
+        const preferredClassId = REGIONS.find(
+            (r) => r.id === nextRegion
+        )?.default_class_id;
         setClassId(
             nextClasses.find((c) => c.class_id === preferredClassId)?.class_id ??
                 nextClasses[0]?.class_id ??
