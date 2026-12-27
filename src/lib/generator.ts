@@ -171,8 +171,13 @@ export function generateNamesFromSpec(params: {
 
     const formType = pattern.formType ?? "formal";
     const results: GeneratedNameResult[] = [];
+    const generatedNames = new Set<string>();
+    const maxAttempts = Math.max(count * 50, 100);
+    let attempts = 0;
 
-    for (let i = 0; i < count; i++) {
+    while (results.length < count && attempts < maxAttempts) {
+        attempts += 1;
+
         let familyPart: NamePart | null = null;
         let givenPart: NamePart | null = null;
 
@@ -222,7 +227,8 @@ export function generateNamesFromSpec(params: {
             .replace(/\s+/g, " ")
             .trim();
 
-        if (native) {
+        if (native && !generatedNames.has(native)) {
+            generatedNames.add(native);
             results.push({
                 native,
                 katakana,
