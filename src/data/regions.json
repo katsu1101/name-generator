@@ -2,6 +2,13 @@
   {
     "id": "jp",
     "name": "日本",
-    "description": "日本の名前"
+    "description": "日本の名前",
+    "default_class_id": "nobility"
+  },
+  {
+    "id": "en_us",
+    "name": "アメリカ英語",
+    "description": "アメリカ英語の名前",
+    "default_class_id": "townsfolk"
   }
 ]

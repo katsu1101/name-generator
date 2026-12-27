@@ -1,1 +1,1274 @@
-[]
+{
+  "region_id": "jp",
+  "class_id": "peasant",
+  "name_ja": "農民・百姓",
+  "parts": {
+    "family": [
+      {
+        "native": "森下",
+        "katakana": "モリシタ",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "沼田",
+        "katakana": "ヌマタ",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "野田",
+        "katakana": "ノダ",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "竹田",
+        "katakana": "タケダ",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "梅田",
+        "katakana": "ウメダ",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "桜田",
+        "katakana": "サクラダ",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "柳田",
+        "katakana": "ヤナギダ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "杉田",
+        "katakana": "スギタ",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "楠田",
+        "katakana": "クスダ",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "柿田",
+        "katakana": "カキタ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "栗田",
+        "katakana": "クリタ",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "桃田",
+        "katakana": "モモタ",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "梨田",
+        "katakana": "ナシタ",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "麦田",
+        "katakana": "ムギタ",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "稲田",
+        "katakana": "イナダ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑中",
+        "katakana": "ハタナカ",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "村田",
+        "katakana": "ムラタ",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "里見",
+        "katakana": "サトミ",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "里中",
+        "katakana": "サトナカ",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "谷田",
+        "katakana": "タニダ",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "沢田",
+        "katakana": "サワダ",
+        "weight": 0.8,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "沢村",
+        "katakana": "サワムラ",
+        "weight": 0.79,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "泉田",
+        "katakana": "イズミダ",
+        "weight": 0.78,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "田辺",
+        "katakana": "タナベ",
+        "weight": 0.77,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "田島",
+        "katakana": "タジマ",
+        "weight": 0.76,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "田原",
+        "katakana": "タハラ",
+        "weight": 0.75,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "田代",
+        "katakana": "タシロ",
+        "weight": 0.74,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "田畑",
+        "katakana": "タバタ",
+        "weight": 0.73,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑山",
+        "katakana": "ハタヤマ",
+        "weight": 0.72,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑田",
+        "katakana": "ハタダ",
+        "weight": 0.71,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑岡",
+        "katakana": "ハタオカ",
+        "weight": 0.7,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑野",
+        "katakana": "ハタノ",
+        "weight": 0.69,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "畑村",
+        "katakana": "ハタムラ",
+        "weight": 0.68,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "梅",
+        "katakana": "ウメ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ウメ",
+            "katakana": "ウメ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "うめちゃん",
+            "katakana": "ウメチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "菊",
+        "katakana": "キク",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "キク",
+            "katakana": "キク",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "きくちゃん",
+            "katakana": "キクチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "松",
+        "katakana": "マツ",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "マツ",
+            "katakana": "マツ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "まつちゃん",
+            "katakana": "マツチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "竹",
+        "katakana": "タケ",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "タケ",
+            "katakana": "タケ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "たけちゃん",
+            "katakana": "タケチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "雪",
+        "katakana": "ユキ",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ユキ",
+            "katakana": "ユキ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ゆきちゃん",
+            "katakana": "ユキチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "月",
+        "katakana": "ツキ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ツキ",
+            "katakana": "ツキ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "つきちゃん",
+            "katakana": "ツキチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "星",
+        "katakana": "ホシ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ホシ",
+            "katakana": "ホシ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ほしちゃん",
+            "katakana": "ホシチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "霞",
+        "katakana": "カスミ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "カスミ",
+            "katakana": "カスミ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "かすみちゃん",
+            "katakana": "カスミチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "雫",
+        "katakana": "シズク",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "シズク",
+            "katakana": "シズク",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "しずくちゃん",
+            "katakana": "シズクチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "綾",
+        "katakana": "アヤ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "アヤ",
+            "katakana": "アヤ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "あやちゃん",
+            "katakana": "アヤチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "栞",
+        "katakana": "シオリ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "シオリ",
+            "katakana": "シオリ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "しおりちゃん",
+            "katakana": "シオリチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "遥",
+        "katakana": "ハルカ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ハルカ",
+            "katakana": "ハルカ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "はるかちゃん",
+            "katakana": "ハルカチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "静",
+        "katakana": "シズカ",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "シズカ",
+            "katakana": "シズカ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "しずかちゃん",
+            "katakana": "シズカチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "朝",
+        "katakana": "アサ",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "アサ",
+            "katakana": "アサ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "あさちゃん",
+            "katakana": "アサチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "夕",
+        "katakana": "ユウ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ユウ",
+            "katakana": "ユウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ゆうちゃん",
+            "katakana": "ユウチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "千代",
+        "katakana": "チヨ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "チヨ",
+            "katakana": "チヨ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ちよちゃん",
+            "katakana": "チヨチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "鶴",
+        "katakana": "ツル",
+        "weight": 0.84,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ツル",
+            "katakana": "ツル",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "つるちゃん",
+            "katakana": "ツルチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "亀",
+        "katakana": "カメ",
+        "weight": 0.83,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "カメ",
+            "katakana": "カメ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "かめちゃん",
+            "katakana": "カメチャン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "一郎",
+        "katakana": "イチロウ",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "イチロウ",
+            "katakana": "イチロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "いちろうくん",
+            "katakana": "イチロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "二郎",
+        "katakana": "ジロウ",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ジロウ",
+            "katakana": "ジロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "じろうくん",
+            "katakana": "ジロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "三郎",
+        "katakana": "サブロウ",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "サブロウ",
+            "katakana": "サブロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "さぶろうくん",
+            "katakana": "サブロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "四郎",
+        "katakana": "シロウ",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "シロウ",
+            "katakana": "シロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "しろうくん",
+            "katakana": "シロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "五郎",
+        "katakana": "ゴロウ",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゴロウ",
+            "katakana": "ゴロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ごろうくん",
+            "katakana": "ゴロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "六郎",
+        "katakana": "ロクロウ",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ロクロウ",
+            "katakana": "ロクロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ろくろうくん",
+            "katakana": "ロクロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "七郎",
+        "katakana": "シチロウ",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "シチロウ",
+            "katakana": "シチロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "しちろうくん",
+            "katakana": "シチロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "八郎",
+        "katakana": "ハチロウ",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ハチロウ",
+            "katakana": "ハチロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "はちろうくん",
+            "katakana": "ハチロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "九郎",
+        "katakana": "クロウ",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "クロウ",
+            "katakana": "クロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "くろうくん",
+            "katakana": "クロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "十郎",
+        "katakana": "ジュウロウ",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ジュウロウ",
+            "katakana": "ジュウロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "じゅうろうくん",
+            "katakana": "ジュウロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "太郎",
+        "katakana": "タロウ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "タロウ",
+            "katakana": "タロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "たろうくん",
+            "katakana": "タロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "次郎",
+        "katakana": "ジロウ",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ジロウ",
+            "katakana": "ジロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "じろうくん",
+            "katakana": "ジロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "治郎",
+        "katakana": "ジロウ",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ジロウ",
+            "katakana": "ジロウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "じろうくん",
+            "katakana": "ジロウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "源太",
+        "katakana": "ゲンタ",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゲンタ",
+            "katakana": "ゲンタ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "げんたくん",
+            "katakana": "ゲンタクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "源次",
+        "katakana": "ゲンジ",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゲンジ",
+            "katakana": "ゲンジ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "げんじくん",
+            "katakana": "ゲンジクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "源三",
+        "katakana": "ゲンゾウ",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゲンゾウ",
+            "katakana": "ゲンゾウ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "げんぞうくん",
+            "katakana": "ゲンゾウクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "源四",
+        "katakana": "ゲンシ",
+        "weight": 0.84,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゲンシ",
+            "katakana": "ゲンシ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "げんしくん",
+            "katakana": "ゲンシクン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "源五",
+        "katakana": "ゲンゴ",
+        "weight": 0.83,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ゲンゴ",
+            "katakana": "ゲンゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "げんごくん",
+            "katakana": "ゲンゴクン",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}
