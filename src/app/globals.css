@@ -117,7 +117,7 @@
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23d4af37' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 14px center;
-  padding: 12px 40px 12px 16px;
+  padding: 9px 36px 9px 14px;
   font-size: 15px;
   color: #f1eefc;
   cursor: pointer;
@@ -261,5 +261,13 @@ input[type="range"].range-gold::-moz-range-thumb {
   .btn-generate::after,
   .result-card {
     transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .select-glass {
+    font-size: 14px;
+    padding: 8px 30px 8px 12px;
+    background-position: right 10px center;
   }
 }

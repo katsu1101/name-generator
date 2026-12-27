@@ -6,7 +6,7 @@ import { useNameGenerator } from "@/hooks/useNameGenerator";
 import { NameResultList } from "@/components/NameResultList";
 
 const labelClassName =
-  "mb-2 flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90";
+  "mb-1.5 flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90";
 
 function LabelDot() {
   return (
@@ -35,26 +35,23 @@ export default function HomePage() {
   } = useNameGenerator();
 
   return (
-    <main className="flex min-h-screen justify-center px-4 py-10 sm:py-14">
-      <div className="w-full max-w-3xl">
-        <header className="mb-8 text-center">
-          <p className="mb-3 text-[11px] font-semibold tracking-[0.45em] text-amber-200/70">
+    <main className="flex min-h-screen justify-center px-3 py-4 sm:px-4 sm:py-6">
+      <div className="w-full max-w-4xl">
+        <header className="mb-4 text-center">
+          <p className="mb-2 text-[10px] font-semibold tracking-[0.45em] text-amber-200/70">
             NAME GENERATOR
           </p>
-          <h1 className="font-serif-jp text-gold-gradient text-3xl font-bold tracking-[0.08em] sm:text-4xl">
+          <h1 className="font-serif-jp text-gold-gradient text-xl font-bold tracking-[0.05em] whitespace-nowrap sm:text-[32px] sm:tracking-[0.08em]">
             階層・時代別 名前ジェネレーター
           </h1>
-          <p className="mt-3 text-sm text-slate-300/85">
-            地域・身分・時代を指定して、名前と幼名をひと組で生成します
-          </p>
-          <div className="ornament-divider mx-auto mt-6 max-w-md" aria-hidden="true">
+          <div className="ornament-divider mx-auto mt-3 max-w-md" aria-hidden="true">
             <span className="ornament-diamond" />
           </div>
         </header>
 
-        <div className="glass-panel rounded-[28px] p-6 sm:p-9">
+        <div className="glass-panel rounded-[24px] p-4 sm:p-6">
           {/* 条件指定エリア */}
-          <section className="mb-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
+          <section className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
             <div>
               <label htmlFor="region" className={labelClassName}>
                 <LabelDot />
@@ -129,50 +126,43 @@ export default function HomePage() {
             </div>
           </section>
 
-          {/* 生成件数 */}
-          <section className="glass-inset mb-7 rounded-2xl px-5 py-4">
-            <div className="mb-1 flex items-center justify-between">
+          {/* 生成件数と生成ボタン */}
+          <section className="grid grid-cols-[1fr_auto] items-stretch gap-3 sm:grid-cols-[1fr_240px]">
+            <div className="glass-inset flex items-center gap-2 rounded-2xl px-3 py-2 sm:gap-4 sm:px-4">
               <label
                 htmlFor="count"
-                className="flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90"
+                className="flex flex-none items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90"
               >
                 <LabelDot />
-                生成件数
+                <span className="hidden sm:inline">生成件数</span>
+                <span className="sm:hidden">件数</span>
               </label>
-              <span className="font-serif-jp text-lg font-bold text-amber-300">
+              <input
+                id="count"
+                type="range"
+                min="1"
+                max="30"
+                value={count}
+                onChange={(e) => setCount(Number(e.target.value))}
+                className="range-gold min-w-0 flex-1"
+              />
+              <span className="font-serif-jp flex-none text-lg font-bold text-amber-300">
                 {count}
                 <span className="ml-1 text-xs font-normal text-slate-400">件</span>
               </span>
             </div>
-            <input
-              id="count"
-              type="range"
-              min="1"
-              max="30"
-              value={count}
-              onChange={(e) => setCount(Number(e.target.value))}
-              className="range-gold"
-            />
-            <div className="flex justify-between text-[11px] text-slate-500">
-              <span>1件</span>
-              <span>30件</span>
-            </div>
-          </section>
 
-          <button
-            type="button"
-            onClick={handleGenerate}
-            className="btn-generate font-serif-jp w-full cursor-pointer rounded-2xl px-4 py-4 text-lg font-bold tracking-[0.25em] text-[#241a02]"
-          >
-            名前を生成する
-          </button>
+            <button
+              type="button"
+              onClick={handleGenerate}
+              className="btn-generate font-serif-jp cursor-pointer rounded-2xl px-3 py-3 text-[13px] sm:px-4 sm:text-base font-bold tracking-[0.18em] sm:text-base sm:tracking-[0.25em] text-[#241a02]"
+            >
+              名前を生成する
+            </button>
+          </section>
 
           <NameResultList results={results} />
         </div>
-
-        <footer className="mt-8 text-center text-[11px] tracking-[0.25em] text-slate-500">
-          階層・時代別 名前ジェネレーター
-        </footer>
       </div>
     </main>
   );
