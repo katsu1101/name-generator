@@ -1,0 +1,1031 @@
+{
+  "region_id": "id",
+  "class_id": "nobility",
+  "name_ja": "貴族・名門",
+  "parts": {
+    "family": [
+      {
+        "native": "Prawirodirjo",
+        "katakana": "プラウィロディルジョ",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Kusumodiningrat",
+        "katakana": "クスモディニングラット",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Suryodiningrat",
+        "katakana": "スルヨディニングラット",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Hadiningrat",
+        "katakana": "ハディニングラット",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Joyodiningrat",
+        "katakana": "ジョヨディニングラット",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Mangunkusumo",
+        "katakana": "マングンクスモ",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Djojohadikusumo",
+        "katakana": "ジョジョハディクスモ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Notodiningrat",
+        "katakana": "ノトディニングラット",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Prodjodiningrat",
+        "katakana": "プロジョディニングラット",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Sastrodiningrat",
+        "katakana": "サストロディニングラット",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Tjokrodiningrat",
+        "katakana": "チョクロディニングラット",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Kromodiningrat",
+        "katakana": "クロモディニングラット",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Danudiningrat",
+        "katakana": "ダヌディニングラット",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Wiryodiningrat",
+        "katakana": "ウィルヨディニングラット",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Soemodiningrat",
+        "katakana": "スモディニングラット",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Kartodiningrat",
+        "katakana": "カルトディニングラット",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Prawirodiningrat",
+        "katakana": "プラウィロディニングラット",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Adiningrat",
+        "katakana": "アディニングラット",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Hadisuryo",
+        "katakana": "ハディスルヨ",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Wiryawan",
+        "katakana": "ウィルヤワン",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Kartini",
+        "katakana": "カルティニ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tini",
+            "katakana": "ティニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tini",
+            "katakana": "ティニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kusumawardhani",
+        "katakana": "クスマワルダニ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Dhani",
+            "katakana": "ダニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Dhani",
+            "katakana": "ダニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Retnowati",
+        "katakana": "レトノワティ",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Wati",
+            "katakana": "ワティ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Wati",
+            "katakana": "ワティ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sriwulan",
+        "katakana": "スリウラン",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Wulan",
+            "katakana": "ウラン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Wulan",
+            "katakana": "ウラン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Endang",
+        "katakana": "エンダン",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ndang",
+            "katakana": "ンダン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ndang",
+            "katakana": "ンダン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sulastri",
+        "katakana": "スラストリ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lastri",
+            "katakana": "ラストリ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lastri",
+            "katakana": "ラストリ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hartini",
+        "katakana": "ハルティニ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tini",
+            "katakana": "ティニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tini",
+            "katakana": "ティニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Mulyani",
+        "katakana": "ムルヤニ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yani",
+            "katakana": "ヤニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yani",
+            "katakana": "ヤニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rahmawati",
+        "katakana": "ラフマワティ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Wati",
+            "katakana": "ワティ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Wati",
+            "katakana": "ワティ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Widyastuti",
+        "katakana": "ウィディアストゥティ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tuti",
+            "katakana": "トゥティ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tuti",
+            "katakana": "トゥティ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kusumaningrum",
+        "katakana": "クスマニングルム",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Puspitaningrum",
+        "katakana": "プスピタニングルム",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Larasningrum",
+        "katakana": "ララスニングルム",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Anindaningrum",
+        "katakana": "アニンダニングルム",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sekarningrum",
+        "katakana": "セカルニングルム",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Retnoningrum",
+        "katakana": "レトノニングルム",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ning",
+            "katakana": "ニン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Soetomo",
+        "katakana": "ストモ",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tomo",
+            "katakana": "トモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tomo",
+            "katakana": "トモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Wahidin",
+        "katakana": "ワヒディン",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Din",
+            "katakana": "ディン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Din",
+            "katakana": "ディン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tjokroaminoto",
+        "katakana": "チョクロアミノト",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tjokro",
+            "katakana": "チョクロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tjokro",
+            "katakana": "チョクロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kartodirdjo",
+        "katakana": "カルトディルジョ",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Dirjo",
+            "katakana": "ディルジョ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Dirjo",
+            "katakana": "ディルジョ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Mangunkusumo",
+        "katakana": "マングンクスモ",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Kusumo",
+            "katakana": "クスモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Kusumo",
+            "katakana": "クスモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Djojohadikusumo",
+        "katakana": "ジョジョハディクスモ",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Kusumo",
+            "katakana": "クスモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Kusumo",
+            "katakana": "クスモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Soedjatmoko",
+        "katakana": "スジャトモコ",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Moko",
+            "katakana": "モコ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Moko",
+            "katakana": "モコ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Prawiro",
+        "katakana": "プラウィロ",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Wiro",
+            "katakana": "ウィロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Wiro",
+            "katakana": "ウィロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kusumo",
+        "katakana": "クスモ",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Sumo",
+            "katakana": "スモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Sumo",
+            "katakana": "スモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Wiryo",
+        "katakana": "ウィルヨ",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Suryo",
+        "katakana": "スルヨ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hadi",
+        "katakana": "ハディ",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Di",
+            "katakana": "ディ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Di",
+            "katakana": "ディ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Joyo",
+        "katakana": "ジョヨ",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yo",
+            "katakana": "ヨ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Danu",
+        "katakana": "ダヌ",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nu",
+            "katakana": "ヌ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nu",
+            "katakana": "ヌ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kromo",
+        "katakana": "クロモ",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mo",
+            "katakana": "モ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mo",
+            "katakana": "モ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sastro",
+        "katakana": "サストロ",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tro",
+            "katakana": "トロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tro",
+            "katakana": "トロ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

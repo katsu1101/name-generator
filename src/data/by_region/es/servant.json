@@ -1,0 +1,1031 @@
+{
+  "region_id": "es",
+  "class_id": "servant",
+  "name_ja": "使用人",
+  "parts": {
+    "family": [
+      {
+        "native": "Criado",
+        "katakana": "クリアード",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Lacayo",
+        "katakana": "ラカジョ",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Mayordomo",
+        "katakana": "マジョルドーモ",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Portero",
+        "katakana": "ポルテーロ",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Cochero",
+        "katakana": "コチェーロ",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Mozo",
+        "katakana": "モーソ",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Paje",
+        "katakana": "パーヘ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Doncel",
+        "katakana": "ドンセール",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Escudero",
+        "katakana": "エスクデーロ",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Aya",
+        "katakana": "アージャ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Doncella",
+        "katakana": "ドンセージャ",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Camarera",
+        "katakana": "カマレーラ",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Cocinero",
+        "katakana": "コシネーロ",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Repostero",
+        "katakana": "レポステーロ",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Despensero",
+        "katakana": "デスペンセーロ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Caballerizo",
+        "katakana": "カバジェリーソ",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Palafrenero",
+        "katakana": "パラフレネーロ",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Halconero",
+        "katakana": "アルコネーロ",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Montero",
+        "katakana": "モンテーロ",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Guardés",
+        "katakana": "グアルデース",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "María",
+        "katakana": "マリア",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mari",
+            "katakana": "マリ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mari",
+            "katakana": "マリ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Josefa",
+        "katakana": "ホセーファ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Pepa",
+            "katakana": "ペパ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Pepa",
+            "katakana": "ペパ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Carmen",
+        "katakana": "カルメン",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Carmela",
+            "katakana": "カルメラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Carmela",
+            "katakana": "カルメラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Dolores",
+        "katakana": "ドローレス",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lola",
+            "katakana": "ロラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lola",
+            "katakana": "ロラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Antonia",
+        "katakana": "アントニア",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Toñi",
+            "katakana": "トーニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Toñi",
+            "katakana": "トーニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Manuela",
+        "katakana": "マヌエラ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Manolita",
+            "katakana": "マノリータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Manolita",
+            "katakana": "マノリータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Francisca",
+        "katakana": "フランシスカ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Paquita",
+            "katakana": "パキータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Paquita",
+            "katakana": "パキータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rosa",
+        "katakana": "ロサ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Rosita",
+            "katakana": "ロシータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Rosita",
+            "katakana": "ロシータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Teresa",
+        "katakana": "テレサ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tere",
+            "katakana": "テレ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tere",
+            "katakana": "テレ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Petra",
+        "katakana": "ペトラ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Petrita",
+            "katakana": "ペトリータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Petrita",
+            "katakana": "ペトリータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Juana",
+        "katakana": "フアナ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Juanita",
+            "katakana": "フアニータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Juanita",
+            "katakana": "フアニータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tomasa",
+        "katakana": "トマサ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tomasita",
+            "katakana": "トマシータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tomasita",
+            "katakana": "トマシータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Vicenta",
+        "katakana": "ビセンタ",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Vicen",
+            "katakana": "ビセン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Vicen",
+            "katakana": "ビセン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gregoria",
+        "katakana": "グレゴーリア",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Goya",
+            "katakana": "ゴジャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Goya",
+            "katakana": "ゴジャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Prudencia",
+        "katakana": "プルデンシア",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Pruden",
+            "katakana": "プルデン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Pruden",
+            "katakana": "プルデン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Felisa",
+        "katakana": "フェリーサ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Feli",
+            "katakana": "フェリ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Feli",
+            "katakana": "フェリ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "José",
+        "katakana": "ホセ",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Pepe",
+            "katakana": "ペペ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Pepe",
+            "katakana": "ペペ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Antonio",
+        "katakana": "アントニオ",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Toni",
+            "katakana": "トニ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Toni",
+            "katakana": "トニ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Manuel",
+        "katakana": "マヌエル",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Manolo",
+            "katakana": "マノロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Manolo",
+            "katakana": "マノロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Francisco",
+        "katakana": "フランシスコ",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Paco",
+            "katakana": "パコ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Paco",
+            "katakana": "パコ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Juan",
+        "katakana": "フアン",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Juanito",
+            "katakana": "フアニート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Juanito",
+            "katakana": "フアニート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Pedro",
+        "katakana": "ペドロ",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Perico",
+            "katakana": "ペリコ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Perico",
+            "katakana": "ペリコ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Miguel",
+        "katakana": "ミゲル",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Miguelito",
+            "katakana": "ミゲリート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Miguelito",
+            "katakana": "ミゲリート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rafael",
+        "katakana": "ラファエル",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Rafa",
+            "katakana": "ラファ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Rafa",
+            "katakana": "ラファ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ángel",
+        "katakana": "アンヘル",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Angelito",
+            "katakana": "アンヘリート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Angelito",
+            "katakana": "アンヘリート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Jesús",
+        "katakana": "ヘスース",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Chus",
+            "katakana": "チュス",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Chus",
+            "katakana": "チュス",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Vicente",
+        "katakana": "ビセンテ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Vicen",
+            "katakana": "ビセン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Vicen",
+            "katakana": "ビセン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ramón",
+        "katakana": "ラモン",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ramoncito",
+            "katakana": "ラモンシート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ramoncito",
+            "katakana": "ラモンシート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gregorio",
+        "katakana": "グレゴーリオ",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Goyo",
+            "katakana": "ゴジョ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Goyo",
+            "katakana": "ゴジョ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tomás",
+        "katakana": "トマース",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tomasito",
+            "katakana": "トマシート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tomasito",
+            "katakana": "トマシート",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Eusebio",
+        "katakana": "エウセービオ",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Euse",
+            "katakana": "エウセ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Euse",
+            "katakana": "エウセ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Blas",
+        "katakana": "ブラス",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Blasito",
+            "katakana": "ブラシート",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Blasito",
+            "katakana": "ブラシート",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

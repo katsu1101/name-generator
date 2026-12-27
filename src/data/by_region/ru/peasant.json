@@ -1,0 +1,1031 @@
+{
+  "region_id": "ru",
+  "class_id": "peasant",
+  "name_ja": "農民",
+  "parts": {
+    "family": [
+      {
+        "native": "Иванов",
+        "katakana": "イワノフ",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Петров",
+        "katakana": "ペトロフ",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Сидоров",
+        "katakana": "シードロフ",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Кузнецов",
+        "katakana": "クズネツォフ",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Попов",
+        "katakana": "ポポフ",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Васильев",
+        "katakana": "ワシリエフ",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Соколов",
+        "katakana": "ソコロフ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Михайлов",
+        "katakana": "ミハイロフ",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Новиков",
+        "katakana": "ノビコフ",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Фёдоров",
+        "katakana": "フョードロフ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Морозов",
+        "katakana": "モロゾフ",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Волков",
+        "katakana": "ボルコフ",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Лебедев",
+        "katakana": "レベデフ",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Семёнов",
+        "katakana": "セミョーノフ",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Егоров",
+        "katakana": "エゴロフ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Павлов",
+        "katakana": "パブロフ",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Козлов",
+        "katakana": "コズロフ",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Степанов",
+        "katakana": "ステパノフ",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Николаев",
+        "katakana": "ニコラエフ",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Орлов",
+        "katakana": "オルロフ",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Агафья",
+        "katakana": "アガーフィヤ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Гаша",
+            "katakana": "ガーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Гаша",
+            "katakana": "ガーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Матрёна",
+        "katakana": "マトリョーナ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Мотя",
+            "katakana": "モーチャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Мотя",
+            "katakana": "モーチャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Прасковья",
+        "katakana": "プラスコビヤ",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Параша",
+            "katakana": "パラーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Параша",
+            "katakana": "パラーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Фёкла",
+        "katakana": "フョークラ",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Фёклуша",
+            "katakana": "フョークルシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Фёклуша",
+            "katakana": "フョークルシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ульяна",
+        "katakana": "ウリヤーナ",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Уля",
+            "katakana": "ウーリャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Уля",
+            "katakana": "ウーリャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Василиса",
+        "katakana": "ワシリーサ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Вася",
+            "katakana": "ワーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Вася",
+            "katakana": "ワーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Марфа",
+        "katakana": "マルファ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Марфуша",
+            "katakana": "マルフーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Марфуша",
+            "katakana": "マルフーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Евдокия",
+        "katakana": "エブドキヤ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Дуня",
+            "katakana": "ドゥーニャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Дуня",
+            "katakana": "ドゥーニャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Пелагея",
+        "katakana": "ペラゲーヤ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Поля",
+            "katakana": "ポーリャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Поля",
+            "katakana": "ポーリャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Аксинья",
+        "katakana": "アクシーニヤ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ксюша",
+            "katakana": "クシューシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ксюша",
+            "katakana": "クシューシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Дарья",
+        "katakana": "ダリヤ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Даша",
+            "katakana": "ダーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Даша",
+            "katakana": "ダーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Анна",
+        "katakana": "アンナ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Аня",
+            "katakana": "アーニャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Аня",
+            "katakana": "アーニャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Мария",
+        "katakana": "マリヤ",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Маша",
+            "katakana": "マーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Маша",
+            "katakana": "マーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Наталья",
+        "katakana": "ナタリヤ",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Наташа",
+            "katakana": "ナターシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Наташа",
+            "katakana": "ナターシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Татьяна",
+        "katakana": "タチヤーナ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Таня",
+            "katakana": "ターニャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Таня",
+            "katakana": "ターニャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ольга",
+        "katakana": "オリガ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Оля",
+            "katakana": "オーリャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Оля",
+            "katakana": "オーリャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ефим",
+        "katakana": "エフィーム",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Фима",
+            "katakana": "フィーマ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Фима",
+            "katakana": "フィーマ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Прохор",
+        "katakana": "プローホル",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Проша",
+            "katakana": "プローシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Проша",
+            "katakana": "プローシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Сидор",
+        "katakana": "シードル",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Сидорка",
+            "katakana": "シードルカ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Сидорка",
+            "katakana": "シードルカ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Фрол",
+        "katakana": "フロル",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Фролка",
+            "katakana": "フロルカ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Фролка",
+            "katakana": "フロルカ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ермолай",
+        "katakana": "エルモライ",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ермола",
+            "katakana": "エルモーラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ермола",
+            "katakana": "エルモーラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Назар",
+        "katakana": "ナザール",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Назарка",
+            "katakana": "ナザールカ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Назарка",
+            "katakana": "ナザールカ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Тихон",
+        "katakana": "チーホン",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Тиша",
+            "katakana": "チーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Тиша",
+            "katakana": "チーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Трифон",
+        "katakana": "トリーフォン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Триша",
+            "katakana": "トリーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Триша",
+            "katakana": "トリーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Иван",
+        "katakana": "イワン",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ваня",
+            "katakana": "ワーニャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ваня",
+            "katakana": "ワーニャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Пётр",
+        "katakana": "ピョートル",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Петя",
+            "katakana": "ペーチャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Петя",
+            "katakana": "ペーチャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Василий",
+        "katakana": "ワシーリイ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Вася",
+            "katakana": "ワーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Вася",
+            "katakana": "ワーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Николай",
+        "katakana": "ニコライ",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Коля",
+            "katakana": "コーリャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Коля",
+            "katakana": "コーリャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Михаил",
+        "katakana": "ミハイル",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Миша",
+            "katakana": "ミーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Миша",
+            "katakana": "ミーシャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Фёдор",
+        "katakana": "フョードル",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Федя",
+            "katakana": "フェージャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Федя",
+            "katakana": "フェージャ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Степан",
+        "katakana": "ステパーン",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Стёпа",
+            "katakana": "スチョーパ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Стёпа",
+            "katakana": "スチョーパ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Григорий",
+        "katakana": "グリゴーリイ",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Гриша",
+            "katakana": "グリーシャ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Гриша",
+            "katakana": "グリーシャ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

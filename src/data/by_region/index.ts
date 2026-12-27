@@ -11,6 +11,13 @@ import { deRegion } from "./de";
 import { itRegion } from "./it";
 import { egRegion } from "./eg";
 import { inRegion } from "./in";
+import { ruRegion } from "./ru";
+import { nordicRegion } from "./nordic";
+import { ieRegion } from "./ie";
+import { esRegion } from "./es";
+import { vnRegion } from "./vn";
+import { idRegion } from "./id";
+import { thRegion } from "./th";
 
 /**
  * 地域・階層データの一括レジストリ。
@@ -31,4 +38,11 @@ export const REGION_MAP: Record<
     it: itRegion,
     eg: egRegion,
     in: inRegion,
+    ru: ruRegion,
+    nordic: nordicRegion,
+    ie: ieRegion,
+    es: esRegion,
+    vn: vnRegion,
+    id: idRegion,
+    th: thRegion,
 };

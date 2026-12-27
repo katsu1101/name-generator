@@ -1,0 +1,979 @@
+{
+  "region_id": "nordic",
+  "class_id": "nobility",
+  "name_ja": "貴族・名門",
+  "parts": {
+    "family": [
+      {
+        "native": "Oxenstierna",
+        "katakana": "オクセンシェーナ",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "DeLaGardie",
+        "katakana": "デ・ラ・ガルディー",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Wrangel",
+        "katakana": "ヴランゲル",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Bonde",
+        "katakana": "ボンデ",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Bielke",
+        "katakana": "ビェルケ",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Sparre",
+        "katakana": "スパッレ",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Posse",
+        "katakana": "ポッセ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Fleming",
+        "katakana": "フレミング",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Horn",
+        "katakana": "ホーン",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Lewenhaupt",
+        "katakana": "レーヴェンハウプト",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Stenbock",
+        "katakana": "ステンボック",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Piper",
+        "katakana": "ピーペル",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Tessin",
+        "katakana": "テッシン",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Höpken",
+        "katakana": "ヘプケン",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Rosen",
+        "katakana": "ローゼン",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Silfversparre",
+        "katakana": "シルヴェルスパッレ",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Adelswärd",
+        "katakana": "アーデルスヴェールド",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Lagerbjelke",
+        "katakana": "ラーゲルビェルケ",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "vonFersen",
+        "katakana": "フォン・フェルセン",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "vonEssen",
+        "katakana": "フォン・エッセン",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Ebba",
+        "katakana": "エッバ",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ebbie",
+            "katakana": "エッビー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ebbie",
+            "katakana": "エッビー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hedvig",
+        "katakana": "ヘードヴィグ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hedda",
+            "katakana": "ヘッダ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Hedda",
+            "katakana": "ヘッダ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Charlotta",
+        "katakana": "シャルロッタ",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lotta",
+            "katakana": "ロッタ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lotta",
+            "katakana": "ロッタ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ulrika",
+        "katakana": "ウルリーカ",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ulla",
+            "katakana": "ウッラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ulla",
+            "katakana": "ウッラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Fredrika",
+        "katakana": "フレドリーカ",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Fredde",
+            "katakana": "フレッデ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Fredde",
+            "katakana": "フレッデ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sofia",
+        "katakana": "ソフィア",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Fia",
+            "katakana": "フィア",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Fia",
+            "katakana": "フィア",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Augusta",
+        "katakana": "アウグスタ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Gusta",
+            "katakana": "グスタ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Gusta",
+            "katakana": "グスタ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Amalia",
+        "katakana": "アマーリア",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Malia",
+            "katakana": "マリア",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Malia",
+            "katakana": "マリア",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Eleonora",
+        "katakana": "エレオノーラ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nora",
+            "katakana": "ノーラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nora",
+            "katakana": "ノーラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Christina",
+        "katakana": "クリスティーナ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Stina",
+            "katakana": "スティーナ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Stina",
+            "katakana": "スティーナ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Margareta",
+        "katakana": "マルガレータ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Greta",
+            "katakana": "グレータ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Greta",
+            "katakana": "グレータ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Beata",
+        "katakana": "ベアータ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Bea",
+            "katakana": "ベア",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Bea",
+            "katakana": "ベア",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Catharina",
+        "katakana": "カタリーナ",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Kajsa",
+            "katakana": "カイサ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Kajsa",
+            "katakana": "カイサ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Lovisa",
+        "katakana": "ロヴィーサ",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lo",
+            "katakana": "ロー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lo",
+            "katakana": "ロー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Aurora",
+        "katakana": "アウローラ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Rora",
+            "katakana": "ローラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Rora",
+            "katakana": "ローラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Vilhelmina",
+        "katakana": "ヴィルヘルミーナ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mina",
+            "katakana": "ミーナ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mina",
+            "katakana": "ミーナ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Axel",
+        "katakana": "アクセル",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Acke",
+            "katakana": "アッケ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Acke",
+            "katakana": "アッケ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Carl",
+        "katakana": "カール",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Kalle",
+            "katakana": "カッレ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Kalle",
+            "katakana": "カッレ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gustaf",
+        "katakana": "グスタフ",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Gurra",
+            "katakana": "グラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Gurra",
+            "katakana": "グラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Fredrik",
+        "katakana": "フレドリック",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Fredde",
+            "katakana": "フレッデ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Fredde",
+            "katakana": "フレッデ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Erik",
+        "katakana": "エリク",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ecke",
+            "katakana": "エッケ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ecke",
+            "katakana": "エッケ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Johan",
+        "katakana": "ヨハン",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Janne",
+            "katakana": "ヤンネ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Janne",
+            "katakana": "ヤンネ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Nils",
+        "katakana": "ニルス",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nisse",
+            "katakana": "ニッセ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nisse",
+            "katakana": "ニッセ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Bengt",
+        "katakana": "ベングト",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Bengan",
+            "katakana": "ベンガン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Bengan",
+            "katakana": "ベンガン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Magnus",
+        "katakana": "マグヌス",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Manne",
+            "katakana": "マンネ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Manne",
+            "katakana": "マンネ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Claes",
+        "katakana": "クラス",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Clabbe",
+            "katakana": "クラッベ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Clabbe",
+            "katakana": "クラッベ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hans",
+        "katakana": "ハンス",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hasse",
+            "katakana": "ハッセ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Hasse",
+            "katakana": "ハッセ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Per",
+        "katakana": "ペール",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Pelle",
+            "katakana": "ペッレ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Pelle",
+            "katakana": "ペッレ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Lars",
+        "katakana": "ラース",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lasse",
+            "katakana": "ラッセ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lasse",
+            "katakana": "ラッセ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Georg",
+        "katakana": "ゲオルグ",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Jörgen",
+            "katakana": "ヨルゲン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Jörgen",
+            "katakana": "ヨルゲン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Arvid",
+        "katakana": "アルヴィド",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Arve",
+            "katakana": "アルヴェ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Arve",
+            "katakana": "アルヴェ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sten",
+        "katakana": "ステーン",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Stene",
+            "katakana": "ステーネ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Stene",
+            "katakana": "ステーネ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

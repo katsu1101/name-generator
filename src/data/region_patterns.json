@@ -188,5 +188,172 @@
         "formType": "childhood"
       }
     ]
+  },
+  {
+    "regionId": "ru",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "nordic",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "ie",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "es",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "vn",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "姓 ＋ 名（通常表記）",
+        "template": "{family} {given}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      },
+      {
+        "id": "childhood_name_only",
+        "label": "幼名パーツ（childhood_name）",
+        "template": "{childhood_name}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "id",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
+  },
+  {
+    "regionId": "th",
+    "patterns": [
+      {
+        "id": "full_formal",
+        "label": "名 ＋ 姓（通常表記）",
+        "template": "{given} {family}",
+        "formType": "formal"
+      },
+      {
+        "id": "given_casual",
+        "label": "名（カジュアル表記）",
+        "template": "{given}",
+        "formType": "casual"
+      },
+      {
+        "id": "given_childhood",
+        "label": "幼名・愛称表記",
+        "template": "{given}",
+        "formType": "childhood"
+      }
+    ]
   }
 ]
