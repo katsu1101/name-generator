@@ -3,5 +3,10 @@
     "id": "jp",
     "name": "日本",
     "description": "日本の名前"
+  },
+  {
+    "id": "en_us",
+    "name": "アメリカ英語",
+    "description": "アメリカ英語の名前"
   }
 ]

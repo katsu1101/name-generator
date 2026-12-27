@@ -2,7 +2,20 @@ import regionsData from "@/data/regions.json";
 import patternsData from "@/data/region_patterns.json";
 
 import jpBase from "@/data/by_region/jp/_base.json";
+import jpRoyalty from "@/data/by_region/jp/royalty.json";
 import jpNobility from "@/data/by_region/jp/nobility.json";
+import jpKnight from "@/data/by_region/jp/knight.json";
+import jpTownsperson from "@/data/by_region/jp/townsperson.json";
+import jpPeasant from "@/data/by_region/jp/peasant.json";
+import jpSlave from "@/data/by_region/jp/slave.json";
+
+import enUsBase from "@/data/by_region/en_us/_base.json";
+import enUsRoyalty from "@/data/by_region/en_us/royalty.json";
+import enUsNobility from "@/data/by_region/en_us/nobility.json";
+import enUsKnight from "@/data/by_region/en_us/knight.json";
+import enUsTownsperson from "@/data/by_region/en_us/townsperson.json";
+import enUsPeasant from "@/data/by_region/en_us/peasant.json";
+import enUsSlave from "@/data/by_region/en_us/slave.json";
 
 import {
     Gender,
@@ -29,7 +42,23 @@ const REGION_MAP: Record<
     jp: {
         base: jpBase as RegionBaseData,
         classes: {
+            royalty: jpRoyalty as RegionClassData,
             nobility: jpNobility as RegionClassData,
+            knight: jpKnight as RegionClassData,
+            townsperson: jpTownsperson as RegionClassData,
+            peasant: jpPeasant as RegionClassData,
+            slave: jpSlave as RegionClassData,
+        },
+    },
+    en_us: {
+        base: enUsBase as RegionBaseData,
+        classes: {
+            royalty: enUsRoyalty as RegionClassData,
+            nobility: enUsNobility as RegionClassData,
+            knight: enUsKnight as RegionClassData,
+            townsperson: enUsTownsperson as RegionClassData,
+            peasant: enUsPeasant as RegionClassData,
+            slave: enUsSlave as RegionClassData,
         },
     },
 };
