@@ -1,21 +1,7 @@
 import regionsData from "@/data/regions.json";
 import patternsData from "@/data/region_patterns.json";
 
-import jpBase from "@/data/by_region/jp/_base.json";
-import jpRoyalty from "@/data/by_region/jp/royalty.json";
-import jpNobility from "@/data/by_region/jp/nobility.json";
-import jpKnight from "@/data/by_region/jp/knight.json";
-import jpTownsperson from "@/data/by_region/jp/townsperson.json";
-import jpPeasant from "@/data/by_region/jp/peasant.json";
-import jpSlave from "@/data/by_region/jp/slave.json";
-
-import enUsBase from "@/data/by_region/en_us/_base.json";
-import enUsMagnate from "@/data/by_region/en_us/magnate.json";
-import enUsElite from "@/data/by_region/en_us/elite.json";
-import enUsPioneer from "@/data/by_region/en_us/pioneer.json";
-import enUsTownsfolk from "@/data/by_region/en_us/townsfolk.json";
-import enUsFarmer from "@/data/by_region/en_us/farmer.json";
-import enUsLaborer from "@/data/by_region/en_us/laborer.json";
+import { REGION_MAP } from "@/data/by_region";
 
 import {
     Gender,
@@ -23,7 +9,6 @@ import {
     NameFormType,
     NamePart,
     NameVariant,
-    RegionBaseData,
     RegionClassData,
     RegionMeta,
     RegionPatternGroup,
@@ -31,37 +16,6 @@ import {
 
 export const REGIONS: RegionMeta[] = regionsData as RegionMeta[];
 export const PATTERNS: RegionPatternGroup[] = patternsData as RegionPatternGroup[];
-
-const REGION_MAP: Record<
-    string,
-    {
-        base: RegionBaseData;
-        classes: Record<string, RegionClassData>;
-    }
-> = {
-    jp: {
-        base: jpBase as RegionBaseData,
-        classes: {
-            royalty: jpRoyalty as RegionClassData,
-            nobility: jpNobility as RegionClassData,
-            knight: jpKnight as RegionClassData,
-            townsperson: jpTownsperson as RegionClassData,
-            peasant: jpPeasant as RegionClassData,
-            slave: jpSlave as RegionClassData,
-        },
-    },
-    en_us: {
-        base: enUsBase as RegionBaseData,
-        classes: {
-            magnate: enUsMagnate as RegionClassData,
-            elite: enUsElite as RegionClassData,
-            pioneer: enUsPioneer as RegionClassData,
-            townsfolk: enUsTownsfolk as RegionClassData,
-            farmer: enUsFarmer as RegionClassData,
-            laborer: enUsLaborer as RegionClassData,
-        },
-    },
-};
 
 export function getClassesForRegion(regionId: string): RegionClassData[] {
     const entry = REGION_MAP[regionId];
