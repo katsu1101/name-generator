@@ -1,0 +1,979 @@
+{
+  "region_id": "fr",
+  "class_id": "knight",
+  "name_ja": "騎士",
+  "parts": {
+    "family": [
+      {
+        "native": "de Guesclin",
+        "katakana": "ド・ゲクラン",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Bayard",
+        "katakana": "ド・バヤール",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Joinville",
+        "katakana": "ド・ジョアンヴィル",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Coucy",
+        "katakana": "ド・クーシー",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Montfort",
+        "katakana": "ド・モンフォール",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Lusignan",
+        "katakana": "ド・リュジニャン",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Dreux",
+        "katakana": "ド・ドルー",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Craon",
+        "katakana": "ド・クラオン",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Harcourt",
+        "katakana": "ド・アルクール",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Tancarville",
+        "katakana": "ド・タンカルヴィル",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Beaumanoir",
+        "katakana": "ド・ボーマノワール",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Charny",
+        "katakana": "ド・シャルニー",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Boucicaut",
+        "katakana": "ド・ブシコー",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Saintré",
+        "katakana": "ド・サントレ",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Lannoy",
+        "katakana": "ド・ラノワ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Créquy",
+        "katakana": "ド・クレキー",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Saveuse",
+        "katakana": "ド・サヴーズ",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "d'Ailly",
+        "katakana": "ダイイー",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Wavrin",
+        "katakana": "ド・ワヴラン",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "de Lalaing",
+        "katakana": "ド・ララン",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Aliénor",
+        "katakana": "アリエノール",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nora",
+            "katakana": "ノラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nora",
+            "katakana": "ノラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Blanche",
+        "katakana": "ブランシュ",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Blanchette",
+            "katakana": "ブランシェット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Blanchette",
+            "katakana": "ブランシェット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Mahaut",
+        "katakana": "マオー",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mahautte",
+            "katakana": "マオット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mahautte",
+            "katakana": "マオット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Béatrice",
+        "katakana": "ベアトリス",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Béa",
+            "katakana": "ベア",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Béa",
+            "katakana": "ベア",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ermengarde",
+        "katakana": "エルマンガルド",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Garde",
+            "katakana": "ガルド",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Garde",
+            "katakana": "ガルド",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Pétronille",
+        "katakana": "ペトロニーユ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nille",
+            "katakana": "ニーユ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nille",
+            "katakana": "ニーユ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Agnès",
+        "katakana": "アニェス",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nénette",
+            "katakana": "ネネット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nénette",
+            "katakana": "ネネット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Isabeau",
+        "katakana": "イザボー",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Isa",
+            "katakana": "イザ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Isa",
+            "katakana": "イザ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Yolande",
+        "katakana": "ヨランド",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yoyo",
+            "katakana": "ヨヨ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yoyo",
+            "katakana": "ヨヨ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Marguerite",
+        "katakana": "マルグリット",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Margot",
+            "katakana": "マルゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Margot",
+            "katakana": "マルゴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Jeanne",
+        "katakana": "ジャンヌ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Jeannette",
+            "katakana": "ジャネット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Jeannette",
+            "katakana": "ジャネット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Catherine",
+        "katakana": "カトリーヌ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Cathy",
+            "katakana": "カティ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Cathy",
+            "katakana": "カティ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Marie",
+        "katakana": "マリー",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mariette",
+            "katakana": "マリエット",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mariette",
+            "katakana": "マリエット",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sibylle",
+        "katakana": "シビーユ",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Bille",
+            "katakana": "ビーユ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Bille",
+            "katakana": "ビーユ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Héloïse",
+        "katakana": "エロイーズ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Loïse",
+            "katakana": "ロイーズ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Loïse",
+            "katakana": "ロイーズ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Constance",
+        "katakana": "コンスタンス",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Connie",
+            "katakana": "コニー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Connie",
+            "katakana": "コニー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Roland",
+        "katakana": "ロラン",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Roro",
+            "katakana": "ロロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Roro",
+            "katakana": "ロロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Olivier",
+        "katakana": "オリヴィエ",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Olive",
+            "katakana": "オリーヴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Olive",
+            "katakana": "オリーヴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Renaud",
+        "katakana": "ルノー",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Nono",
+            "katakana": "ノノ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Nono",
+            "katakana": "ノノ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Godefroy",
+        "katakana": "ゴドフロワ",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Godo",
+            "katakana": "ゴド",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Godo",
+            "katakana": "ゴド",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Baudouin",
+        "katakana": "ボードゥアン",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Douin",
+            "katakana": "ドゥアン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Douin",
+            "katakana": "ドゥアン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tancrède",
+        "katakana": "タンクレード",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Crède",
+            "katakana": "クレード",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Crède",
+            "katakana": "クレード",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Bohémond",
+        "katakana": "ボエモン",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mond",
+            "katakana": "モン",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mond",
+            "katakana": "モン",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Raymond",
+        "katakana": "レーモン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ray",
+            "katakana": "レイ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ray",
+            "katakana": "レイ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Guillaume",
+        "katakana": "ギヨーム",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Gui",
+            "katakana": "ギ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Gui",
+            "katakana": "ギ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Robert",
+        "katakana": "ロベール",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Bob",
+            "katakana": "ボブ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Bob",
+            "katakana": "ボブ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Hugues",
+        "katakana": "ユーグ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Hugo",
+            "katakana": "ユーゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Hugo",
+            "katakana": "ユーゴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Foulques",
+        "katakana": "フルク",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Foufou",
+            "katakana": "フーフー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Foufou",
+            "katakana": "フーフー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Geoffroy",
+        "katakana": "ジョフロワ",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Geoff",
+            "katakana": "ジョフ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Geoff",
+            "katakana": "ジョフ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Enguerrand",
+        "katakana": "アンゲラン",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Gégé",
+            "katakana": "ジェジェ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Gégé",
+            "katakana": "ジェジェ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Jean",
+        "katakana": "ジャン",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Jeannot",
+            "katakana": "ジャノ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Jeannot",
+            "katakana": "ジャノ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Pierre",
+        "katakana": "ピエール",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Pierrot",
+            "katakana": "ピエロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Pierrot",
+            "katakana": "ピエロ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

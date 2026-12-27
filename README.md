@@ -22,15 +22,13 @@ src/
 │       │   ├── townsperson.json
 │       │   ├── peasant.json
 │       │   └── slave.json
-│       └── en_us/
-│           ├── index.ts      アメリカ英語のデータをまとめる
-│           ├── _base.json
-│           ├── magnate.json
-│           ├── elite.json
-│           ├── pioneer.json
-│           ├── townsfolk.json
-│           ├── farmer.json
-│           └── laborer.json
+│       ├── en_us/            アメリカ英語（index.ts + _base.json + 階層6ファイル）
+│       ├── en_gb/            イギリス英語
+│       ├── fr/               フランス
+│       ├── de/               ドイツ
+│       ├── it/               イタリア
+│       ├── eg/               エジプト
+│       └── in/               インド
 └── lib/
     └── generator.ts          一括レジストリ経由でデータ取得
 ```

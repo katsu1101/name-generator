@@ -1,0 +1,979 @@
+{
+  "region_id": "eg",
+  "class_id": "servant",
+  "name_ja": "使用人",
+  "parts": {
+    "family": [
+      {
+        "native": "الصغير",
+        "katakana": "エルサギール",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الأسود",
+        "katakana": "エルアスワド",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الخادم",
+        "katakana": "エルハーディム",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "البواب",
+        "katakana": "エルバッワーブ",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الفراش",
+        "katakana": "エルファッラーシュ",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "السايس",
+        "katakana": "エルサーイス",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الطباخ",
+        "katakana": "エルタッバーフ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الغسال",
+        "katakana": "エルガッサール",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الحمال",
+        "katakana": "エルハンマール",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "السقا",
+        "katakana": "エルサッカー",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الكناسي",
+        "katakana": "エルカナースィー",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "المنادي",
+        "katakana": "エルムナーディー",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الصفار",
+        "katakana": "エルサッファール",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الراعي",
+        "katakana": "エルラーイー",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الغفير",
+        "katakana": "エルガフィール",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الناطور",
+        "katakana": "エルナートゥール",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الخولي",
+        "katakana": "エルホールィー",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "العبد",
+        "katakana": "エルアブド",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "السالم",
+        "katakana": "エルサーレム",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "الناجي",
+        "katakana": "エルナーギー",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "ورد",
+        "katakana": "ワルド",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "وردو",
+            "katakana": "ワルド",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "وردو",
+            "katakana": "ワルド",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "زهراء",
+        "katakana": "ザフラー",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "زهرو",
+            "katakana": "ザフロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "زهرو",
+            "katakana": "ザフロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "نور",
+        "katakana": "ヌール",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "نونو",
+            "katakana": "ノノ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "نونو",
+            "katakana": "ノノ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "شمس",
+        "katakana": "シャムス",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "شمسو",
+            "katakana": "シャムソ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "شمسو",
+            "katakana": "シャムソ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "قمر",
+        "katakana": "カマル",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "قمرو",
+            "katakana": "カマロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "قمرو",
+            "katakana": "カマロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ليل",
+        "katakana": "ライル",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ليلو",
+            "katakana": "リロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ليلو",
+            "katakana": "リロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "صباح",
+        "katakana": "サバーフ",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "صابو",
+            "katakana": "サボ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "صابو",
+            "katakana": "サボ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "رحمة",
+        "katakana": "ラフマ",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "رحمو",
+            "katakana": "ラフモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "رحمو",
+            "katakana": "ラフモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "حليمة",
+        "katakana": "ハリーマ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ليمو",
+            "katakana": "リモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ليمو",
+            "katakana": "リモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "أمينة",
+        "katakana": "アミーナ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "مينو",
+            "katakana": "ミノ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "مينو",
+            "katakana": "ミノ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "سليمة",
+        "katakana": "サリーマ",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ليمو",
+            "katakana": "リモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ليمو",
+            "katakana": "リモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "كريمة",
+        "katakana": "カリーマ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "كيمو",
+            "katakana": "キモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "كيمو",
+            "katakana": "キモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "لطيفة",
+        "katakana": "ラティーファ",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "تيفا",
+            "katakana": "ティーファ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "تيفا",
+            "katakana": "ティーファ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "حنيفة",
+        "katakana": "ハニーファ",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "نيفا",
+            "katakana": "ニーファ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "نيفا",
+            "katakana": "ニーファ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "شريفة",
+        "katakana": "シャリーファ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "شيري",
+            "katakana": "シェリー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "شيري",
+            "katakana": "シェリー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "عزيزة",
+        "katakana": "アズィーザ",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "زيزو",
+            "katakana": "ズィゾ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "زيزو",
+            "katakana": "ズィゾ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "صابر",
+        "katakana": "サーベル",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "صابو",
+            "katakana": "サボ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "صابو",
+            "katakana": "サボ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "شاكر",
+        "katakana": "シャーケル",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "شاكو",
+            "katakana": "シャコ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "شاكو",
+            "katakana": "シャコ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "حامد",
+        "katakana": "ハーメド",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "حمدو",
+            "katakana": "ハムド",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "حمدو",
+            "katakana": "ハムド",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "سالم",
+        "katakana": "サーレム",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "سالو",
+            "katakana": "サロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "سالو",
+            "katakana": "サロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "ناجي",
+        "katakana": "ナーギー",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "ناجو",
+            "katakana": "ナゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "ناجو",
+            "katakana": "ナゴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "فتحي",
+        "katakana": "ファトヒー",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "فتحو",
+            "katakana": "ファトホ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "فتحو",
+            "katakana": "ファトホ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "رجب",
+        "katakana": "ラガブ",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "راجو",
+            "katakana": "ラゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "راجو",
+            "katakana": "ラゴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "شعبان",
+        "katakana": "シャアバーン",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "شعبو",
+            "katakana": "シャアボ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "شعبو",
+            "katakana": "シャアボ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "رمضان",
+        "katakana": "ラマダーン",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "رامو",
+            "katakana": "ラモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "رامو",
+            "katakana": "ラモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "عيد",
+        "katakana": "イード",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "عيدو",
+            "katakana": "イード",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "عيدو",
+            "katakana": "イード",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "فرج",
+        "katakana": "ファラグ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "فراجو",
+            "katakana": "ファラゴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "فراجو",
+            "katakana": "ファラゴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "بكر",
+        "katakana": "バクル",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "بكرو",
+            "katakana": "バクロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "بكرو",
+            "katakana": "バクロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "عثمان",
+        "katakana": "オスマーン",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "عثمو",
+            "katakana": "オスモ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "عثمو",
+            "katakana": "オスモ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "بلال",
+        "katakana": "ビラール",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "بيلو",
+            "katakana": "ビロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "بيلو",
+            "katakana": "ビロ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "زيد",
+        "katakana": "ザイド",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "زيدو",
+            "katakana": "ザイド",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "زيدو",
+            "katakana": "ザイド",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "حارث",
+        "katakana": "ハーリス",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "حارو",
+            "katakana": "ハロ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "حارو",
+            "katakana": "ハロ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}
