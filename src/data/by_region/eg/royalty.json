@@ -5,7 +5,7 @@
   "parts": {
     "family": [
       {
-        "native": "Muhammad Ali",
+        "native": "محمد علي",
         "katakana": "ムハンマドアリー",
         "weight": 1.0,
         "gender": "neutral",
@@ -15,7 +15,7 @@
         ]
       },
       {
-        "native": "Alawiyya",
+        "native": "علوية",
         "katakana": "アラウィーヤ",
         "weight": 0.99,
         "gender": "neutral",
@@ -25,7 +25,7 @@
         ]
       },
       {
-        "native": "Farouk",
+        "native": "فاروق",
         "katakana": "ファールーク",
         "weight": 0.98,
         "gender": "neutral",
@@ -35,7 +35,7 @@
         ]
       },
       {
-        "native": "Fouad",
+        "native": "فؤاد",
         "katakana": "フアード",
         "weight": 0.97,
         "gender": "neutral",
@@ -45,7 +45,7 @@
         ]
       },
       {
-        "native": "Abbas",
+        "native": "عباس",
         "katakana": "アッバース",
         "weight": 0.96,
         "gender": "neutral",
@@ -55,7 +55,7 @@
         ]
       },
       {
-        "native": "Said",
+        "native": "سعيد",
         "katakana": "サイード",
         "weight": 0.95,
         "gender": "neutral",
@@ -65,7 +65,7 @@
         ]
       },
       {
-        "native": "Ismail",
+        "native": "إسماعيل",
         "katakana": "イスマーイール",
         "weight": 0.94,
         "gender": "neutral",
@@ -75,7 +75,7 @@
         ]
       },
       {
-        "native": "Tewfik",
+        "native": "توفيق",
         "katakana": "タウフィーク",
         "weight": 0.93,
         "gender": "neutral",
@@ -85,7 +85,7 @@
         ]
       },
       {
-        "native": "Hussein Kamel",
+        "native": "حسين كامل",
         "katakana": "フセインカーメル",
         "weight": 0.92,
         "gender": "neutral",
@@ -95,7 +95,7 @@
         ]
       },
       {
-        "native": "Ibrahim Pasha",
+        "native": "إبراهيم باشا",
         "katakana": "イブラヒムパシャ",
         "weight": 0.91,
         "gender": "neutral",
@@ -105,7 +105,7 @@
         ]
       },
       {
-        "native": "Abbas Helmy",
+        "native": "عباس حلمي",
         "katakana": "アッバースヒルミー",
         "weight": 0.9,
         "gender": "neutral",
@@ -115,7 +115,7 @@
         ]
       },
       {
-        "native": "El-Alawy",
+        "native": "العلوي",
         "katakana": "エルアラウィー",
         "weight": 0.89,
         "gender": "neutral",
@@ -125,7 +125,7 @@
         ]
       },
       {
-        "native": "El-Khedivy",
+        "native": "الخديوي",
         "katakana": "エルヘディーヴィー",
         "weight": 0.88,
         "gender": "neutral",
@@ -135,7 +135,7 @@
         ]
       },
       {
-        "native": "El-Sultany",
+        "native": "السلطاني",
         "katakana": "エルスルターニー",
         "weight": 0.87,
         "gender": "neutral",
@@ -145,7 +145,7 @@
         ]
       },
       {
-        "native": "El-Maliky",
+        "native": "المالكي",
         "katakana": "エルマリキー",
         "weight": 0.86,
         "gender": "neutral",
@@ -155,7 +155,7 @@
         ]
       },
       {
-        "native": "El-Amiry",
+        "native": "الأميري",
         "katakana": "エルアミーリー",
         "weight": 0.85,
         "gender": "neutral",
@@ -165,7 +165,7 @@
         ]
       },
       {
-        "native": "El-Qasry",
+        "native": "القصري",
         "katakana": "エルカスリー",
         "weight": 0.84,
         "gender": "neutral",
@@ -175,7 +175,7 @@
         ]
       },
       {
-        "native": "El-Taj",
+        "native": "التاج",
         "katakana": "エルタージュ",
         "weight": 0.83,
         "gender": "neutral",
@@ -185,7 +185,7 @@
         ]
       },
       {
-        "native": "El-Arsh",
+        "native": "العرش",
         "katakana": "エルアルシュ",
         "weight": 0.82,
         "gender": "neutral",
@@ -195,7 +195,7 @@
         ]
       },
       {
-        "native": "El-Nil",
+        "native": "النيل",
         "katakana": "エルニール",
         "weight": 0.81,
         "gender": "neutral",
@@ -207,7 +207,7 @@
     ],
     "given": [
       {
-        "native": "Fawzia",
+        "native": "فوزية",
         "katakana": "ファウズィーヤ",
         "weight": 1.0,
         "gender": "female",
@@ -217,21 +217,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Fawzo",
+            "native": "فوزو",
             "katakana": "ファウゾ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Fawzo",
+            "native": "فوزو",
             "katakana": "ファウゾ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Farida",
+        "native": "فريدة",
         "katakana": "ファリーダ",
         "weight": 0.99,
         "gender": "female",
@@ -241,21 +241,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Fifi",
+            "native": "فيفي",
             "katakana": "フィフィ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Fifi",
+            "native": "فيفي",
             "katakana": "フィフィ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Faiza",
+        "native": "فايزة",
         "katakana": "ファーイズァ",
         "weight": 0.98,
         "gender": "female",
@@ -265,21 +265,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Fizo",
+            "native": "فيزو",
             "katakana": "フィゾ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Fizo",
+            "native": "فيزو",
             "katakana": "フィゾ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Fathia",
+        "native": "فتحية",
         "katakana": "ファトヒーヤ",
         "weight": 0.97,
         "gender": "female",
@@ -289,21 +289,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Tota",
+            "native": "توتا",
             "katakana": "トータ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Tota",
+            "native": "توتا",
             "katakana": "トータ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Narriman",
+        "native": "ناريمان",
         "katakana": "ナリーマーン",
         "weight": 0.96,
         "gender": "female",
@@ -313,21 +313,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Nari",
+            "native": "ناري",
             "katakana": "ナリ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Nari",
+            "native": "ناري",
             "katakana": "ナリ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Hatshepsut",
+        "native": "حتشبسوت",
         "katakana": "ハトシェプスト",
         "weight": 0.95,
         "gender": "female",
@@ -337,21 +337,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Hato",
+            "native": "حاتو",
             "katakana": "ハト",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Hato",
+            "native": "حاتو",
             "katakana": "ハト",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Nefertiti",
+        "native": "نفرتيتي",
         "katakana": "ネフェルティティ",
         "weight": 0.94,
         "gender": "female",
@@ -361,21 +361,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Nefer",
+            "native": "نفر",
             "katakana": "ネフェル",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Nefer",
+            "native": "نفر",
             "katakana": "ネフェル",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Cleopatra",
+        "native": "كليوباترا",
         "katakana": "クレオパトラ",
         "weight": 0.93,
         "gender": "female",
@@ -385,21 +385,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Cleo",
+            "native": "كليو",
             "katakana": "クレオ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Cleo",
+            "native": "كليو",
             "katakana": "クレオ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Nefertari",
+        "native": "نفرتاري",
         "katakana": "ネフェルタリ",
         "weight": 0.92,
         "gender": "female",
@@ -409,21 +409,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Tari",
+            "native": "طاري",
             "katakana": "タリ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Tari",
+            "native": "طاري",
             "katakana": "タリ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Ankhesenamun",
+        "native": "عنخ إسن آمون",
         "katakana": "アンクエセナムン",
         "weight": 0.91,
         "gender": "female",
@@ -433,21 +433,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Ankha",
+            "native": "عنخا",
             "katakana": "アンハ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Ankha",
+            "native": "عنخا",
             "katakana": "アンハ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Tiye",
+        "native": "تي",
         "katakana": "ティイ",
         "weight": 0.9,
         "gender": "female",
@@ -457,21 +457,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Titi",
+            "native": "تيتي",
             "katakana": "ティティ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Titi",
+            "native": "تيتي",
             "katakana": "ティティ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Ahhotep",
+        "native": "أححتب",
         "katakana": "アフホテプ",
         "weight": 0.89,
         "gender": "female",
@@ -481,21 +481,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Hotep",
+            "native": "حتب",
             "katakana": "ホテプ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Hotep",
+            "native": "حتب",
             "katakana": "ホテプ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sobekneferu",
+        "native": "سوبك نفر",
         "katakana": "ソベクネフェル",
         "weight": 0.88,
         "gender": "female",
@@ -505,21 +505,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Sobek",
+            "native": "سوبك",
             "katakana": "ソベク",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Sobek",
+            "native": "سوبك",
             "katakana": "ソベク",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Meritamun",
+        "native": "مريت آمون",
         "katakana": "メリットアムン",
         "weight": 0.87,
         "gender": "female",
@@ -529,21 +529,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Meri",
+            "native": "ميري",
             "katakana": "メリ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Meri",
+            "native": "ميري",
             "katakana": "メリ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Isis",
+        "native": "إيزيس",
         "katakana": "イシス",
         "weight": 0.86,
         "gender": "female",
@@ -553,21 +553,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Issa",
+            "native": "عيسى",
             "katakana": "イッサ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Issa",
+            "native": "عيسى",
             "katakana": "イッサ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Bastet",
+        "native": "باستت",
         "katakana": "バステト",
         "weight": 0.85,
         "gender": "female",
@@ -577,21 +577,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Basta",
+            "native": "بسطة",
             "katakana": "バスタ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Basta",
+            "native": "بسطة",
             "katakana": "バスタ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Farouk",
+        "native": "فاروق",
         "katakana": "ファールーク",
         "weight": 1.0,
         "gender": "male",
@@ -601,21 +601,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Farouka",
+            "native": "فاروقة",
             "katakana": "ファールーカ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Farouka",
+            "native": "فاروقة",
             "katakana": "ファールーカ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Fouad",
+        "native": "فؤاد",
         "katakana": "フアード",
         "weight": 0.99,
         "gender": "male",
@@ -625,21 +625,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Fouda",
+            "native": "فودة",
             "katakana": "フーダ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Fouda",
+            "native": "فودة",
             "katakana": "フーダ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Abbas",
+        "native": "عباس",
         "katakana": "アッバース",
         "weight": 0.98,
         "gender": "male",
@@ -649,21 +649,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Abbo",
+            "native": "عبّو",
             "katakana": "アッボ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Abbo",
+            "native": "عبّو",
             "katakana": "アッボ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Ismail",
+        "native": "إسماعيل",
         "katakana": "イスマーイール",
         "weight": 0.97,
         "gender": "male",
@@ -673,21 +673,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Simsim",
+            "native": "سمسم",
             "katakana": "シムシム",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Simsim",
+            "native": "سمسم",
             "katakana": "シムシム",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Tewfik",
+        "native": "توفيق",
         "katakana": "タウフィーク",
         "weight": 0.96,
         "gender": "male",
@@ -697,21 +697,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Toto",
+            "native": "توتو",
             "katakana": "トト",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Toto",
+            "native": "توتو",
             "katakana": "トト",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Ramses",
+        "native": "رمسيس",
         "katakana": "ラムセス",
         "weight": 0.95,
         "gender": "male",
@@ -721,21 +721,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Ramo",
+            "native": "رامو",
             "katakana": "ラモ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Ramo",
+            "native": "رامو",
             "katakana": "ラモ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Tutankhamun",
+        "native": "توت عنخ آمون",
         "katakana": "ツタンカーメン",
         "weight": 0.94,
         "gender": "male",
@@ -745,21 +745,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Tut",
+            "native": "توت",
             "katakana": "ツト",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Tut",
+            "native": "توت",
             "katakana": "ツト",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Akhenaten",
+        "native": "أخناتون",
         "katakana": "アクエンアテン",
         "weight": 0.93,
         "gender": "male",
@@ -769,21 +769,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Akh",
+            "native": "آخ",
             "katakana": "アフ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Akh",
+            "native": "آخ",
             "katakana": "アフ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Thutmose",
+        "native": "تحتمس",
         "katakana": "トトメス",
         "weight": 0.92,
         "gender": "male",
@@ -793,21 +793,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Toto",
+            "native": "توتو",
             "katakana": "トト",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Toto",
+            "native": "توتو",
             "katakana": "トト",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Khufu",
+        "native": "خوفو",
         "katakana": "クフ",
         "weight": 0.91,
         "gender": "male",
@@ -817,21 +817,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Khofo",
+            "native": "خوفو",
             "katakana": "ホーフォ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Khofo",
+            "native": "خوفو",
             "katakana": "ホーフォ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sneferu",
+        "native": "سنفرو",
         "katakana": "スネフェル",
         "weight": 0.9,
         "gender": "male",
@@ -841,21 +841,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Snefo",
+            "native": "سنفو",
             "katakana": "スネフォ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Snefo",
+            "native": "سنفو",
             "katakana": "スネフォ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Ahmose",
+        "native": "أحمس",
         "katakana": "アフモセ",
         "weight": 0.89,
         "gender": "male",
@@ -865,21 +865,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Mose",
+            "native": "موسي",
             "katakana": "モセ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Mose",
+            "native": "موسي",
             "katakana": "モセ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Seti",
+        "native": "سيتي",
         "katakana": "セティ",
         "weight": 0.88,
         "gender": "male",
@@ -889,21 +889,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Seto",
+            "native": "سيتو",
             "katakana": "セト",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Seto",
+            "native": "سيتو",
             "katakana": "セト",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Merneptah",
+        "native": "مرنبتاح",
         "katakana": "メルエンプタハ",
         "weight": 0.87,
         "gender": "male",
@@ -913,21 +913,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Meru",
+            "native": "ميرو",
             "katakana": "メル",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Meru",
+            "native": "ميرو",
             "katakana": "メル",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Amenhotep",
+        "native": "أمنحتب",
         "katakana": "アメンホテプ",
         "weight": 0.86,
         "gender": "male",
@@ -937,21 +937,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Ameno",
+            "native": "أمنو",
             "katakana": "アメノ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Ameno",
+            "native": "أمنو",
             "katakana": "アメノ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Djoser",
+        "native": "زوسر",
         "katakana": "ジェセル",
         "weight": 0.85,
         "gender": "male",
@@ -961,14 +961,14 @@
         ],
         "casual_forms": [
           {
-            "native": "Jeso",
+            "native": "جيسو",
             "katakana": "ジェソ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Jeso",
+            "native": "جيسو",
             "katakana": "ジェソ",
             "weight": 1.0
           }

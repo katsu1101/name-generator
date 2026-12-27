@@ -5,7 +5,7 @@
   "parts": {
     "family": [
       {
-        "native": "Tagore",
+        "native": "टैगोर",
         "katakana": "タゴール",
         "weight": 1.0,
         "gender": "neutral",
@@ -16,7 +16,7 @@
         ]
       },
       {
-        "native": "Nehru",
+        "native": "नेहरू",
         "katakana": "ネルー",
         "weight": 0.99,
         "gender": "neutral",
@@ -27,7 +27,7 @@
         ]
       },
       {
-        "native": "Gandhi",
+        "native": "गांधी",
         "katakana": "ガンディー",
         "weight": 0.98,
         "gender": "neutral",
@@ -38,7 +38,7 @@
         ]
       },
       {
-        "native": "Tata",
+        "native": "टाटा",
         "katakana": "タタ",
         "weight": 0.97,
         "gender": "neutral",
@@ -49,7 +49,7 @@
         ]
       },
       {
-        "native": "Birla",
+        "native": "बिड़ला",
         "katakana": "ビルラー",
         "weight": 0.96,
         "gender": "neutral",
@@ -60,7 +60,7 @@
         ]
       },
       {
-        "native": "Ambani",
+        "native": "अंबानी",
         "katakana": "アンバーニ",
         "weight": 0.95,
         "gender": "neutral",
@@ -71,7 +71,7 @@
         ]
       },
       {
-        "native": "Wodeyar",
+        "native": "वोडेयार",
         "katakana": "ウォデヤール",
         "weight": 0.94,
         "gender": "neutral",
@@ -82,7 +82,7 @@
         ]
       },
       {
-        "native": "Gaekwad",
+        "native": "गायकवाड़",
         "katakana": "ガーイクワード",
         "weight": 0.93,
         "gender": "neutral",
@@ -93,7 +93,7 @@
         ]
       },
       {
-        "native": "Holkar",
+        "native": "होलकर",
         "katakana": "ホールカル",
         "weight": 0.92,
         "gender": "neutral",
@@ -104,7 +104,7 @@
         ]
       },
       {
-        "native": "Scindia",
+        "native": "सिंधिया",
         "katakana": "シンディヤー",
         "weight": 0.91,
         "gender": "neutral",
@@ -115,7 +115,7 @@
         ]
       },
       {
-        "native": "Bhonsle",
+        "native": "भोंसले",
         "katakana": "ボーンスレー",
         "weight": 0.9,
         "gender": "neutral",
@@ -126,7 +126,7 @@
         ]
       },
       {
-        "native": "Travancore",
+        "native": "त्रावणकोर",
         "katakana": "トラヴァンコール",
         "weight": 0.89,
         "gender": "neutral",
@@ -137,7 +137,7 @@
         ]
       },
       {
-        "native": "Mysore",
+        "native": "मैसूर",
         "katakana": "マイソール",
         "weight": 0.88,
         "gender": "neutral",
@@ -148,7 +148,7 @@
         ]
       },
       {
-        "native": "Baroda",
+        "native": "बड़ौदा",
         "katakana": "バローダ",
         "weight": 0.87,
         "gender": "neutral",
@@ -159,7 +159,7 @@
         ]
       },
       {
-        "native": "Jaipur",
+        "native": "जयपुर",
         "katakana": "ジャイプール",
         "weight": 0.86,
         "gender": "neutral",
@@ -170,7 +170,7 @@
         ]
       },
       {
-        "native": "Jodhpur",
+        "native": "जोधपुर",
         "katakana": "ジョードプル",
         "weight": 0.85,
         "gender": "neutral",
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "native": "Udaipur",
+        "native": "उदयपुर",
         "katakana": "ウダイプール",
         "weight": 0.84,
         "gender": "neutral",
@@ -192,7 +192,7 @@
         ]
       },
       {
-        "native": "Deshpande",
+        "native": "देशपांडे",
         "katakana": "デーシュパーンデー",
         "weight": 0.83,
         "gender": "neutral",
@@ -203,7 +203,7 @@
         ]
       },
       {
-        "native": "Rathore",
+        "native": "राठौड़",
         "katakana": "ラートール",
         "weight": 0.82,
         "gender": "neutral",
@@ -214,7 +214,7 @@
         ]
       },
       {
-        "native": "Chauhan",
+        "native": "चौहान",
         "katakana": "チャウハーン",
         "weight": 0.81,
         "gender": "neutral",
@@ -227,7 +227,7 @@
     ],
     "given": [
       {
-        "native": "Indira",
+        "native": "इंदिरा",
         "katakana": "インディラー",
         "weight": 1.0,
         "gender": "female",
@@ -238,21 +238,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Indu",
+            "native": "इंदु",
             "katakana": "インドゥ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Indu",
+            "native": "इंदु",
             "katakana": "インドゥ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Vijayalakshmi",
+        "native": "विजयलक्ष्मी",
         "katakana": "ヴィジャヤラクシュミー",
         "weight": 0.99,
         "gender": "female",
@@ -263,21 +263,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Vijaya",
+            "native": "विजया",
             "katakana": "ヴィジャヤ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Vijaya",
+            "native": "विजया",
             "katakana": "ヴィジャヤ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sarojini",
+        "native": "सरोजिनी",
         "katakana": "サロージーニー",
         "weight": 0.98,
         "gender": "female",
@@ -288,21 +288,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Saro",
+            "native": "सारो",
             "katakana": "サーロ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Saro",
+            "native": "सारो",
             "katakana": "サーロ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Kamaladevi",
+        "native": "कमलादेवी",
         "katakana": "カマラーデーヴィー",
         "weight": 0.97,
         "gender": "female",
@@ -313,21 +313,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Kamala",
+            "native": "कमला",
             "katakana": "カマラー",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Kamala",
+            "native": "कमला",
             "katakana": "カマラー",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Rajkumari",
+        "native": "राजकुमारी",
         "katakana": "ラージュクマーリー",
         "weight": 0.96,
         "gender": "female",
@@ -338,21 +338,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Raji",
+            "native": "राजी",
             "katakana": "ラージ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Raji",
+            "native": "राजी",
             "katakana": "ラージ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Amrit",
+        "native": "अमृत",
         "katakana": "アムリット",
         "weight": 0.95,
         "gender": "female",
@@ -363,21 +363,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Amri",
+            "native": "अम्रि",
             "katakana": "アムリ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Amri",
+            "native": "अम्रि",
             "katakana": "アムリ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sucheta",
+        "native": "सुचेता",
         "katakana": "スチェーター",
         "weight": 0.94,
         "gender": "female",
@@ -388,21 +388,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Suchi",
+            "native": "सुचि",
             "katakana": "スチ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Suchi",
+            "native": "सुचि",
             "katakana": "スチ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Aruna",
+        "native": "अरुणा",
         "katakana": "アルナー",
         "weight": 0.93,
         "gender": "female",
@@ -413,21 +413,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Arunu",
+            "native": "अरुणु",
             "katakana": "アルヌ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Arunu",
+            "native": "अरुणु",
             "katakana": "アルヌ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Hansa",
+        "native": "हंसा",
         "katakana": "ハンサー",
         "weight": 0.92,
         "gender": "female",
@@ -438,21 +438,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Hansu",
+            "native": "हंसु",
             "katakana": "ハンス",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Hansu",
+            "native": "हंसु",
             "katakana": "ハンス",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Mrinalini",
+        "native": "मृणालिनी",
         "katakana": "ムリナーリニー",
         "weight": 0.91,
         "gender": "female",
@@ -463,21 +463,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Mrinal",
+            "native": "मृणाल",
             "katakana": "ムリナル",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Mrinal",
+            "native": "मृणाल",
             "katakana": "ムリナル",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Devika",
+        "native": "देविका",
         "katakana": "デーヴィカー",
         "weight": 0.9,
         "gender": "female",
@@ -488,21 +488,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Devu",
+            "native": "देवु",
             "katakana": "デーヴ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Devu",
+            "native": "देवु",
             "katakana": "デーヴ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Gayatri",
+        "native": "गायत्री",
         "katakana": "ガーヤトリー",
         "weight": 0.89,
         "gender": "female",
@@ -513,21 +513,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Gaya",
+            "native": "गया",
             "katakana": "ガーヤ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Gaya",
+            "native": "गया",
             "katakana": "ガーヤ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Madhavi",
+        "native": "माधवी",
         "katakana": "マーダヴィー",
         "weight": 0.88,
         "gender": "female",
@@ -538,21 +538,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Madhu",
+            "native": "मधु",
             "katakana": "マドゥ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Madhu",
+            "native": "मधु",
             "katakana": "マドゥ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sharmila",
+        "native": "शर्मिला",
         "katakana": "シャルミラー",
         "weight": 0.87,
         "gender": "female",
@@ -563,21 +563,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Sharmi",
+            "native": "शर्मी",
             "katakana": "シャルミ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Sharmi",
+            "native": "शर्मी",
             "katakana": "シャルミ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Rukmini",
+        "native": "रुक्मिणी",
         "katakana": "ルクミニー",
         "weight": 0.86,
         "gender": "female",
@@ -588,21 +588,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Ruku",
+            "native": "रुकु",
             "katakana": "ルク",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Ruku",
+            "native": "रुकु",
             "katakana": "ルク",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sita",
+        "native": "सीता",
         "katakana": "シーター",
         "weight": 0.85,
         "gender": "female",
@@ -613,21 +613,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Siti",
+            "native": "सीती",
             "katakana": "シティ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Siti",
+            "native": "सीती",
             "katakana": "シティ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Jawaharlal",
+        "native": "जवाहरलाल",
         "katakana": "ジャワーハルラール",
         "weight": 1.0,
         "gender": "male",
@@ -638,21 +638,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Jawahar",
+            "native": "जवाहर",
             "katakana": "ジャワーハル",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Jawahar",
+            "native": "जवाहर",
             "katakana": "ジャワーハル",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Motilal",
+        "native": "मोतीलाल",
         "katakana": "モーティーラール",
         "weight": 0.99,
         "gender": "male",
@@ -663,21 +663,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Moti",
+            "native": "मोती",
             "katakana": "モーティ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Moti",
+            "native": "मोती",
             "katakana": "モーティ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Rabindranath",
+        "native": "रबींद्रनाथ",
         "katakana": "ラビンドラナート",
         "weight": 0.98,
         "gender": "male",
@@ -688,21 +688,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Rabi",
+            "native": "रबी",
             "katakana": "ラビ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Rabi",
+            "native": "रबी",
             "katakana": "ラビ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Vallabhbhai",
+        "native": "वल्लभभाई",
         "katakana": "ヴァッラブバーイー",
         "weight": 0.97,
         "gender": "male",
@@ -713,21 +713,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Vallabh",
+            "native": "वल्लभ",
             "katakana": "ヴァッラブ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Vallabh",
+            "native": "वल्लभ",
             "katakana": "ヴァッラブ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Rajendra",
+        "native": "राजेंद्र",
         "katakana": "ラージューンドラ",
         "weight": 0.96,
         "gender": "male",
@@ -738,21 +738,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Raj",
+            "native": "राज",
             "katakana": "ラージ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Raj",
+            "native": "राज",
             "katakana": "ラージ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sarvepalli",
+        "native": "सर्वेपल्ली",
         "katakana": "サルヴェーパッリ",
         "weight": 0.95,
         "gender": "male",
@@ -763,21 +763,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Sarve",
+            "native": "सर्वे",
             "katakana": "サルヴェー",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Sarve",
+            "native": "सर्वे",
             "katakana": "サルヴェー",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Chetan",
+        "native": "चेतन",
         "katakana": "チェータン",
         "weight": 0.94,
         "gender": "male",
@@ -788,21 +788,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Cheti",
+            "native": "चेती",
             "katakana": "チェティ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Cheti",
+            "native": "चेती",
             "katakana": "チェティ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Vikram",
+        "native": "विक्रम",
         "katakana": "ヴィクラム",
         "weight": 0.93,
         "gender": "male",
@@ -813,21 +813,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Vicky",
+            "native": "विक्की",
             "katakana": "ヴィッキー",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Vicky",
+            "native": "विक्की",
             "katakana": "ヴィッキー",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Arvind",
+        "native": "अरविंद",
         "katakana": "アルヴィンド",
         "weight": 0.92,
         "gender": "male",
@@ -838,21 +838,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Arvi",
+            "native": "अर्वी",
             "katakana": "アルヴィ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Arvi",
+            "native": "अर्वी",
             "katakana": "アルヴィ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Narendra",
+        "native": "नरेंद्र",
         "katakana": "ナレーンドラ",
         "weight": 0.91,
         "gender": "male",
@@ -863,21 +863,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Naren",
+            "native": "नरेन",
             "katakana": "ナレン",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Naren",
+            "native": "नरेन",
             "katakana": "ナレン",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Devendra",
+        "native": "देवेंद्र",
         "katakana": "デーヴェーンドラ",
         "weight": 0.9,
         "gender": "male",
@@ -888,21 +888,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Deven",
+            "native": "देवेन",
             "katakana": "デーヴェン",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Deven",
+            "native": "देवेन",
             "katakana": "デーヴェン",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Mahendra",
+        "native": "महेंद्र",
         "katakana": "マヘーンドラ",
         "weight": 0.89,
         "gender": "male",
@@ -913,21 +913,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Mahen",
+            "native": "महेन",
             "katakana": "マヘン",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Mahen",
+            "native": "महेन",
             "katakana": "マヘン",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Surendra",
+        "native": "सुरेंद्र",
         "katakana": "スレーンドラ",
         "weight": 0.88,
         "gender": "male",
@@ -938,21 +938,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Suren",
+            "native": "सुरेन",
             "katakana": "スレン",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Suren",
+            "native": "सुरेन",
             "katakana": "スレン",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Rajiv",
+        "native": "राजीव",
         "katakana": "ラジーヴ",
         "weight": 0.87,
         "gender": "male",
@@ -963,21 +963,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Raju",
+            "native": "राजू",
             "katakana": "ラジュ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Raju",
+            "native": "राजू",
             "katakana": "ラジュ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Sanjay",
+        "native": "संजय",
         "katakana": "サンジャイ",
         "weight": 0.86,
         "gender": "male",
@@ -988,21 +988,21 @@
         ],
         "casual_forms": [
           {
-            "native": "Sanju",
+            "native": "संजू",
             "katakana": "サンジュ",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Sanju",
+            "native": "संजू",
             "katakana": "サンジュ",
             "weight": 1.0
           }
         ]
       },
       {
-        "native": "Feroze",
+        "native": "फ़िरोज़",
         "katakana": "フェーローズ",
         "weight": 0.85,
         "gender": "male",
@@ -1013,14 +1013,14 @@
         ],
         "casual_forms": [
           {
-            "native": "Feru",
+            "native": "फ़ेरु",
             "katakana": "フェール",
             "weight": 1.0
           }
         ],
         "childhood_forms": [
           {
-            "native": "Feru",
+            "native": "फ़ेरु",
             "katakana": "フェール",
             "weight": 1.0
           }
