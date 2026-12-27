@@ -5,6 +5,18 @@ import { Gender } from "@/types/nameData";
 import { useNameGenerator } from "@/hooks/useNameGenerator";
 import { NameResultList } from "@/components/NameResultList";
 
+const labelClassName =
+  "mb-1.5 flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90";
+
+function LabelDot() {
+  return (
+    <span
+      aria-hidden="true"
+      className="inline-block h-1.5 w-1.5 rotate-45 bg-amber-400 shadow-[0_0_8px_rgba(212,175,55,0.9)]"
+    />
+  );
+}
+
 export default function HomePage() {
   const {
     regionId,
@@ -22,65 +34,72 @@ export default function HomePage() {
     handleGenerate,
   } = useNameGenerator();
 
-  const selectClassName =
-      "w-full bg-slate-800/90 hover:bg-slate-800 border border-slate-700 focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-400/20 rounded-lg px-3 py-2.5 text-sm text-slate-100 transition";
-
   return (
-      <main className="min-h-screen bg-slate-950 text-slate-100 py-10 px-4 flex justify-center">
-        <div className="max-w-3xl w-full bg-slate-900/95 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
-          <header className="mb-7 text-center">
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-wide text-amber-400">
-              階層・時代別 名前ジェネレーター
-            </h1>
-            <p className="text-xs sm:text-sm text-slate-400 mt-1.5">
-              地域・身分・時代を指定して名前と幼名を1人1行のセットで生成します
-            </p>
-          </header>
+    <main className="flex min-h-screen justify-center px-3 py-4 sm:px-4 sm:py-6">
+      <div className="w-full max-w-4xl">
+        <header className="mb-4 text-center">
+          <p className="mb-2 text-[10px] font-semibold tracking-[0.45em] text-amber-200/70">
+            NAME GENERATOR
+          </p>
+          <h1 className="font-serif-jp text-gold-gradient text-xl font-bold tracking-[0.05em] whitespace-nowrap sm:text-[32px] sm:tracking-[0.08em]">
+            階層・時代別 名前ジェネレーター
+          </h1>
+          <div className="ornament-divider mx-auto mt-3 max-w-md" aria-hidden="true">
+            <span className="ornament-diamond" />
+          </div>
+        </header>
 
+        <div className="glass-panel rounded-[24px] p-4 sm:p-6">
           {/* 条件指定エリア */}
-          <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+          <section className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-400 mb-1.5">
+              <label htmlFor="region" className={labelClassName}>
+                <LabelDot />
                 地域
               </label>
               <select
-                  value={regionId}
-                  onChange={(e) => handleRegionChange(e.target.value)}
-                  className={selectClassName}
+                id="region"
+                value={regionId}
+                onChange={(e) => handleRegionChange(e.target.value)}
+                className="select-glass"
               >
                 {REGIONS.map((r) => (
-                    <option key={r.id} value={r.id}>
-                      {r.name}
-                    </option>
+                  <option key={r.id} value={r.id}>
+                    {r.name}
+                  </option>
                 ))}
               </select>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-400 mb-1.5">
-                階層・身分（class_id）
+              <label htmlFor="class" className={labelClassName}>
+                <LabelDot />
+                階層・身分
               </label>
               <select
-                  value={classId}
-                  onChange={(e) => setClassId(e.target.value)}
-                  className={selectClassName}
+                id="class"
+                value={classId}
+                onChange={(e) => setClassId(e.target.value)}
+                className="select-glass"
               >
                 {classes.map((c) => (
-                    <option key={c.class_id} value={c.class_id}>
-                      {c.name_ja}（{c.class_id}）
-                    </option>
+                  <option key={c.class_id} value={c.class_id}>
+                    {c.name_ja}（{c.class_id}）
+                  </option>
                 ))}
               </select>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-400 mb-1.5">
+              <label htmlFor="gender" className={labelClassName}>
+                <LabelDot />
                 性別
               </label>
               <select
-                  value={gender}
-                  onChange={(e) => setGender(e.target.value as Gender | "any")}
-                  className={selectClassName}
+                id="gender"
+                value={gender}
+                onChange={(e) => setGender(e.target.value as Gender | "any")}
+                className="select-glass"
               >
                 <option value="any">指定なし（全性別・中性含む）</option>
                 <option value="male">男性（male）</option>
@@ -90,13 +109,15 @@ export default function HomePage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-400 mb-1.5">
-                時代（era）
+              <label htmlFor="era" className={labelClassName}>
+                <LabelDot />
+                時代
               </label>
               <select
-                  value={era}
-                  onChange={(e) => setEra(e.target.value)}
-                  className={selectClassName}
+                id="era"
+                value={era}
+                onChange={(e) => setEra(e.target.value)}
+                className="select-glass"
               >
                 <option value="any">指定なし</option>
                 <option value="modern">現代（modern）</option>
@@ -105,36 +126,44 @@ export default function HomePage() {
             </div>
           </section>
 
-          {/* オプション・件数 */}
-          <section className="bg-slate-950/60 border border-slate-800/90 rounded-xl p-4 mb-6 space-y-4">
-            <div>
-              <div className="flex items-center justify-between text-xs font-semibold text-slate-400 mb-1.5">
-                <span>生成件数</span>
-                <span className="text-amber-400 font-mono text-sm">{count}件</span>
-              </div>
+          {/* 生成件数と生成ボタン */}
+          <section className="grid grid-cols-[1fr_auto] items-stretch gap-3 sm:grid-cols-[1fr_240px]">
+            <div className="glass-inset flex items-center gap-2 rounded-2xl px-3 py-2 sm:gap-4 sm:px-4">
+              <label
+                htmlFor="count"
+                className="flex flex-none items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90"
+              >
+                <LabelDot />
+                <span className="hidden sm:inline">生成件数</span>
+                <span className="sm:hidden">件数</span>
+              </label>
               <input
-                  type="range"
-                  min="1"
-                  max="30"
-                  value={count}
-                  onChange={(e) => setCount(Number(e.target.value))}
-                  className="w-full accent-amber-500 cursor-pointer"
+                id="count"
+                type="range"
+                min="1"
+                max="30"
+                value={count}
+                onChange={(e) => setCount(Number(e.target.value))}
+                className="range-gold min-w-0 flex-1"
               />
+              <span className="font-serif-jp flex-none text-lg font-bold text-amber-300">
+                {count}
+                <span className="ml-1 text-xs font-normal text-slate-400">件</span>
+              </span>
             </div>
-          </section>
 
-          <button
+            <button
               type="button"
               onClick={handleGenerate}
-              className="w-full bg-amber-600 hover:bg-amber-500 active:translate-y-px text-slate-950 font-bold py-3 px-4 rounded-xl shadow-md transition cursor-pointer"
-          >
-            名前を生成する
-          </button>
+              className="btn-generate font-serif-jp cursor-pointer rounded-2xl px-3 py-3 text-[13px] sm:px-4 sm:text-base font-bold tracking-[0.18em] sm:text-base sm:tracking-[0.25em] text-[#241a02]"
+            >
+              名前を生成する
+            </button>
+          </section>
 
-          <NameResultList
-              results={results}
-          />
+          <NameResultList results={results} />
         </div>
-      </main>
+      </div>
+    </main>
   );
 }

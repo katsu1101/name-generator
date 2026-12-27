@@ -10,6 +10,16 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true, // 静的出力時はNext.jsの画像最適化を無効化する必要がある
   },
+  // Tailwind CSS v4 を Turbopack で処理する設定。
+  // これがないと @import "tailwindcss" が展開されず、ユーティリティクラスが効かない。
+  turbopack: {
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
 };
 
 export default nextConfig;
