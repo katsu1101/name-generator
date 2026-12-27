@@ -8,5 +8,35 @@
     "id": "en_us",
     "name": "アメリカ英語",
     "description": "アメリカ英語の名前"
+  },
+  {
+    "id": "en_gb",
+    "name": "イギリス英語",
+    "description": "イギリス英語の名前"
+  },
+  {
+    "id": "fr",
+    "name": "フランス",
+    "description": "フランスの名前"
+  },
+  {
+    "id": "de",
+    "name": "ドイツ",
+    "description": "ドイツの名前"
+  },
+  {
+    "id": "it",
+    "name": "イタリア",
+    "description": "イタリアの名前"
+  },
+  {
+    "id": "eg",
+    "name": "エジプト",
+    "description": "エジプトの名前"
+  },
+  {
+    "id": "in",
+    "name": "インド",
+    "description": "インドの名前"
   }
 ]

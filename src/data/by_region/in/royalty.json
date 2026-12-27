@@ -1,0 +1,979 @@
+{
+  "region_id": "in",
+  "class_id": "royalty",
+  "name_ja": "王族",
+  "parts": {
+    "family": [
+      {
+        "native": "Singh",
+        "katakana": "シン",
+        "weight": 1.0,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Rathore",
+        "katakana": "ラートール",
+        "weight": 0.99,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Chauhan",
+        "katakana": "チャウハーン",
+        "weight": 0.98,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Sisodia",
+        "katakana": "シソーディヤー",
+        "weight": 0.97,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Rajput",
+        "katakana": "ラージプート",
+        "weight": 0.96,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Varma",
+        "katakana": "ヴァルマー",
+        "weight": 0.95,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Deva",
+        "katakana": "デーヴァ",
+        "weight": 0.94,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Gupta",
+        "katakana": "グプタ",
+        "weight": 0.93,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Maurya",
+        "katakana": "マウリヤ",
+        "weight": 0.92,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Chola",
+        "katakana": "チョーラ",
+        "weight": 0.91,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Pandya",
+        "katakana": "パーンディヤ",
+        "weight": 0.9,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Pallava",
+        "katakana": "パッラヴァ",
+        "weight": 0.89,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Chalukya",
+        "katakana": "チャールキヤ",
+        "weight": 0.88,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Rashtrakuta",
+        "katakana": "ラーシュトラクータ",
+        "weight": 0.87,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Hoysala",
+        "katakana": "ホイサラ",
+        "weight": 0.86,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Kakatiya",
+        "katakana": "カーカティーヤ",
+        "weight": 0.85,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Vijayanagara",
+        "katakana": "ヴィジャヤナガラ",
+        "weight": 0.84,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Maratha",
+        "katakana": "マラーター",
+        "weight": 0.83,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Holkar",
+        "katakana": "ホールカル",
+        "weight": 0.82,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Scindia",
+        "katakana": "シンディヤー",
+        "weight": 0.81,
+        "gender": "neutral",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      }
+    ],
+    "given": [
+      {
+        "native": "Rajkumari",
+        "katakana": "ラージュクマーリー",
+        "weight": 1.0,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Raji",
+            "katakana": "ラージ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Raji",
+            "katakana": "ラージ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Padmavati",
+        "katakana": "パドマーヴァティー",
+        "weight": 0.99,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Padma",
+            "katakana": "パドマ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Padma",
+            "katakana": "パドマ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Samyukta",
+        "katakana": "サンユクター",
+        "weight": 0.98,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Samyu",
+            "katakana": "サンユ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Samyu",
+            "katakana": "サンユ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Jodha",
+        "katakana": "ジョーダー",
+        "weight": 0.97,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Jodhu",
+            "katakana": "ジョドゥ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Jodhu",
+            "katakana": "ジョドゥ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rani",
+        "katakana": "ラーニー",
+        "weight": 0.96,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ranu",
+            "katakana": "ラヌ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ranu",
+            "katakana": "ラヌ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Mirabai",
+        "katakana": "ミーラーバーイー",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Mira",
+            "katakana": "ミーラー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Mira",
+            "katakana": "ミーラー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ahilyabai",
+        "katakana": "アヒリヤーバーイー",
+        "weight": 0.94,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ahilya",
+            "katakana": "アヒリヤー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ahilya",
+            "katakana": "アヒリヤー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Lakshmibai",
+        "katakana": "ラクシュミーバーイー",
+        "weight": 0.93,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Lakshmi",
+            "katakana": "ラクシュミー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Lakshmi",
+            "katakana": "ラクシュミー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Tarabai",
+        "katakana": "ターラーバーイー",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Tara",
+            "katakana": "ターラー",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Tara",
+            "katakana": "ターラー",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Chennamma",
+        "katakana": "チェンナンマ",
+        "weight": 0.91,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Chenna",
+            "katakana": "チェンナ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Chenna",
+            "katakana": "チェンナ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rudrama",
+        "katakana": "ルドラマー",
+        "weight": 0.9,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Rudra",
+            "katakana": "ルドラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Rudra",
+            "katakana": "ルドラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Devi",
+        "katakana": "デーヴィー",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Devu",
+            "katakana": "デーヴ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Devu",
+            "katakana": "デーヴ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Kumari",
+        "katakana": "クマーリー",
+        "weight": 0.88,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Kumi",
+            "katakana": "クミ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Kumi",
+            "katakana": "クミ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rajeshwari",
+        "katakana": "ラージューシュヴァリー",
+        "weight": 0.87,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Rajesh",
+            "katakana": "ラージューシュ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Rajesh",
+            "katakana": "ラージューシュ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Vijayalakshmi",
+        "katakana": "ヴィジャヤラクシュミー",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Vijaya",
+            "katakana": "ヴィジャヤ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Vijaya",
+            "katakana": "ヴィジャヤ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Gayatri",
+        "katakana": "ガーヤトリー",
+        "weight": 0.85,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Gaya",
+            "katakana": "ガーヤ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Gaya",
+            "katakana": "ガーヤ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rajkumar",
+        "katakana": "ラージュクマール",
+        "weight": 1.0,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Raju",
+            "katakana": "ラジュ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Raju",
+            "katakana": "ラジュ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Vikramaditya",
+        "katakana": "ヴィクラマーディティヤ",
+        "weight": 0.99,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Vikram",
+            "katakana": "ヴィクラム",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Vikram",
+            "katakana": "ヴィクラム",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Prithviraj",
+        "katakana": "プリトヴィラージ",
+        "weight": 0.98,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Prithvi",
+            "katakana": "プリトヴィ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Prithvi",
+            "katakana": "プリトヴィ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Rana",
+        "katakana": "ラーナー",
+        "weight": 0.97,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ranu",
+            "katakana": "ラヌ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ranu",
+            "katakana": "ラヌ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Maharana",
+        "katakana": "マハーラーナー",
+        "weight": 0.96,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Maha",
+            "katakana": "マハ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Maha",
+            "katakana": "マハ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Shivaji",
+        "katakana": "シヴァージー",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Shiva",
+            "katakana": "シヴァ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Shiva",
+            "katakana": "シヴァ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Sambhaji",
+        "katakana": "サンバージー",
+        "weight": 0.94,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Sambhu",
+            "katakana": "サンブ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Sambhu",
+            "katakana": "サンブ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Ashoka",
+        "katakana": "アショーカ",
+        "weight": 0.93,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Ashok",
+            "katakana": "アショーク",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Ashok",
+            "katakana": "アショーク",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Chandragupta",
+        "katakana": "チャンドラグプタ",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Chandra",
+            "katakana": "チャンドラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Chandra",
+            "katakana": "チャンドラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Samudragupta",
+        "katakana": "サムドラグプタ",
+        "weight": 0.91,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Samudra",
+            "katakana": "サムドラ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Samudra",
+            "katakana": "サムドラ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Harsha",
+        "katakana": "ハルシャ",
+        "weight": 0.9,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Harshu",
+            "katakana": "ハルシュ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Harshu",
+            "katakana": "ハルシュ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Krishnadevaraya",
+        "katakana": "クリシュナデーヴァラーヤ",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Krishna",
+            "katakana": "クリシュナ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Krishna",
+            "katakana": "クリシュナ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Raja",
+        "katakana": "ラージャー",
+        "weight": 0.88,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Raju",
+            "katakana": "ラジュ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Raju",
+            "katakana": "ラジュ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Maharaja",
+        "katakana": "マハーラージャー",
+        "weight": 0.87,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Maha",
+            "katakana": "マハ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Maha",
+            "katakana": "マハ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Yuvraj",
+        "katakana": "ユヴラージ",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Yuvi",
+            "katakana": "ユヴィ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Yuvi",
+            "katakana": "ユヴィ",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "native": "Aditya",
+        "katakana": "アーディティヤ",
+        "weight": 0.85,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ],
+        "casual_forms": [
+          {
+            "native": "Adi",
+            "katakana": "アディ",
+            "weight": 1.0
+          }
+        ],
+        "childhood_forms": [
+          {
+            "native": "Adi",
+            "katakana": "アディ",
+            "weight": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}
