@@ -167,8 +167,13 @@ export function generateNamesFromSpec(params: {
         };
     };
 
-    const familyPools = buildPools("family", "any");
-    const givenPools = buildPools("given", gender);
+    // 性別「指定なし」のときも、姓と名の性別が食い違わないよう
+    // 生成のたびに性別を決めてから姓・名の候補を作る
+    const poolsByGender = (targetGender: Gender) => ({
+        familyPools: buildPools("family", targetGender),
+        givenPools: buildPools("given", targetGender),
+    });
+    const fixedPools = gender !== "any" ? poolsByGender(gender) : null;
 
     const formType = pattern.formType ?? "formal";
     const results: GeneratedNameResult[] = [];
@@ -181,6 +186,9 @@ export function generateNamesFromSpec(params: {
 
         let familyPart: NamePart | null = null;
         let givenPart: NamePart | null = null;
+
+        const { familyPools, givenPools } =
+            fixedPools ?? poolsByGender(Math.random() < 0.5 ? "male" : "female");
 
         const hasClassFamily = familyPools.classPool.length > 0;
         const hasClassGiven = givenPools.classPool.length > 0;

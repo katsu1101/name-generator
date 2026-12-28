@@ -8,7 +8,18 @@
         "native": "Иванов",
         "katakana": "イワノフ",
         "weight": 1.0,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Иванова",
+        "katakana": "イワノワ",
+        "weight": 1.0,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -19,7 +30,18 @@
         "native": "Петров",
         "katakana": "ペトロフ",
         "weight": 0.99,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Петрова",
+        "katakana": "ペトロワ",
+        "weight": 0.99,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -30,7 +52,18 @@
         "native": "Сидоров",
         "katakana": "シードロフ",
         "weight": 0.98,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Сидорова",
+        "katakana": "シードロワ",
+        "weight": 0.98,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -41,7 +74,18 @@
         "native": "Кузнецов",
         "katakana": "クズネツォフ",
         "weight": 0.97,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Кузнецова",
+        "katakana": "クズネツォワ",
+        "weight": 0.97,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -52,7 +96,18 @@
         "native": "Попов",
         "katakana": "ポポフ",
         "weight": 0.96,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Попова",
+        "katakana": "ポポワ",
+        "weight": 0.96,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -63,7 +118,18 @@
         "native": "Васильев",
         "katakana": "ワシリエフ",
         "weight": 0.95,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Васильева",
+        "katakana": "ワシリエワ",
+        "weight": 0.95,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -74,7 +140,18 @@
         "native": "Соколов",
         "katakana": "ソコロフ",
         "weight": 0.94,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Соколова",
+        "katakana": "ソコロワ",
+        "weight": 0.94,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -85,7 +162,18 @@
         "native": "Михайлов",
         "katakana": "ミハイロフ",
         "weight": 0.93,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Михайлова",
+        "katakana": "ミハイロワ",
+        "weight": 0.93,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -96,7 +184,18 @@
         "native": "Новиков",
         "katakana": "ノビコフ",
         "weight": 0.92,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Новикова",
+        "katakana": "ノビコワ",
+        "weight": 0.92,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -107,7 +206,18 @@
         "native": "Фёдоров",
         "katakana": "フョードロフ",
         "weight": 0.91,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Фёдорова",
+        "katakana": "フョードロワ",
+        "weight": 0.91,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -118,7 +228,18 @@
         "native": "Морозов",
         "katakana": "モロゾフ",
         "weight": 0.9,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Морозова",
+        "katakana": "モロゾワ",
+        "weight": 0.9,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -129,7 +250,18 @@
         "native": "Волков",
         "katakana": "ボルコフ",
         "weight": 0.89,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Волкова",
+        "katakana": "ボルコワ",
+        "weight": 0.89,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -140,7 +272,18 @@
         "native": "Лебедев",
         "katakana": "レベデフ",
         "weight": 0.88,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Лебедева",
+        "katakana": "レベデワ",
+        "weight": 0.88,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -151,7 +294,18 @@
         "native": "Семёнов",
         "katakana": "セミョーノフ",
         "weight": 0.87,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Семёнова",
+        "katakana": "セミョーノワ",
+        "weight": 0.87,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -162,7 +316,18 @@
         "native": "Егоров",
         "katakana": "エゴロフ",
         "weight": 0.86,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Егорова",
+        "katakana": "エゴロワ",
+        "weight": 0.86,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -173,7 +338,18 @@
         "native": "Павлов",
         "katakana": "パブロフ",
         "weight": 0.85,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Павлова",
+        "katakana": "パブロワ",
+        "weight": 0.85,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -184,7 +360,18 @@
         "native": "Козлов",
         "katakana": "コズロフ",
         "weight": 0.84,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Козлова",
+        "katakana": "コズロワ",
+        "weight": 0.84,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -195,7 +382,18 @@
         "native": "Степанов",
         "katakana": "ステパノフ",
         "weight": 0.83,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Степанова",
+        "katakana": "ステパノワ",
+        "weight": 0.83,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -206,7 +404,18 @@
         "native": "Николаев",
         "katakana": "ニコラエフ",
         "weight": 0.82,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Николаева",
+        "katakana": "ニコラエワ",
+        "weight": 0.82,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",
@@ -217,7 +426,18 @@
         "native": "Орлов",
         "katakana": "オルロフ",
         "weight": 0.81,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "common",
+        "era": [
+          "modern",
+          "classic"
+        ]
+      },
+      {
+        "native": "Орлова",
+        "katakana": "オルロワ",
+        "weight": 0.81,
+        "gender": "female",
         "rarity": "common",
         "era": [
           "modern",

@@ -8,7 +8,17 @@
         "native": "Шереметев",
         "katakana": "シェレメーチェフ",
         "weight": 1.0,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Шереметева",
+        "katakana": "シェレメーチェワ",
+        "weight": 1.0,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -18,7 +28,17 @@
         "native": "Юсупов",
         "katakana": "ユスーポフ",
         "weight": 0.99,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Юсупова",
+        "katakana": "ユスーポワ",
+        "weight": 0.99,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -28,7 +48,17 @@
         "native": "Воронцов",
         "katakana": "ボロンツォフ",
         "weight": 0.98,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Воронцова",
+        "katakana": "ボロンツォワ",
+        "weight": 0.98,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -38,7 +68,17 @@
         "native": "Орлов",
         "katakana": "オルロフ",
         "weight": 0.97,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Орлова",
+        "katakana": "オルロワ",
+        "weight": 0.97,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -48,7 +88,17 @@
         "native": "Разумовский",
         "katakana": "ラズモフスキー",
         "weight": 0.96,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Разумовская",
+        "katakana": "ラズモフスカヤ",
+        "weight": 0.96,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -58,7 +108,17 @@
         "native": "Строганов",
         "katakana": "ストロガノフ",
         "weight": 0.95,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Строганова",
+        "katakana": "ストロガノワ",
+        "weight": 0.95,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -68,7 +128,17 @@
         "native": "Демидов",
         "katakana": "ジェミードフ",
         "weight": 0.94,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Демидова",
+        "katakana": "ジェミードワ",
+        "weight": 0.94,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -78,7 +148,17 @@
         "native": "Нарышкин",
         "katakana": "ナリシキン",
         "weight": 0.93,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Нарышкина",
+        "katakana": "ナリシキンナ",
+        "weight": 0.93,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -88,7 +168,17 @@
         "native": "Салтыков",
         "katakana": "サルティコフ",
         "weight": 0.92,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Салтыкова",
+        "katakana": "サルティコワ",
+        "weight": 0.92,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -98,7 +188,17 @@
         "native": "Апраксин",
         "katakana": "アプラクシン",
         "weight": 0.91,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Апраксина",
+        "katakana": "アプラクシンナ",
+        "weight": 0.91,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -108,7 +208,17 @@
         "native": "Куракин",
         "katakana": "クラーキン",
         "weight": 0.9,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Куракина",
+        "katakana": "クラーキンナ",
+        "weight": 0.9,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -118,7 +228,17 @@
         "native": "Волконский",
         "katakana": "ボルコンスキー",
         "weight": 0.89,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Волконская",
+        "katakana": "ボルコンスカヤ",
+        "weight": 0.89,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -128,7 +248,17 @@
         "native": "Барятинский",
         "katakana": "バリャチンスキー",
         "weight": 0.88,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Барятинская",
+        "katakana": "バリャチンスカヤ",
+        "weight": 0.88,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -138,7 +268,17 @@
         "native": "Гагарин",
         "katakana": "ガガーリン",
         "weight": 0.87,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Гагарина",
+        "katakana": "ガガーリンナ",
+        "weight": 0.87,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -148,7 +288,17 @@
         "native": "Толстой",
         "katakana": "トルストイ",
         "weight": 0.86,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Толстая",
+        "katakana": "トルスタヤ",
+        "weight": 0.86,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -158,7 +308,17 @@
         "native": "Пушкин",
         "katakana": "プーシキン",
         "weight": 0.85,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Пушкина",
+        "katakana": "プーシキンナ",
+        "weight": 0.85,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -168,7 +328,17 @@
         "native": "Лермонтов",
         "katakana": "レールモントフ",
         "weight": 0.84,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Лермонтова",
+        "katakana": "レールモントワ",
+        "weight": 0.84,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -178,7 +348,17 @@
         "native": "Фонвизин",
         "katakana": "フォンビージン",
         "weight": 0.83,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Фонвизина",
+        "katakana": "フォンビージンナ",
+        "weight": 0.83,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -188,7 +368,17 @@
         "native": "Карамзин",
         "katakana": "カラムジン",
         "weight": 0.82,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Карамзина",
+        "katakana": "カラムジンナ",
+        "weight": 0.82,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
@@ -198,7 +388,17 @@
         "native": "Державин",
         "katakana": "ジェルジャービン",
         "weight": 0.81,
-        "gender": "neutral",
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "Державина",
+        "katakana": "ジェルジャービンナ",
+        "weight": 0.81,
+        "gender": "female",
         "rarity": "rare",
         "era": [
           "classic"
