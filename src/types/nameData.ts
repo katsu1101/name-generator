@@ -33,6 +33,7 @@ export interface RegionClassData {
     class_id: string;
     name_ja: string;
     childhood_label?: string;
+    family_mode?: "required" | "optional" | "none";
     parts: NamePartsCollection;
 }
 
