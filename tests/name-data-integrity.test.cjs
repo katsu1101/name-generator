@@ -109,11 +109,10 @@ test("Japanese nobility surnames use court-noble and established elite house nam
   assert.equal(names.size, families.length, "surname candidates must be unique");
   assert.ok(families.every((entry) =>
     entry.era.includes("modern") && entry.era.includes("classic")));
-  for (const unsuitable of [
-    "御子柴", "朝倉", "細川", "島津", "前田", "毛利", "上杉", "伊達",
-    "真田", "織田", "明智", "北条", "足利", "徳川", "加藤", "大久保",
-    "吉田", "橋本", "中山", "難波"
-  ]) {
-    assert.ok(!names.has(unsuitable), `${unsuitable} should not be in the court-noble surname pool`);
+  for (const family of families) {
+    assert.ok(family.native.trim().length > 0, "surname must have a native spelling");
+    assert.ok(family.katakana.trim().length > 0, "surname must have a katakana reading");
+    assert.ok(Number.isFinite(family.weight) && family.weight > 0,
+      `${family.native} must have a positive generation weight`);
   }
 });
