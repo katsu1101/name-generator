@@ -13,22 +13,26 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_URL = "https://katsu1101.github.io/name-generator/";
-const TITLE = "階層・時代別 名前ジェネレーター";
+const TITLE = "世界人名ジェネレーター | World Name Generator";
 const DESCRIPTION =
-  "日本・アメリカ・イギリス・フランス・ドイツなど15地域から、地域・身分・性別・時代を指定して名前と幼名を生成する無料ツールです。小説やゲームのキャラクター名づくりに。";
+  "日本をはじめ世界15の国・地域から、時代・身分・性別を指定して創作向けの人名や幼名を生成。小説やゲームのキャラクターづくりに使える無料の名前ジェネレーターです。";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://katsu1101.github.io/name-generator"),
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "世界人名ジェネレーター",
+    "World Name Generator",
     "名前ジェネレーター",
-    "名前生成",
+    "人名生成",
+    "国別名前",
+    "地域別名前",
+    "歴史的人名",
     "キャラクター名",
     "幼名",
-    "階層",
     "時代",
-    "ファンタジー",
+    "身分",
     "小説",
     "ゲーム",
   ],
@@ -45,7 +49,7 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: SITE_URL,
-    siteName: TITLE,
+    siteName: "世界人名ジェネレーター",
     locale: "ja_JP",
     type: "website",
   },
@@ -63,7 +67,7 @@ export const metadata: Metadata = {
   manifest: "/name-generator/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "名前ジェネレーター",
+    title: "世界人名ジェネレーター",
     statusBarStyle: "black-translucent",
   },
   formatDetection: {
@@ -80,6 +84,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: TITLE,
+  alternateName: "World Name Generator",
   url: SITE_URL,
   description: DESCRIPTION,
   applicationCategory: "UtilitiesApplication",

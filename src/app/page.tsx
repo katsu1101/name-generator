@@ -39,11 +39,14 @@ export default function HomePage() {
       <div className="w-full max-w-4xl">
         <header className="mb-4 text-center">
           <p className="mb-2 text-[10px] font-semibold tracking-[0.45em] text-amber-200/70">
-            NAME GENERATOR
+            WORLD NAME GENERATOR
           </p>
           <h1 className="font-serif-jp text-gold-gradient text-xl font-bold tracking-[0.05em] whitespace-nowrap sm:text-[32px] sm:tracking-[0.08em]">
-            階層・時代別 名前ジェネレーター
+            世界人名ジェネレーター
           </h1>
+          <p className="mt-2 text-xs tracking-wide text-slate-300/80 sm:text-sm">
+            世界の文化と歴史から、創作に使える名前を。
+          </p>
           <div className="ornament-divider mx-auto mt-3 max-w-md" aria-hidden="true">
             <span className="ornament-diamond" />
           </div>
@@ -55,7 +58,7 @@ export default function HomePage() {
             <div>
               <label htmlFor="region" className={labelClassName}>
                 <LabelDot />
-                地域
+                国・地域
               </label>
               <select
                 id="region"
@@ -74,7 +77,7 @@ export default function HomePage() {
             <div>
               <label htmlFor="class" className={labelClassName}>
                 <LabelDot />
-                階層・身分
+                身分・階層
               </label>
               <select
                 id="class"

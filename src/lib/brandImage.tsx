@@ -102,44 +102,47 @@ export function ogImage() {
         >
           <div
             style={{
-              fontSize: 30,
-              letterSpacing: 14,
+              fontSize: 28,
+              letterSpacing: 12,
               color: MUTED,
-              marginBottom: 36,
+              marginBottom: 30,
             }}
           >
-            NAME GENERATOR
+            WORLD NAME GENERATOR
           </div>
           <div
             style={{
-              fontSize: 84,
+              fontSize: 88,
               color: GOLD_SOFT,
               fontFamily: "serif",
-              lineHeight: 1.25,
+              lineHeight: 1.3,
               textAlign: "center",
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
             }}
           >
-            <div>階層・時代別</div>
-            <div>名前ジェネレーター</div>
+            <div>世界人名</div>
+            <div>ジェネレーター</div>
           </div>
           <div
             style={{
               display: "flex",
               alignItems: "center",
               gap: 42,
-              marginTop: 42,
-              marginBottom: 36,
+              marginTop: 36,
+              marginBottom: 28,
             }}
           >
             <Diamond size={12} />
             <Diamond size={18} />
             <Diamond size={12} />
           </div>
-          <div style={{ fontSize: 34 }}>
-            地域・身分・性別・時代を指定して、名前と幼名を生成
+          <div style={{ fontSize: 32 }}>
+            国・地域 × 時代 × 身分 × 性別
+          </div>
+          <div style={{ fontSize: 22, color: MUTED, marginTop: 14 }}>
+            小説・ゲームのキャラクターづくりに
           </div>
         </div>
       </div>
