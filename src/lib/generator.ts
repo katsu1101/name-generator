@@ -215,17 +215,24 @@ export function generateNamesFromSpec(params: {
 
         const childhood = resolveChildhoodFromGiven(givenPart);
 
-        const native = pattern.template
-            .replace("{family}", familyNative)
-            .replace("{given}", resolvedGiven.native)
-            .replace(/\s+/g, " ")
-            .trim();
+        const templateValues = {
+            family: familyNative,
+            given: resolvedGiven.native,
+            childhood_name: childhood?.native ?? resolvedGiven.native,
+        };
+        const katakanaTemplateValues = {
+            family: familyKatakana,
+            given: resolvedGiven.katakana,
+            childhood_name: childhood?.katakana ?? resolvedGiven.katakana,
+        };
+        const renderTemplate = (template: string, values: Record<string, string>) =>
+            template
+                .replace(/\{([^}]+)\}/g, (_, key: string) => values[key] ?? "")
+                .replace(/\s+/g, " ")
+                .trim();
 
-        const katakana = pattern.template
-            .replace("{family}", familyKatakana)
-            .replace("{given}", resolvedGiven.katakana)
-            .replace(/\s+/g, " ")
-            .trim();
+        const native = renderTemplate(pattern.template, templateValues);
+        const katakana = renderTemplate(pattern.template, katakanaTemplateValues);
 
         if (native && !generatedNames.has(native)) {
             generatedNames.add(native);
