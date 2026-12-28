@@ -85,3 +85,16 @@ test("Japanese fictional royalty uses invented personal names and fictional cour
     "雅仁", "尊治", "額田部", "鸕野讚良", "氷高"
   ].includes(entry.native)), "real imperial names must not be included as generated candidates");
 });
+
+
+test("non-Japanese royalty candidates do not use real dynastic houses as personal surnames", () => {
+  const regions = ["de", "eg", "en_gb", "es", "fr", "id", "ie", "in", "it", "nordic", "ru", "th", "vn"];
+  for (const region of regions) {
+    const data = JSON.parse(fs.readFileSync(
+      path.join(dataRoot, region, "royalty.json"), "utf8"));
+    assert.equal(data.family_mode, "none",
+      `${region}/royalty.json must not attach a historical dynasty as a generated surname`);
+    assert.deepEqual(data.parts.family, [],
+      `${region}/royalty.json must not contain dynastic labels in the family pool`);
+  }
+});
