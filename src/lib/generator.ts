@@ -35,8 +35,8 @@ function filterByCriteria<T extends { gender?: string; era?: string[] }>(
         if (gender && gender !== "any" && item.gender && item.gender !== "neutral") {
             if (item.gender !== gender) return false;
         }
-        if (era && era !== "any" && item.era && item.era.length > 0) {
-            if (!item.era.includes(era)) return false;
+        if (era && era !== "any" && !item.era?.includes(era)) {
+            return false;
         }
         return true;
     });
