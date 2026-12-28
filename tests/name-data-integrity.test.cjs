@@ -52,7 +52,7 @@ test("name templates use only supported placeholders", () => {
   const supported = new Set(["family", "given", "childhood_name"]);
   for (const group of patterns) {
     for (const pattern of group.patterns) {
-      const placeholders = [...pattern.template.matchAll(/\\{([^}]+)\\}/g)].map((match) => match[1]);
+      const placeholders = [...pattern.template.matchAll(/\{([^}]+)\}/g)].map((match) => match[1]);
       for (const placeholder of placeholders) {
         assert.ok(supported.has(placeholder),
           `${group.regionId}/${pattern.id} uses unsupported placeholder ${placeholder}`);
