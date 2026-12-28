@@ -32,6 +32,8 @@ export interface RegionClassData {
     region_id: string;
     class_id: string;
     name_ja: string;
+    childhood_label?: string;
+    family_mode?: "required" | "optional" | "none";
     parts: NamePartsCollection;
 }
 
@@ -60,4 +62,5 @@ export interface GeneratedNameResult {
         native: string;
         katakana?: string;
     };
+    childhoodLabel?: string;
 }

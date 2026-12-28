@@ -1,215 +1,14 @@
 {
   "region_id": "th",
   "class_id": "royalty",
-  "name_ja": "王族",
+  "name_ja": "王族（架空人物向け）",
   "parts": {
-    "family": [
-      {
-        "native": "จักรี",
-        "katakana": "ジャクリー",
-        "weight": 1.0,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "มหิดล",
-        "katakana": "マヒドン",
-        "weight": 0.99,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ยุคล",
-        "katakana": "ユコン",
-        "weight": 0.98,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "รังสิต",
-        "katakana": "ランシット",
-        "weight": 0.97,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "กิติยากร",
-        "katakana": "キティヤーコーン",
-        "weight": 0.96,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "สวัสดิวัตน",
-        "katakana": "サワッティワット",
-        "weight": 0.95,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "จุฑาธุช",
-        "katakana": "チュターティット",
-        "weight": 0.94,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ภาณุพันธุ์",
-        "katakana": "パーヌパン",
-        "weight": 0.93,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "เทวกุล",
-        "katakana": "テーワクン",
-        "weight": 0.92,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ดิศกุล",
-        "katakana": "ディッサクン",
-        "weight": 0.91,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ชุมพล",
-        "katakana": "チュムポン",
-        "weight": 0.9,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "โสณกุล",
-        "katakana": "ソーナクン",
-        "weight": 0.89,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "วรวรรณ",
-        "katakana": "ワラワン",
-        "weight": 0.88,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "กฤดากร",
-        "katakana": "クリダーコーン",
-        "weight": 0.87,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "นวรัตน",
-        "katakana": "ナワラット",
-        "weight": 0.86,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "เกษมสันต์",
-        "katakana": "カセームサン",
-        "weight": 0.85,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ปราโมช",
-        "katakana": "プラーモート",
-        "weight": 0.84,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "ศุภมิตร",
-        "katakana": "スッパミット",
-        "weight": 0.83,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "อิศรางกูร",
-        "katakana": "イツサラーンクーン",
-        "weight": 0.82,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      },
-      {
-        "native": "บุนนาค",
-        "katakana": "ブンナーク",
-        "weight": 0.81,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ]
-      }
-    ],
+    "family": [],
     "given": [
       {
         "native": "สิรินธร",
         "katakana": "シリントーン",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "female",
         "rarity": "rare",
         "era": [
@@ -219,14 +18,14 @@
           {
             "native": "สิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "สิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -243,14 +42,14 @@
           {
             "native": "สิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "สิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -267,14 +66,14 @@
           {
             "native": "อุบล",
             "katakana": "ウボン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "อุบล",
             "katakana": "ウボン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -291,14 +90,14 @@
           {
             "native": "จุฬา",
             "katakana": "チュラー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "จุฬา",
             "katakana": "チュラー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -315,14 +114,14 @@
           {
             "native": "โสม",
             "katakana": "ソーム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "โสม",
             "katakana": "ソーム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -339,14 +138,14 @@
           {
             "native": "รัศมิ์",
             "katakana": "ラット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "รัศมิ์",
             "katakana": "ラット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -363,14 +162,14 @@
           {
             "native": "พัชร",
             "katakana": "パッチャラ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "พัชร",
             "katakana": "パッチャラ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -387,14 +186,14 @@
           {
             "native": "รำไพ",
             "katakana": "ラムパイ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "รำไพ",
             "katakana": "ラムパイ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -411,14 +210,14 @@
           {
             "native": "สุทธิ",
             "katakana": "スッティ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "สุทธิ",
             "katakana": "スッティ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -435,14 +234,14 @@
           {
             "native": "ศรี",
             "katakana": "シー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ศรี",
             "katakana": "シー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -459,14 +258,14 @@
           {
             "native": "สว่าง",
             "katakana": "サワーン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "สว่าง",
             "katakana": "サワーン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -483,14 +282,14 @@
           {
             "native": "เพ็ญ",
             "katakana": "ペン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "เพ็ญ",
             "katakana": "ペン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -507,14 +306,14 @@
           {
             "native": "ฉัตร",
             "katakana": "シャット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ฉัตร",
             "katakana": "シャット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -531,14 +330,14 @@
           {
             "native": "อร",
             "katakana": "オン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "อร",
             "katakana": "オン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -555,14 +354,14 @@
           {
             "native": "จิตร",
             "katakana": "ジット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "จิตร",
             "katakana": "ジット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -579,21 +378,21 @@
           {
             "native": "มณี",
             "katakana": "マニー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "มณี",
             "katakana": "マニー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
       {
         "native": "มหาวชิราลงกรณ",
         "katakana": "マハーワチラーロンコーン",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "male",
         "rarity": "rare",
         "era": [
@@ -603,14 +402,14 @@
           {
             "native": "วชิร",
             "katakana": "ワチラ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "วชิร",
             "katakana": "ワチラ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -627,14 +426,14 @@
           {
             "native": "วชิร",
             "katakana": "ワチラ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "วชิร",
             "katakana": "ワチラ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -651,14 +450,14 @@
           {
             "native": "ภูมิ",
             "katakana": "プーミ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ภูมิ",
             "katakana": "プーミ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -675,14 +474,14 @@
           {
             "native": "อานันท์",
             "katakana": "アーナン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "อานันท์",
             "katakana": "アーナン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -699,14 +498,14 @@
           {
             "native": "จุฬา",
             "katakana": "チュラー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "จุฬา",
             "katakana": "チュラー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -723,14 +522,14 @@
           {
             "native": "มงกุฎ",
             "katakana": "モンクット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "มงกุฎ",
             "katakana": "モンクット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -747,14 +546,14 @@
           {
             "native": "ปก",
             "katakana": "ポック",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ปก",
             "katakana": "ポック",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -771,14 +570,14 @@
           {
             "native": "ที",
             "katakana": "ティー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ที",
             "katakana": "ティー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -795,14 +594,14 @@
           {
             "native": "อดุล",
             "katakana": "アドゥン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "อดุล",
             "katakana": "アドゥン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -819,86 +618,14 @@
           {
             "native": "บริ",
             "katakana": "ボリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "บริ",
             "katakana": "ボリ",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "รังสิต",
-        "katakana": "ランシット",
-        "weight": 0.9,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "รัง",
-            "katakana": "ラン",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "รัง",
-            "katakana": "ラン",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "ยุคล",
-        "katakana": "ユコン",
-        "weight": 0.89,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "ยุ",
-            "katakana": "ユ",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "ยุ",
-            "katakana": "ユ",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "มหิดล",
-        "katakana": "マヒドン",
-        "weight": 0.88,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "หิด",
-            "katakana": "ヒット",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "หิด",
-            "katakana": "ヒット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -915,14 +642,14 @@
           {
             "native": "ชย",
             "katakana": "チャヤ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ชย",
             "katakana": "チャヤ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -939,14 +666,14 @@
           {
             "native": "ภาณุ",
             "katakana": "パーヌ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ภาณุ",
             "katakana": "パーヌ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -963,17 +690,18 @@
           {
             "native": "ศิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "ศิริ",
             "katakana": "シリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       }
     ]
-  }
+  },
+  "family_mode": "none"
 }

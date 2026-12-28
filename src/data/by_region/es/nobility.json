@@ -5,9 +5,9 @@
   "parts": {
     "family": [
       {
-        "native": "Alba",
-        "katakana": "アルバ",
-        "weight": 1.0,
+        "native": "García",
+        "katakana": "ガルシア",
+        "weight": 1,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -15,8 +15,8 @@
         ]
       },
       {
-        "native": "Medinaceli",
-        "katakana": "メディナセリ",
+        "native": "Rodríguez",
+        "katakana": "ロドリゲス",
         "weight": 0.99,
         "gender": "neutral",
         "rarity": "rare",
@@ -25,8 +25,8 @@
         ]
       },
       {
-        "native": "Osuna",
-        "katakana": "オスーナ",
+        "native": "González",
+        "katakana": "ゴンサレス",
         "weight": 0.98,
         "gender": "neutral",
         "rarity": "rare",
@@ -35,8 +35,8 @@
         ]
       },
       {
-        "native": "Infantado",
-        "katakana": "インファンタード",
+        "native": "Fernández",
+        "katakana": "フェルナンデス",
         "weight": 0.97,
         "gender": "neutral",
         "rarity": "rare",
@@ -45,8 +45,8 @@
         ]
       },
       {
-        "native": "Frías",
-        "katakana": "フリアス",
+        "native": "López",
+        "katakana": "ロペス",
         "weight": 0.96,
         "gender": "neutral",
         "rarity": "rare",
@@ -55,8 +55,8 @@
         ]
       },
       {
-        "native": "Alba-de-Tormes",
-        "katakana": "アルバ・デ・トルメス",
+        "native": "Martínez",
+        "katakana": "マルティネス",
         "weight": 0.95,
         "gender": "neutral",
         "rarity": "rare",
@@ -65,8 +65,8 @@
         ]
       },
       {
-        "native": "Lerma",
-        "katakana": "レルマ",
+        "native": "Sánchez",
+        "katakana": "サンチェス",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "rare",
@@ -75,9 +75,9 @@
         ]
       },
       {
-        "native": "Uceda",
-        "katakana": "ウセダ",
-        "weight": 0.93,
+        "native": "Pérez",
+        "katakana": "ペレス",
+        "weight": 0.9299999999999999,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -85,8 +85,8 @@
         ]
       },
       {
-        "native": "Olivares",
-        "katakana": "オリバーレス",
+        "native": "Gómez",
+        "katakana": "ゴメス",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "rare",
@@ -95,8 +95,8 @@
         ]
       },
       {
-        "native": "Arcos",
-        "katakana": "アルコス",
+        "native": "Martín",
+        "katakana": "マルティン",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "rare",
@@ -105,8 +105,8 @@
         ]
       },
       {
-        "native": "Béjar",
-        "katakana": "ベハール",
+        "native": "Jiménez",
+        "katakana": "ヒメネス",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "rare",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "Benavente",
-        "katakana": "ベナベンテ",
+        "native": "Ruiz",
+        "katakana": "ルイス",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "rare",
@@ -125,8 +125,8 @@
         ]
       },
       {
-        "native": "Gandía",
-        "katakana": "ガンディア",
+        "native": "Hernández",
+        "katakana": "エルナンデス",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "rare",
@@ -135,8 +135,8 @@
         ]
       },
       {
-        "native": "Hijar",
-        "katakana": "イハール",
+        "native": "Díaz",
+        "katakana": "ディアス",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "rare",
@@ -145,8 +145,8 @@
         ]
       },
       {
-        "native": "Maqueda",
-        "katakana": "マケーダ",
+        "native": "Moreno",
+        "katakana": "モレノ",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "rare",
@@ -155,8 +155,8 @@
         ]
       },
       {
-        "native": "Nájera",
-        "katakana": "ナヘラ",
+        "native": "Muñoz",
+        "katakana": "ムニョス",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "rare",
@@ -165,8 +165,8 @@
         ]
       },
       {
-        "native": "Peñaranda",
-        "katakana": "ペニャランダ",
+        "native": "Álvarez",
+        "katakana": "アルバレス",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "rare",
@@ -175,8 +175,8 @@
         ]
       },
       {
-        "native": "Santa-Cruz",
-        "katakana": "サンタ・クルス",
+        "native": "Romero",
+        "katakana": "ロメロ",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "rare",
@@ -185,9 +185,9 @@
         ]
       },
       {
-        "native": "Villahermosa",
-        "katakana": "ビジャエルモーサ",
-        "weight": 0.82,
+        "native": "Alonso",
+        "katakana": "アロンソ",
+        "weight": 0.8200000000000001,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -195,8 +195,8 @@
         ]
       },
       {
-        "native": "Fernán-Núñez",
-        "katakana": "フェルナン・ヌニェス",
+        "native": "Gutiérrez",
+        "katakana": "グティエレス",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "rare",
@@ -209,7 +209,7 @@
       {
         "native": "Cayetana",
         "katakana": "カジェターナ",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "female",
         "rarity": "rare",
         "era": [
@@ -219,14 +219,14 @@
           {
             "native": "Caye",
             "katakana": "カジェ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Caye",
             "katakana": "カジェ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -243,14 +243,14 @@
           {
             "native": "Euge",
             "katakana": "エウヘ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Euge",
             "katakana": "エウヘ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -267,14 +267,14 @@
           {
             "native": "Roci",
             "katakana": "ロシ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Roci",
             "katakana": "ロシ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -291,14 +291,14 @@
           {
             "native": "Carmela",
             "katakana": "カルメラ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Carmela",
             "katakana": "カルメラ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -315,14 +315,14 @@
           {
             "native": "Pili",
             "katakana": "ピリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Pili",
             "katakana": "ピリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -339,14 +339,14 @@
           {
             "native": "Merche",
             "katakana": "メルチェ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Merche",
             "katakana": "メルチェ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -363,14 +363,14 @@
           {
             "native": "Espe",
             "katakana": "エスペ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Espe",
             "katakana": "エスペ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -387,14 +387,14 @@
           {
             "native": "Concha",
             "katakana": "コンチャ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Concha",
             "katakana": "コンチャ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -411,14 +411,14 @@
           {
             "native": "Charo",
             "katakana": "チャロ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Charo",
             "katakana": "チャロ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -435,14 +435,14 @@
           {
             "native": "Lola",
             "katakana": "ロラ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Lola",
             "katakana": "ロラ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -459,14 +459,14 @@
           {
             "native": "Isa",
             "katakana": "イサ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Isa",
             "katakana": "イサ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -483,14 +483,14 @@
           {
             "native": "Fer",
             "katakana": "フェル",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Fer",
             "katakana": "フェル",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -507,14 +507,14 @@
           {
             "native": "Luisita",
             "katakana": "ルイシータ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Luisita",
             "katakana": "ルイシータ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -531,14 +531,14 @@
           {
             "native": "Anita",
             "katakana": "アニータ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Anita",
             "katakana": "アニータ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -555,14 +555,14 @@
           {
             "native": "Mari",
             "katakana": "マリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Mari",
             "katakana": "マリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -579,21 +579,21 @@
           {
             "native": "Tere",
             "katakana": "テレ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tere",
             "katakana": "テレ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
       {
         "native": "Fernando",
         "katakana": "フェルナンド",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "male",
         "rarity": "rare",
         "era": [
@@ -603,14 +603,14 @@
           {
             "native": "Fer",
             "katakana": "フェル",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Fer",
             "katakana": "フェル",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -627,14 +627,14 @@
           {
             "native": "Carlitos",
             "katakana": "カルリートス",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Carlitos",
             "katakana": "カルリートス",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -651,14 +651,14 @@
           {
             "native": "Luisito",
             "katakana": "ルイシート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Luisito",
             "katakana": "ルイシート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -675,14 +675,14 @@
           {
             "native": "Alvarito",
             "katakana": "アルバリート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Alvarito",
             "katakana": "アルバリート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -699,14 +699,14 @@
           {
             "native": "Iñiguito",
             "katakana": "イニギート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Iñiguito",
             "katakana": "イニギート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -723,14 +723,14 @@
           {
             "native": "Rodri",
             "katakana": "ロドリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Rodri",
             "katakana": "ロドリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -747,14 +747,14 @@
           {
             "native": "Perico",
             "katakana": "ペリコ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Perico",
             "katakana": "ペリコ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -771,14 +771,14 @@
           {
             "native": "Juanito",
             "katakana": "フアニート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Juanito",
             "katakana": "フアニート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -795,14 +795,14 @@
           {
             "native": "Paco",
             "katakana": "パコ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Paco",
             "katakana": "パコ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -819,14 +819,14 @@
           {
             "native": "Pepe",
             "katakana": "ペペ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Pepe",
             "katakana": "ペペ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -843,14 +843,14 @@
           {
             "native": "Toni",
             "katakana": "トニ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Toni",
             "katakana": "トニ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -867,14 +867,14 @@
           {
             "native": "Manolo",
             "katakana": "マノロ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Manolo",
             "katakana": "マノロ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -891,14 +891,14 @@
           {
             "native": "Quique",
             "katakana": "キケ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Quique",
             "katakana": "キケ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -915,14 +915,14 @@
           {
             "native": "Dieguito",
             "katakana": "ディエギート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Dieguito",
             "katakana": "ディエギート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -939,14 +939,14 @@
           {
             "native": "Gonza",
             "katakana": "ゴンサ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Gonza",
             "katakana": "ゴンサ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -963,14 +963,14 @@
           {
             "native": "Beltranito",
             "katakana": "ベルトラニート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Beltranito",
             "katakana": "ベルトラニート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       }

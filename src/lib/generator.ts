@@ -35,8 +35,8 @@ function filterByCriteria<T extends { gender?: string; era?: string[] }>(
         if (gender && gender !== "any" && item.gender && item.gender !== "neutral") {
             if (item.gender !== gender) return false;
         }
-        if (era && era !== "any" && item.era && item.era.length > 0) {
-            if (!item.era.includes(era)) return false;
+        if (era && era !== "any" && !item.era?.includes(era)) {
+            return false;
         }
         return true;
     });
@@ -156,7 +156,8 @@ export function generateNamesFromSpec(params: {
             targetGender,
             era
         );
-        const basePool = mergeBase
+        const canUseBasePool = mergeBase && !(key === "family" && classData?.family_mode === "none");
+        const basePool = canUseBasePool
             ? filterByCriteria(baseData.parts[key] ?? [], targetGender, era)
             : [];
         return {
@@ -215,17 +216,24 @@ export function generateNamesFromSpec(params: {
 
         const childhood = resolveChildhoodFromGiven(givenPart);
 
-        const native = pattern.template
-            .replace("{family}", familyNative)
-            .replace("{given}", resolvedGiven.native)
-            .replace(/\s+/g, " ")
-            .trim();
+        const templateValues = {
+            family: familyNative,
+            given: resolvedGiven.native,
+            childhood_name: childhood?.native ?? resolvedGiven.native,
+        };
+        const katakanaTemplateValues = {
+            family: familyKatakana,
+            given: resolvedGiven.katakana,
+            childhood_name: childhood?.katakana ?? resolvedGiven.katakana,
+        };
+        const renderTemplate = (template: string, values: Record<string, string>) =>
+            template
+                .replace(/\{([^}]+)\}/g, (_, key: string) => values[key] ?? "")
+                .replace(/\s+/g, " ")
+                .trim();
 
-        const katakana = pattern.template
-            .replace("{family}", familyKatakana)
-            .replace("{given}", resolvedGiven.katakana)
-            .replace(/\s+/g, " ")
-            .trim();
+        const native = renderTemplate(pattern.template, templateValues);
+        const katakana = renderTemplate(pattern.template, katakanaTemplateValues);
 
         if (native && !generatedNames.has(native)) {
             generatedNames.add(native);
@@ -233,6 +241,7 @@ export function generateNamesFromSpec(params: {
                 native,
                 katakana,
                 childhood,
+                childhoodLabel: classData?.childhood_label ?? "幼名",
             });
         }
     }
