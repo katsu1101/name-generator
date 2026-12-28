@@ -15,8 +15,8 @@
         ]
       },
       {
-        "native": "พระยาตาก",
-        "katakana": "プラヤーターク",
+        "native": "กิตติขจร",
+        "katakana": "キッティカチョン",
         "weight": 0.99,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -25,8 +25,8 @@
         ]
       },
       {
-        "native": "บดินทรเดชา",
-        "katakana": "ボディントラデーチャー",
+        "native": "สิงหเสนี",
+        "katakana": "シンハセーニー",
         "weight": 0.98,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -35,8 +35,8 @@
         ]
       },
       {
-        "native": "ศรีสุริโยทัย",
-        "katakana": "シースリヨータイ",
+        "native": "อภัยวงศ์",
+        "katakana": "アパイウォン",
         "weight": 0.97,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -45,8 +45,8 @@
         ]
       },
       {
-        "native": "จักรพงษ์",
-        "katakana": "ジャクパポン",
+        "native": "พหลพลพยุหเสนา",
+        "katakana": "パホンポンパユハセーナー",
         "weight": 0.96,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -55,8 +55,8 @@
         ]
       },
       {
-        "native": "นเรศวร",
-        "katakana": "ナレースワン",
+        "native": "ธนะรัชต์",
+        "katakana": "タナラット",
         "weight": 0.95,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -65,8 +65,8 @@
         ]
       },
       {
-        "native": "เอกาทศรถ",
-        "katakana": "エーカートッサロット",
+        "native": "บุรีรัมย์",
+        "katakana": "ブリーラム",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -75,8 +75,8 @@
         ]
       },
       {
-        "native": "รามคำแหง",
-        "katakana": "ラームカムヘーン",
+        "native": "จารุเสถียร",
+        "katakana": "チャルサティアン",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -85,8 +85,8 @@
         ]
       },
       {
-        "native": "มังราย",
-        "katakana": "マンラーイ",
+        "native": "ศรานุชิต",
+        "katakana": "サラーヌチット",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -95,8 +95,8 @@
         ]
       },
       {
-        "native": "งำเมือง",
-        "katakana": "ンガムムアン",
+        "native": "วณิชยฐากูร",
+        "katakana": "ワニッチャタークーン",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -105,8 +105,8 @@
         ]
       },
       {
-        "native": "พญาลิไท",
-        "katakana": "パヤーリタイ",
+        "native": "สุจริตกุล",
+        "katakana": "スチャリットクン",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "ศรีอินทราทิตย์",
-        "katakana": "シーイントラーティット",
+        "native": "เทพหัสดิน",
+        "katakana": "テープハッサディン",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -125,8 +125,8 @@
         ]
       },
       {
-        "native": "ชัยราชา",
-        "katakana": "チャイラーチャー",
+        "native": "ไกรฤกษ์",
+        "katakana": "クライルーク",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -135,8 +135,8 @@
         ]
       },
       {
-        "native": "มหาธรรมราชา",
-        "katakana": "マハータンマラーチャー",
+        "native": "ณรงค์เดช",
+        "katakana": "ナロンデート",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -145,8 +145,8 @@
         ]
       },
       {
-        "native": "อู่ทอง",
-        "katakana": "ウートーン",
+        "native": "เสนาณรงค์",
+        "katakana": "セーナーナロン",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -155,8 +155,8 @@
         ]
       },
       {
-        "native": "ขุนแผน",
-        "katakana": "クンペーン",
+        "native": "วงศ์สุวรรณ",
+        "katakana": "ウォンスワン",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -165,8 +165,8 @@
         ]
       },
       {
-        "native": "ขุนช้าง",
-        "katakana": "クンチャーン",
+        "native": "ศรีธวัช",
+        "katakana": "シータワット",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -175,8 +175,8 @@
         ]
       },
       {
-        "native": "พระลอ",
-        "katakana": "プラロー",
+        "native": "ณอยุธยา",
+        "katakana": "ナ・アユタヤー",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -185,8 +185,8 @@
         ]
       },
       {
-        "native": "สินสมุทร",
-        "katakana": "シンサムット",
+        "native": "ณสงขลา",
+        "katakana": "ナ・ソンクラー",
         "weight": 0.82,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -195,8 +195,8 @@
         ]
       },
       {
-        "native": "สุดสาคร",
-        "katakana": "スットサーコーン",
+        "native": "ณนคร",
+        "katakana": "ナ・ナコーン",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "uncommon",

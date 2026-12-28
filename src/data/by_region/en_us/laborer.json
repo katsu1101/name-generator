@@ -5,8 +5,8 @@
   "parts": {
     "family": [
       {
-        "native": "Rivers",
-        "katakana": "リバーズ",
+        "native": "Doyle",
+        "katakana": "ドイル",
         "weight": 1.0,
         "gender": "neutral",
         "rarity": "common",
@@ -15,8 +15,8 @@
         ]
       },
       {
-        "native": "Fields",
-        "katakana": "フィールズ",
+        "native": "Murphy",
+        "katakana": "マーフィー",
         "weight": 0.99,
         "gender": "neutral",
         "rarity": "common",
@@ -25,8 +25,8 @@
         ]
       },
       {
-        "native": "Brooks",
-        "katakana": "ブルックス",
+        "native": "Kelly",
+        "katakana": "ケリー",
         "weight": 0.98,
         "gender": "neutral",
         "rarity": "common",
@@ -35,8 +35,8 @@
         ]
       },
       {
-        "native": "Stones",
-        "katakana": "ストーンズ",
+        "native": "O'Brien",
+        "katakana": "オブライエン",
         "weight": 0.97,
         "gender": "neutral",
         "rarity": "common",
@@ -45,8 +45,8 @@
         ]
       },
       {
-        "native": "Woods",
-        "katakana": "ウッズ",
+        "native": "Kowalski",
+        "katakana": "コワルスキー",
         "weight": 0.96,
         "gender": "neutral",
         "rarity": "common",
@@ -55,8 +55,8 @@
         ]
       },
       {
-        "native": "Lanes",
-        "katakana": "レーンズ",
+        "native": "Novak",
+        "katakana": "ノヴァク",
         "weight": 0.95,
         "gender": "neutral",
         "rarity": "common",
@@ -65,8 +65,8 @@
         ]
       },
       {
-        "native": "Marshes",
-        "katakana": "マーシーズ",
+        "native": "Horvat",
+        "katakana": "ホルヴァート",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "common",
@@ -75,8 +75,8 @@
         ]
       },
       {
-        "native": "Reeds",
-        "katakana": "リーズ",
+        "native": "Nagy",
+        "katakana": "ナジ",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "common",
@@ -85,8 +85,8 @@
         ]
       },
       {
-        "native": "Thorns",
-        "katakana": "ソーンズ",
+        "native": "Rossi",
+        "katakana": "ロッシ",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "common",
@@ -95,8 +95,8 @@
         ]
       },
       {
-        "native": "Vales",
-        "katakana": "ベイルズ",
+        "native": "Russo",
+        "katakana": "ルッソ",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "common",
@@ -105,8 +105,8 @@
         ]
       },
       {
-        "native": "Glens",
-        "katakana": "グレンズ",
+        "native": "Greco",
+        "katakana": "グレコ",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "common",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "Heaths",
-        "katakana": "ヒース",
+        "native": "Marino",
+        "katakana": "マリーノ",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "common",
@@ -125,8 +125,8 @@
         ]
       },
       {
-        "native": "Moors",
-        "katakana": "ムーアズ",
+        "native": "Conti",
+        "katakana": "コンティ",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "common",
@@ -135,8 +135,8 @@
         ]
       },
       {
-        "native": "Dales",
-        "katakana": "デールズ",
+        "native": "Bruno",
+        "katakana": "ブルーノ",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "common",
@@ -145,8 +145,8 @@
         ]
       },
       {
-        "native": "Fords",
-        "katakana": "フォーズ",
+        "native": "Gallo",
+        "katakana": "ガッロ",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "common",
@@ -155,8 +155,8 @@
         ]
       },
       {
-        "native": "Groves",
-        "katakana": "グローブズ",
+        "native": "Leone",
+        "katakana": "レオーネ",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "common",
@@ -165,8 +165,8 @@
         ]
       },
       {
-        "native": "Holts",
-        "katakana": "ホルツ",
+        "native": "Longo",
+        "katakana": "ロンゴ",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "common",
@@ -175,8 +175,8 @@
         ]
       },
       {
-        "native": "Shaws",
-        "katakana": "ショーズ",
+        "native": "Gentile",
+        "katakana": "ジェンティーレ",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "common",
@@ -185,8 +185,8 @@
         ]
       },
       {
-        "native": "Wolds",
-        "katakana": "ウォルズ",
+        "native": "Vitale",
+        "katakana": "ヴィターレ",
         "weight": 0.82,
         "gender": "neutral",
         "rarity": "common",
@@ -195,8 +195,8 @@
         ]
       },
       {
-        "native": "Fens",
-        "katakana": "フェンズ",
+        "native": "Serra",
+        "katakana": "セッラ",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "common",

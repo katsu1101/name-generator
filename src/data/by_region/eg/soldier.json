@@ -5,8 +5,8 @@
   "parts": {
     "family": [
       {
-        "native": "الجندي",
-        "katakana": "エルゲンディー",
+        "native": "الشاذلي",
+        "katakana": "アッシャーズリー",
         "weight": 1.0,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -16,8 +16,8 @@
         ]
       },
       {
-        "native": "العسكري",
-        "katakana": "エルアスカリ",
+        "native": "الجمسي",
+        "katakana": "アルガムスィー",
         "weight": 0.99,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -27,8 +27,8 @@
         ]
       },
       {
-        "native": "الحرباوي",
-        "katakana": "エルハルバーウィー",
+        "native": "إسماعيل",
+        "katakana": "イスマーイール",
         "weight": 0.98,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -71,8 +71,8 @@
         ]
       },
       {
-        "native": "القائد",
-        "katakana": "エルカーイド",
+        "native": "رياض",
+        "katakana": "リヤード",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -82,8 +82,8 @@
         ]
       },
       {
-        "native": "الزعيم",
-        "katakana": "エルザイーム",
+        "native": "ناصر",
+        "katakana": "ナーセル",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -93,8 +93,8 @@
         ]
       },
       {
-        "native": "الضابط",
-        "katakana": "エルダーベト",
+        "native": "السادات",
+        "katakana": "アッサーダート",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -104,8 +104,8 @@
         ]
       },
       {
-        "native": "المحارب",
-        "katakana": "エルムハーレブ",
+        "native": "مبارك",
+        "katakana": "ムバーラク",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "الفارس",
-        "katakana": "エルファーレス",
+        "native": "الشريف",
+        "katakana": "アッシャリーフ",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -126,8 +126,8 @@
         ]
       },
       {
-        "native": "البطل",
-        "katakana": "エルバタル",
+        "native": "الأمين",
+        "katakana": "アルアミーン",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -148,8 +148,8 @@
         ]
       },
       {
-        "native": "النصر",
-        "katakana": "エルナスル",
+        "native": "حسين",
+        "katakana": "フサイン",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -159,8 +159,8 @@
         ]
       },
       {
-        "native": "الفتح",
-        "katakana": "エルファトフ",
+        "native": "علي",
+        "katakana": "アリー",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -170,8 +170,8 @@
         ]
       },
       {
-        "native": "الأحرار",
-        "katakana": "エルアフラール",
+        "native": "حسن",
+        "katakana": "ハサン",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -181,8 +181,8 @@
         ]
       },
       {
-        "native": "الثورة",
-        "katakana": "エルサウラ",
+        "native": "إبراهيم",
+        "katakana": "イブラーヒーム",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -192,8 +192,8 @@
         ]
       },
       {
-        "native": "الوطن",
-        "katakana": "エルワタン",
+        "native": "محمود",
+        "katakana": "マフムード",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -203,8 +203,8 @@
         ]
       },
       {
-        "native": "الجيش",
-        "katakana": "エルガイシュ",
+        "native": "مصطفى",
+        "katakana": "ムスタファー",
         "weight": 0.82,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -214,8 +214,8 @@
         ]
       },
       {
-        "native": "الدفاع",
-        "katakana": "エルディファー",
+        "native": "أحمد",
+        "katakana": "アフマド",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "uncommon",

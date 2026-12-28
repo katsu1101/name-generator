@@ -71,8 +71,8 @@
         ]
       },
       {
-        "native": "Kensington",
-        "katakana": "ケンジントン",
+        "native": "Whitney",
+        "katakana": "ホイットニー",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -82,8 +82,8 @@
         ]
       },
       {
-        "native": "Burlington",
-        "katakana": "バーリントン",
+        "native": "Lowell",
+        "katakana": "ローウェル",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -104,8 +104,8 @@
         ]
       },
       {
-        "native": "Somerset",
-        "katakana": "サマセット",
+        "native": "Cabot",
+        "katakana": "キャボット",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "Devonshire",
-        "katakana": "デボンシャー",
+        "native": "Forbes",
+        "katakana": "フォーブス",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -126,8 +126,8 @@
         ]
       },
       {
-        "native": "Bedford",
-        "katakana": "ベッドフォード",
+        "native": "Peabody",
+        "katakana": "ピーボディ",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -137,8 +137,8 @@
         ]
       },
       {
-        "native": "Norfolk",
-        "katakana": "ノーフォーク",
+        "native": "Lodge",
+        "katakana": "ロッジ",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -148,8 +148,8 @@
         ]
       },
       {
-        "native": "Suffolk",
-        "katakana": "サフォーク",
+        "native": "Roosevelt",
+        "katakana": "ルーズヴェルト",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -159,8 +159,8 @@
         ]
       },
       {
-        "native": "Essex",
-        "katakana": "エセックス",
+        "native": "Harriman",
+        "katakana": "ハリマン",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -170,8 +170,8 @@
         ]
       },
       {
-        "native": "Kent",
-        "katakana": "ケント",
+        "native": "Saltonstall",
+        "katakana": "ソルトンストール",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -181,8 +181,8 @@
         ]
       },
       {
-        "native": "Sussex",
-        "katakana": "サセックス",
+        "native": "Winthrop",
+        "katakana": "ウィンスロップ",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -192,8 +192,8 @@
         ]
       },
       {
-        "native": "Surrey",
-        "katakana": "サリー",
+        "native": "Adams",
+        "katakana": "アダムズ",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -203,8 +203,8 @@
         ]
       },
       {
-        "native": "Middlesex",
-        "katakana": "ミドルセックス",
+        "native": "Quincy",
+        "katakana": "クインシー",
         "weight": 0.82,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -214,8 +214,8 @@
         ]
       },
       {
-        "native": "Berkshire",
-        "katakana": "バークシャー",
+        "native": "Dudley",
+        "katakana": "ダドリー",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "uncommon",

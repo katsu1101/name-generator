@@ -82,8 +82,8 @@
         ]
       },
       {
-        "native": "Bakker",
-        "katakana": "バッケル",
+        "native": "Lindberg",
+        "katakana": "リンドベリ",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "common",
@@ -93,8 +93,8 @@
         ]
       },
       {
-        "native": "Møller",
-        "katakana": "メッレル",
+        "native": "Lindqvist",
+        "katakana": "リンドクヴィスト",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "common",
@@ -104,8 +104,8 @@
         ]
       },
       {
-        "native": "Schmidt",
-        "katakana": "シュミット",
+        "native": "Lindgren",
+        "katakana": "リンドグレン",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "common",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "Weber",
-        "katakana": "ヴェーバー",
+        "native": "Bergström",
+        "katakana": "ベリストレム",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "common",
@@ -126,8 +126,8 @@
         ]
       },
       {
-        "native": "Fischer",
-        "katakana": "フィッシャー",
+        "native": "Lundberg",
+        "katakana": "ルンドベリ",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "common",
@@ -137,8 +137,8 @@
         ]
       },
       {
-        "native": "Schneider",
-        "katakana": "シュナイダー",
+        "native": "Hansen",
+        "katakana": "ハンセン",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "common",
@@ -148,8 +148,8 @@
         ]
       },
       {
-        "native": "Kaufmann",
-        "katakana": "カウフマン",
+        "native": "Johansen",
+        "katakana": "ヨハンセン",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "common",
