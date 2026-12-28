@@ -98,3 +98,22 @@ test("non-Japanese royalty candidates do not use real dynastic houses as persona
       `${region}/royalty.json must not contain dynastic labels in the family pool`);
   }
 });
+
+
+test("Japanese nobility surnames use court-noble and established elite house names", () => {
+  const data = JSON.parse(fs.readFileSync(
+    path.join(dataRoot, "jp", "nobility.json"), "utf8"));
+  const families = data.parts.family;
+  const names = new Set(families.map((entry) => entry.native));
+  assert.equal(families.length, 44);
+  assert.equal(names.size, families.length, "surname candidates must be unique");
+  assert.ok(families.every((entry) =>
+    entry.era.includes("modern") && entry.era.includes("classic")));
+  for (const unsuitable of [
+    "御子柴", "朝倉", "細川", "島津", "前田", "毛利", "上杉", "伊達",
+    "真田", "織田", "明智", "北条", "足利", "徳川", "加藤", "大久保",
+    "吉田", "橋本", "中山", "難波"
+  ]) {
+    assert.ok(!names.has(unsuitable), `${unsuitable} should not be in the court-noble surname pool`);
+  }
+});
