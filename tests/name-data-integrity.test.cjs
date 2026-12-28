@@ -69,34 +69,19 @@ test("Japanese royalty data does not model a palace title as a surname", () => {
 });
 
 
-test("modern Japanese imperial names use personal names and honorific childhood titles", () => {
-  const data = JSON.parse(fs.readFileSync(
-    path.join(dataRoot, "jp", "royalty.json"), "utf8"));
-  assert.deepEqual(data.parts.family, []);
-  assert.equal(data.childhood_label, "御称号");
-  assert.deepEqual(
-    data.parts.given.filter((entry) => entry.era.includes("modern")).map((entry) => [entry.native, entry.childhood_forms?.[0]?.native]),
-    [
-      ["徳仁", "浩宮さま"],
-      ["文仁", "礼宮さま"],
-      ["愛子", "敬宮さま"],
-    ]
-  );
-  for (const entry of data.parts.given.filter((candidate) => candidate.era.includes("modern"))) {
-    assert.deepEqual(entry.era, ["modern"]);
-    assert.ok(!entry.childhood_forms?.some((form) => /ちゃん|くん/.test(form.native)),
-      `${entry.native} must not use ordinary childhood nicknames`);
-  }
-});
-
-
-test("Japanese royalty never inherits common surnames and has historical personal-name candidates", () => {
+test("Japanese fictional royalty uses invented personal names and fictional court titles", () => {
   const data = JSON.parse(fs.readFileSync(
     path.join(dataRoot, "jp", "royalty.json"), "utf8"));
   assert.equal(data.family_mode, "none");
   assert.deepEqual(data.parts.family, []);
-  assert.ok(data.parts.given.some((entry) => entry.era.includes("classic")),
-    "historical Japanese royalty must have classic-era given names");
-  assert.ok(data.parts.given.some((entry) => entry.native === "定省" && entry.era.includes("classic")));
-  assert.ok(data.parts.given.some((entry) => entry.native === "額田部" && entry.gender === "female"));
+  const modern = data.parts.given.filter((entry) => entry.era.includes("modern"));
+  const classic = data.parts.given.filter((entry) => entry.era.includes("classic"));
+  assert.equal(modern.length, 12);
+  assert.equal(classic.length, 15);
+  assert.ok(modern.every((entry) => entry.childhood_forms?.length > 0));
+  assert.ok(modern.every((entry) => entry.childhood_forms.every((form) => /宮さま$/.test(form.native))));
+  assert.ok([...modern, ...classic].every((entry) => ![
+    "徳仁", "文仁", "愛子", "山部", "安殿", "惟仁", "定省", "敦仁",
+    "雅仁", "尊治", "額田部", "鸕野讚良", "氷高"
+  ].includes(entry.native)), "real imperial names must not be included as generated candidates");
 });
