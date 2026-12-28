@@ -5,8 +5,8 @@
   "parts": {
     "family": [
       {
-        "native": "Majapahit",
-        "katakana": "マジャパヒット",
+        "native": "Sudirman",
+        "katakana": "スディルマン",
         "weight": 1.0,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -15,8 +15,8 @@
         ]
       },
       {
-        "native": "Singasari",
-        "katakana": "シンガサリ",
+        "native": "Nasution",
+        "katakana": "ナスティオン",
         "weight": 0.99,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -25,8 +25,8 @@
         ]
       },
       {
-        "native": "Kediri",
-        "katakana": "クディリ",
+        "native": "Yani",
+        "katakana": "ヤニ",
         "weight": 0.98,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -35,8 +35,8 @@
         ]
       },
       {
-        "native": "Tumapel",
-        "katakana": "トゥマペル",
+        "native": "Suprapto",
+        "katakana": "スプラプト",
         "weight": 0.97,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -45,8 +45,8 @@
         ]
       },
       {
-        "native": "Daha",
-        "katakana": "ダハ",
+        "native": "Parman",
+        "katakana": "パルマン",
         "weight": 0.96,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -55,8 +55,8 @@
         ]
       },
       {
-        "native": "Kahuripan",
-        "katakana": "カフリパン",
+        "native": "Sutoyo",
+        "katakana": "ストヨ",
         "weight": 0.95,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -65,8 +65,8 @@
         ]
       },
       {
-        "native": "Medang",
-        "katakana": "ムダン",
+        "native": "Haryono",
+        "katakana": "ハルヨノ",
         "weight": 0.94,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -75,8 +75,8 @@
         ]
       },
       {
-        "native": "Mataram",
-        "katakana": "マタラム",
+        "native": "Katamso",
+        "katakana": "カタムソ",
         "weight": 0.93,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -85,8 +85,8 @@
         ]
       },
       {
-        "native": "Demak",
-        "katakana": "デマック",
+        "native": "Sugiyono",
+        "katakana": "スギヨノ",
         "weight": 0.92,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -95,8 +95,8 @@
         ]
       },
       {
-        "native": "Pajang",
-        "katakana": "パジャン",
+        "native": "Panjaitan",
+        "katakana": "パンジャイタン",
         "weight": 0.91,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -105,8 +105,8 @@
         ]
       },
       {
-        "native": "Banten",
-        "katakana": "バンテン",
+        "native": "Simatupang",
+        "katakana": "シマトゥパン",
         "weight": 0.9,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -115,8 +115,8 @@
         ]
       },
       {
-        "native": "Cirebon",
-        "katakana": "チレボン",
+        "native": "Kawilarang",
+        "katakana": "カウィララン",
         "weight": 0.89,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -125,8 +125,8 @@
         ]
       },
       {
-        "native": "Gowa",
-        "katakana": "ゴワ",
+        "native": "Soeharto",
+        "katakana": "スハルト",
         "weight": 0.88,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -135,8 +135,8 @@
         ]
       },
       {
-        "native": "Bone",
-        "katakana": "ボネ",
+        "native": "Sarwo",
+        "katakana": "サルウォ",
         "weight": 0.87,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -145,8 +145,8 @@
         ]
       },
       {
-        "native": "Aceh",
-        "katakana": "アチェ",
+        "native": "Edhie",
+        "katakana": "エディ",
         "weight": 0.86,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -155,8 +155,8 @@
         ]
       },
       {
-        "native": "Riau",
-        "katakana": "リアウ",
+        "native": "Wibowo",
+        "katakana": "ウィボウォ",
         "weight": 0.85,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -165,8 +165,8 @@
         ]
       },
       {
-        "native": "Siak",
-        "katakana": "シアック",
+        "native": "Pranoto",
+        "katakana": "プラノト",
         "weight": 0.84,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -175,8 +175,8 @@
         ]
       },
       {
-        "native": "Banjar",
-        "katakana": "バンジャル",
+        "native": "Suryadi",
+        "katakana": "スルヤディ",
         "weight": 0.83,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -185,8 +185,8 @@
         ]
       },
       {
-        "native": "Kutai",
-        "katakana": "クタイ",
+        "native": "Hartono",
+        "katakana": "ハルトノ",
         "weight": 0.82,
         "gender": "neutral",
         "rarity": "uncommon",
@@ -195,8 +195,8 @@
         ]
       },
       {
-        "native": "Ternate",
-        "katakana": "テルナテ",
+        "native": "Wijaya",
+        "katakana": "ウィジャヤ",
         "weight": 0.81,
         "gender": "neutral",
         "rarity": "uncommon",
