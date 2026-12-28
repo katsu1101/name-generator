@@ -122,7 +122,7 @@ export default function HomePage() {
               >
                 <option value="any">指定なし</option>
                 <option value="modern">現代（modern）</option>
-                <option value="classic">古典・時代（classic）</option>
+                <option value="classic">歴史時代（classic）</option>
               </select>
             </div>
           </section>
