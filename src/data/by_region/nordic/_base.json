@@ -403,8 +403,8 @@
         ]
       },
       {
-        "native": "Korhonen",
-        "katakana": "コルホネン",
+        "native": "Sørensen",
+        "katakana": "セーレンセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -413,8 +413,8 @@
         ]
       },
       {
-        "native": "Virtanen",
-        "katakana": "ヴィルタネン",
+        "native": "Rasmussen",
+        "katakana": "ラスムッセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -423,8 +423,8 @@
         ]
       },
       {
-        "native": "Mäkinen",
-        "katakana": "マキネン",
+        "native": "Jørgensen",
+        "katakana": "ヨルゲンセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -433,8 +433,8 @@
         ]
       },
       {
-        "native": "Nieminen",
-        "katakana": "ニエミネン",
+        "native": "Petersen",
+        "katakana": "ペーターセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -443,8 +443,8 @@
         ]
       },
       {
-        "native": "Mäkelä",
-        "katakana": "マケラ",
+        "native": "Madsen",
+        "katakana": "マッセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -453,8 +453,8 @@
         ]
       },
       {
-        "native": "Hämäläinen",
-        "katakana": "ハマライネン",
+        "native": "Kristensen",
+        "katakana": "クリステンセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -463,8 +463,8 @@
         ]
       },
       {
-        "native": "Laine",
-        "katakana": "ライネ",
+        "native": "Thomsen",
+        "katakana": "トムセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -473,8 +473,8 @@
         ]
       },
       {
-        "native": "Järvinen",
-        "katakana": "ヤルヴィネン",
+        "native": "Christiansen",
+        "katakana": "クリスチャンセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -483,8 +483,8 @@
         ]
       },
       {
-        "native": "Lehtonen",
-        "katakana": "レフトネン",
+        "native": "Poulsen",
+        "katakana": "ポウルセン",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
@@ -493,8 +493,8 @@
         ]
       },
       {
-        "native": "Lehtinen",
-        "katakana": "レフティネン",
+        "native": "Møller",
+        "katakana": "メラー",
         "weight": 0.6,
         "gender": "neutral",
         "rarity": "common",
