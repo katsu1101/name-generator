@@ -240,6 +240,7 @@ export function generateNamesFromSpec(params: {
                 native,
                 katakana,
                 childhood,
+                childhoodLabel: classData?.childhood_label ?? "幼名",
             });
         }
     }
