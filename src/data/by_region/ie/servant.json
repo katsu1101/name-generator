@@ -3,233 +3,12 @@
   "class_id": "servant",
   "name_ja": "使用人",
   "parts": {
-    "family": [
-      {
-        "native": "Doyle",
-        "katakana": "ドイル",
-        "weight": 1.0,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Brennan",
-        "katakana": "ブレナン",
-        "weight": 0.99,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Byrne",
-        "katakana": "バーン",
-        "weight": 0.98,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Murphy",
-        "katakana": "マーフィー",
-        "weight": 0.97,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Kelly",
-        "katakana": "ケリー",
-        "weight": 0.96,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Ryan",
-        "katakana": "ライアン",
-        "weight": 0.95,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Walsh",
-        "katakana": "ウォルシュ",
-        "weight": 0.94,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Collins",
-        "katakana": "コリンズ",
-        "weight": 0.93,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Daly",
-        "katakana": "デイリー",
-        "weight": 0.92,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Nolan",
-        "katakana": "ノーラン",
-        "weight": 0.91,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Flynn",
-        "katakana": "フリン",
-        "weight": 0.9,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Duffy",
-        "katakana": "ダフィー",
-        "weight": 0.89,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Boyle",
-        "katakana": "ボイル",
-        "weight": 0.88,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "White",
-        "katakana": "ホワイト",
-        "weight": 0.87,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Murray",
-        "katakana": "マレー",
-        "weight": 0.86,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Quinn",
-        "katakana": "クイン",
-        "weight": 0.85,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Moore",
-        "katakana": "ムーア",
-        "weight": 0.84,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Lynch",
-        "katakana": "リンチ",
-        "weight": 0.83,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Kennedy",
-        "katakana": "ケネディ",
-        "weight": 0.82,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Burke",
-        "katakana": "バーク",
-        "weight": 0.81,
-        "gender": "neutral",
-        "rarity": "uncommon",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      }
-    ],
+    "family": [],
     "given": [
       {
         "native": "Bridget",
         "katakana": "ブリジット",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "female",
         "rarity": "uncommon",
         "era": [
@@ -240,14 +19,14 @@
           {
             "native": "Bridie",
             "katakana": "ブライジー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Bridie",
             "katakana": "ブライジー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -265,14 +44,14 @@
           {
             "native": "Molly",
             "katakana": "モリー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Molly",
             "katakana": "モリー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -290,14 +69,14 @@
           {
             "native": "Norie",
             "katakana": "ノーリー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Norie",
             "katakana": "ノーリー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -315,14 +94,14 @@
           {
             "native": "Ann",
             "katakana": "アン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ann",
             "katakana": "アン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -340,14 +119,14 @@
           {
             "native": "Kate",
             "katakana": "ケイト",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Kate",
             "katakana": "ケイト",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -365,14 +144,14 @@
           {
             "native": "Mags",
             "katakana": "マグズ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Mags",
             "katakana": "マグズ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -390,14 +169,14 @@
           {
             "native": "Nell",
             "katakana": "ネル",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Nell",
             "katakana": "ネル",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -415,14 +194,14 @@
           {
             "native": "Nellie",
             "katakana": "ネリー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Nellie",
             "katakana": "ネリー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -440,14 +219,14 @@
           {
             "native": "Aggie",
             "katakana": "アギー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Aggie",
             "katakana": "アギー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -465,14 +244,14 @@
           {
             "native": "Jo",
             "katakana": "ジョー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Jo",
             "katakana": "ジョー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -490,14 +269,14 @@
           {
             "native": "Tessie",
             "katakana": "テッシー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tessie",
             "katakana": "テッシー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -515,14 +294,14 @@
           {
             "native": "Win",
             "katakana": "ウィン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Win",
             "katakana": "ウィン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -540,14 +319,14 @@
           {
             "native": "Bride",
             "katakana": "ブライド",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Bride",
             "katakana": "ブライド",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -565,14 +344,14 @@
           {
             "native": "Mame",
             "katakana": "メイム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Mame",
             "katakana": "メイム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -590,14 +369,14 @@
           {
             "native": "Peg",
             "katakana": "ペグ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Peg",
             "katakana": "ペグ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -615,21 +394,21 @@
           {
             "native": "Sal",
             "katakana": "サル",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Sal",
             "katakana": "サル",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
       {
         "native": "Patrick",
         "katakana": "パトリック",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "male",
         "rarity": "uncommon",
         "era": [
@@ -640,14 +419,14 @@
           {
             "native": "Pat",
             "katakana": "パット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Pat",
             "katakana": "パット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -665,14 +444,14 @@
           {
             "native": "Mick",
             "katakana": "ミック",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Mick",
             "katakana": "ミック",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -690,14 +469,14 @@
           {
             "native": "Jim",
             "katakana": "ジム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Jim",
             "katakana": "ジム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -715,14 +494,14 @@
           {
             "native": "Jack",
             "katakana": "ジャック",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Jack",
             "katakana": "ジャック",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -740,14 +519,14 @@
           {
             "native": "Tom",
             "katakana": "トム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tom",
             "katakana": "トム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -765,14 +544,14 @@
           {
             "native": "Dan",
             "katakana": "ダン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Dan",
             "katakana": "ダン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -790,14 +569,14 @@
           {
             "native": "Joe",
             "katakana": "ジョー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Joe",
             "katakana": "ジョー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -815,14 +594,14 @@
           {
             "native": "Ted",
             "katakana": "テッド",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ted",
             "katakana": "テッド",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -840,14 +619,14 @@
           {
             "native": "Bill",
             "katakana": "ビル",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Bill",
             "katakana": "ビル",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -865,14 +644,14 @@
           {
             "native": "Frank",
             "katakana": "フランク",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Frank",
             "katakana": "フランク",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -890,14 +669,14 @@
           {
             "native": "Georgie",
             "katakana": "ジョージー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Georgie",
             "katakana": "ジョージー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -915,14 +694,14 @@
           {
             "native": "Charlie",
             "katakana": "チャーリー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Charlie",
             "katakana": "チャーリー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -940,14 +719,14 @@
           {
             "native": "Harry",
             "katakana": "ハリー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Harry",
             "katakana": "ハリー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -965,14 +744,14 @@
           {
             "native": "Pete",
             "katakana": "ピート",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Pete",
             "katakana": "ピート",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -990,14 +769,14 @@
           {
             "native": "Dave",
             "katakana": "デイヴ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Dave",
             "katakana": "デイヴ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -1015,17 +794,18 @@
           {
             "native": "Bob",
             "katakana": "ボブ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Bob",
             "katakana": "ボブ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       }
     ]
-  }
+  },
+  "family_mode": "none"
 }
