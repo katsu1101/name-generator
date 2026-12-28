@@ -4,6 +4,7 @@ import { REGIONS, NO_CLASS_ID } from "@/lib/generator";
 import { Gender } from "@/types/nameData";
 import { useNameGenerator } from "@/hooks/useNameGenerator";
 import { NameResultList } from "@/components/NameResultList";
+import { InstallPrompt } from "@/components/InstallPrompt";
 
 const labelClassName =
   "mb-1.5 flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] text-slate-300/90";
@@ -166,6 +167,8 @@ export default function HomePage() {
           </section>
 
           <NameResultList results={results} />
+
+          <InstallPrompt />
         </div>
       </div>
     </main>

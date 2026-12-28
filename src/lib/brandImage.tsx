@@ -150,3 +150,121 @@ export function ogImage() {
     { width: 1200, height: 630 }
   );
 }
+
+const SAMPLE_NAMES = [
+  { native: "佐藤 葵", katakana: "サトウ アオイ" },
+  { native: "Emma Larsson", katakana: "エマ・ラーソン" },
+  { native: "Иванова Анна", katakana: "イワノワ・アンナ" },
+  { native: "Camille Moreau", katakana: "カミーユ・モロー" },
+];
+
+export function screenshotImage(width: number, height: number) {
+  const narrow = height > width;
+  const scale = narrow ? width / 750 : width / 1280;
+  return new ImageResponse(
+    (
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          background:
+            "radial-gradient(circle at 85% 0%, #3b1d6e 0%, #070812 60%)",
+          color: TEXT,
+          padding: 48 * scale,
+        }}
+      >
+        <div
+          style={{
+            fontSize: 26 * scale,
+            letterSpacing: 10 * scale,
+            color: MUTED,
+            marginBottom: 24 * scale,
+          }}
+        >
+          WORLD NAME GENERATOR
+        </div>
+        <div
+          style={{
+            fontSize: (narrow ? 76 : 84) * scale,
+            color: GOLD_SOFT,
+            fontFamily: "serif",
+            lineHeight: 1.25,
+            textAlign: "center",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          <div>世界人名</div>
+          <div>ジェネレーター</div>
+        </div>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 36 * scale,
+            marginTop: 32 * scale,
+            marginBottom: 32 * scale,
+          }}
+        >
+          <Diamond size={12 * scale} />
+          <Diamond size={18 * scale} />
+          <Diamond size={12 * scale} />
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: narrow ? "column" : "row",
+            gap: 20 * scale,
+          }}
+        >
+          {SAMPLE_NAMES.map((name) => (
+            <div
+              key={name.native}
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                border: `2px solid ${GOLD}`,
+                borderRadius: 20 * scale,
+                padding: `${20 * scale}px ${28 * scale}px`,
+                background: "rgba(255,255,255,0.04)",
+              }}
+            >
+              <div style={{ fontSize: 34 * scale, fontFamily: "serif" }}>
+                {name.native}
+              </div>
+              <div
+                style={{
+                  fontSize: 20 * scale,
+                  color: MUTED,
+                  marginTop: 8 * scale,
+                }}
+              >
+                {name.katakana}
+              </div>
+            </div>
+          ))}
+        </div>
+        <div
+          style={{
+            fontSize: 28 * scale,
+            marginTop: 40 * scale,
+          }}
+        >
+          国・地域 × 時代 × 身分 × 性別
+        </div>
+        <div
+          style={{ fontSize: 22 * scale, color: MUTED, marginTop: 12 * scale }}
+        >
+          小説・ゲームのキャラクターづくりに
+        </div>
+      </div>
+    ),
+    { width, height }
+  );
+}

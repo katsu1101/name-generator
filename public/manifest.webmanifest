@@ -1,7 +1,7 @@
 {
   "name": "世界人名ジェネレーター | World Name Generator",
   "short_name": "世界人名ジェネレーター",
-  "description": "国・地域、時代、身分、性別を指定して、創作向けの人名や幼名を生成します。",
+  "description": "日本をはじめ世界15の国・地域から、時代・身分・性別を指定して創作向けの人名や幼名を生成します。小説やゲームのキャラクターづくりに使える無料の名前ジェネレーターです。",
   "lang": "ja",
   "start_url": ".",
   "scope": ".",
@@ -27,6 +27,26 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "entertainment",
+    "utilities"
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "世界人名ジェネレーター"
+    },
+    {
+      "src": "screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "世界人名ジェネレーター"
     }
   ]
 }
