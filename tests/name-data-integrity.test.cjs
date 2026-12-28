@@ -67,3 +67,23 @@ test("Japanese royalty data does not model a palace title as a surname", () => {
     path.join(dataRoot, "jp", "royalty.json"), "utf8"));
   assert.deepEqual(data.parts.family, []);
 });
+
+
+test("modern Japanese imperial names use personal names and honorific childhood titles", () => {
+  const data = JSON.parse(fs.readFileSync(
+    path.join(dataRoot, "jp", "royalty.json"), "utf8"));
+  assert.deepEqual(data.parts.family, []);
+  assert.deepEqual(
+    data.parts.given.map((entry) => [entry.native, entry.childhood_forms?.[0]?.native]),
+    [
+      ["徳仁", "浩宮さま"],
+      ["文仁", "礼宮さま"],
+      ["愛子", "敬宮さま"],
+    ]
+  );
+  for (const entry of data.parts.given) {
+    assert.deepEqual(entry.era, ["modern"]);
+    assert.ok(!entry.childhood_forms?.some((form) => /ちゃん|くん/.test(form.native)),
+      `${entry.native} must not use ordinary childhood nicknames`);
+  }
+});
