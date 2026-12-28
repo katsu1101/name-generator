@@ -35,7 +35,7 @@ export function NameResultRow({ item, index }: NameResultRowProps) {
       {childhood?.native ? (
         <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[12px]">
           <span className="rounded-full border border-amber-400/35 bg-amber-400/10 px-1.5 py-px text-[10px] font-semibold tracking-[0.15em] text-amber-200">
-            幼名
+            {item.childhoodLabel ?? "幼名"}
           </span>
           <span className="font-serif-jp font-semibold text-amber-100">
             {childhood.native}
