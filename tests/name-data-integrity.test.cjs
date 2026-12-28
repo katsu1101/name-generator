@@ -138,3 +138,22 @@ test("Japanese nobility historical personal-name entries have valid structure", 
       "personal name must have a positive generation weight");
   }
 });
+
+
+test("servant and slave classes do not generate surnames or inherit base surnames", () => {
+  for (const regionEntry of fs.readdirSync(dataRoot, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())) {
+    const regionDirectory = path.join(dataRoot, regionEntry.name);
+    for (const fileName of fs.readdirSync(regionDirectory)
+      .filter((name) => name.endsWith(".json") && !name.startsWith("_"))) {
+      const filePath = path.join(regionDirectory, fileName);
+      const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+      if (!["servant", "slave"].includes(data.class_id)) continue;
+
+      assert.equal(data.family_mode, "none",
+        `${filePath}: servant and slave classes must disable surnames`);
+      assert.deepEqual(data.parts.family, [],
+        `${filePath}: servant and slave classes must not define surname candidates`);
+    }
+  }
+});

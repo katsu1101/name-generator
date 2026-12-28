@@ -3,233 +3,12 @@
   "class_id": "servant",
   "name_ja": "使用人",
   "parts": {
-    "family": [
-      {
-        "native": "Nguyễn",
-        "katakana": "グエン",
-        "weight": 1.0,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Trần",
-        "katakana": "チャン",
-        "weight": 0.99,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Lê",
-        "katakana": "レ",
-        "weight": 0.98,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Phạm",
-        "katakana": "ファム",
-        "weight": 0.97,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Hoàng",
-        "katakana": "ホアン",
-        "weight": 0.96,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Phan",
-        "katakana": "ファン",
-        "weight": 0.95,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Vũ",
-        "katakana": "ヴー",
-        "weight": 0.94,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Võ",
-        "katakana": "ヴォ",
-        "weight": 0.93,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Đặng",
-        "katakana": "ダン",
-        "weight": 0.92,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Bùi",
-        "katakana": "ブイ",
-        "weight": 0.91,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Đỗ",
-        "katakana": "ドー",
-        "weight": 0.9,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Hồ",
-        "katakana": "ホー",
-        "weight": 0.89,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Ngô",
-        "katakana": "ゴー",
-        "weight": 0.88,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Dương",
-        "katakana": "ズオン",
-        "weight": 0.87,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Lý",
-        "katakana": "リー",
-        "weight": 0.86,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Đinh",
-        "katakana": "ディン",
-        "weight": 0.85,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Đào",
-        "katakana": "ダオ",
-        "weight": 0.84,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Đoàn",
-        "katakana": "ドアン",
-        "weight": 0.83,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Lương",
-        "katakana": "ルオン",
-        "weight": 0.82,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "Trương",
-        "katakana": "チュオン",
-        "weight": 0.81,
-        "gender": "neutral",
-        "rarity": "common",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      }
-    ],
+    "family": [],
     "given": [
       {
         "native": "Sen",
         "katakana": "セン",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "female",
         "rarity": "common",
         "era": [
@@ -240,14 +19,14 @@
           {
             "native": "Sen Sen",
             "katakana": "センセン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Sen",
             "katakana": "ベー・セン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -265,14 +44,14 @@
           {
             "native": "Nụ Nụ",
             "katakana": "ヌーヌー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Nụ",
             "katakana": "ベー・ヌー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -290,14 +69,14 @@
           {
             "native": "Tấm Tấm",
             "katakana": "タムタム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tấm",
             "katakana": "ベー・タム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -315,14 +94,14 @@
           {
             "native": "Cám Cám",
             "katakana": "カムカム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Cám",
             "katakana": "ベー・カム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -340,14 +119,14 @@
           {
             "native": "Lành Lành",
             "katakana": "ラインライン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Lành",
             "katakana": "ベー・ライン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -365,14 +144,14 @@
           {
             "native": "Hiền Hiền",
             "katakana": "ヒエンヒエン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Hiền",
             "katakana": "ベー・ヒエン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -390,14 +169,14 @@
           {
             "native": "Ngoan Ngoan",
             "katakana": "ゴアンゴアン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Ngoan",
             "katakana": "ベー・ゴアン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -415,14 +194,14 @@
           {
             "native": "Thơm Thơm",
             "katakana": "トムトム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Thơm",
             "katakana": "ベー・トム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -440,14 +219,14 @@
           {
             "native": "Nhỏ Nhỏ",
             "katakana": "ニョニョ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Nhỏ",
             "katakana": "ベー・ニョ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -465,14 +244,14 @@
           {
             "native": "Bé Bé",
             "katakana": "ベーベー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Bé",
             "katakana": "ベー・ベー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -490,14 +269,14 @@
           {
             "native": "Út Út",
             "katakana": "ウットウット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Út",
             "katakana": "ベー・ウット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -515,14 +294,14 @@
           {
             "native": "Hai Hai",
             "katakana": "ハイハイ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Hai",
             "katakana": "ベー・ハイ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -540,14 +319,14 @@
           {
             "native": "Ba Ba",
             "katakana": "バーバー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Ba",
             "katakana": "ベー・バー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -565,14 +344,14 @@
           {
             "native": "Tư Tư",
             "katakana": "トゥトゥ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tư",
             "katakana": "ベー・トゥ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -590,14 +369,14 @@
           {
             "native": "Năm Năm",
             "katakana": "ナムナム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Năm",
             "katakana": "ベー・ナム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -615,21 +394,21 @@
           {
             "native": "Sáu Sáu",
             "katakana": "サウサウ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Sáu",
             "katakana": "ベー・サウ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
       {
         "native": "Tèo",
         "katakana": "テオ",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "male",
         "rarity": "common",
         "era": [
@@ -640,14 +419,14 @@
           {
             "native": "Tèo Tèo",
             "katakana": "テオテオ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tèo",
             "katakana": "ベー・テオ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -665,14 +444,14 @@
           {
             "native": "Tí Tí",
             "katakana": "ティーティー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tí",
             "katakana": "ベー・ティー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -690,14 +469,14 @@
           {
             "native": "Cò Cò",
             "katakana": "コーコー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Cò",
             "katakana": "ベー・コー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -715,14 +494,14 @@
           {
             "native": "Bờm Bờm",
             "katakana": "ボムボム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Bờm",
             "katakana": "ベー・ボム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -740,14 +519,14 @@
           {
             "native": "Út Út",
             "katakana": "ウットウット",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Út",
             "katakana": "ベー・ウット",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -765,14 +544,14 @@
           {
             "native": "Hai Hai",
             "katakana": "ハイハイ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Hai",
             "katakana": "ベー・ハイ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -790,14 +569,14 @@
           {
             "native": "Ba Ba",
             "katakana": "バーバー",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Ba",
             "katakana": "ベー・バー",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -815,14 +594,14 @@
           {
             "native": "Tư Tư",
             "katakana": "トゥトゥ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tư",
             "katakana": "ベー・トゥ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -840,14 +619,14 @@
           {
             "native": "Năm Năm",
             "katakana": "ナムナム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Năm",
             "katakana": "ベー・ナム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -865,14 +644,14 @@
           {
             "native": "Sáu Sáu",
             "katakana": "サウサウ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Sáu",
             "katakana": "ベー・サウ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -890,14 +669,14 @@
           {
             "native": "Bảy Bảy",
             "katakana": "バイバイ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Bảy",
             "katakana": "ベー・バイ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -915,14 +694,14 @@
           {
             "native": "Tám Tám",
             "katakana": "タムタム",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Tám",
             "katakana": "ベー・タム",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -940,14 +719,14 @@
           {
             "native": "Chín Chín",
             "katakana": "チンチン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Chín",
             "katakana": "ベー・チン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -965,14 +744,14 @@
           {
             "native": "Mười Mười",
             "katakana": "ムオイムオイ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Mười",
             "katakana": "ベー・ムオイ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -990,14 +769,14 @@
           {
             "native": "Ngoan Ngoan",
             "katakana": "ゴアンゴアン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Ngoan",
             "katakana": "ベー・ゴアン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -1015,17 +794,18 @@
           {
             "native": "Hiền Hiền",
             "katakana": "ヒエンヒエン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "bé Hiền",
             "katakana": "ベー・ヒエン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       }
     ]
-  }
+  },
+  "family_mode": "none"
 }
