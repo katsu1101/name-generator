@@ -1,7 +1,7 @@
 {
   "region_id": "jp",
   "class_id": "royalty",
-  "name_ja": "皇族",
+  "name_ja": "皇族（現代）",
   "parts": {
     "family": [],
     "given": [
@@ -57,5 +57,6 @@
         ]
       }
     ]
-  }
+  },
+  "childhood_label": "御称号"
 }
