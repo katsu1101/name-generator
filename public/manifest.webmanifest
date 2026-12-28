@@ -1,7 +1,7 @@
 {
-  "name": "階層・時代別 名前ジェネレーター",
-  "short_name": "名前ジェネレーター",
-  "description": "地域・身分・性別・時代を指定して、名前と幼名を生成します。",
+  "name": "世界人名ジェネレーター | World Name Generator",
+  "short_name": "世界人名ジェネレーター",
+  "description": "国・地域、時代、身分、性別を指定して、創作向けの人名や幼名を生成します。",
   "lang": "ja",
   "start_url": ".",
   "scope": ".",
