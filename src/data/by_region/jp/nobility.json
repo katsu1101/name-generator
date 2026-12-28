@@ -403,7 +403,7 @@
       {
         "native": "中御門",
         "katakana": "ナカミカド",
-        "weight": 0.556,
+        "weight": 0.568,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -414,7 +414,7 @@
       {
         "native": "冷泉",
         "katakana": "レイゼイ",
-        "weight": 0.544,
+        "weight": 0.556,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -425,7 +425,7 @@
       {
         "native": "滋野井",
         "katakana": "シゲノイ",
-        "weight": 0.532,
+        "weight": 0.544,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -436,7 +436,7 @@
       {
         "native": "壬生",
         "katakana": "ミブ",
-        "weight": 0.52,
+        "weight": 0.532,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -447,7 +447,7 @@
       {
         "native": "倉橋",
         "katakana": "クラハシ",
-        "weight": 0.508,
+        "weight": 0.52,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -458,7 +458,7 @@
       {
         "native": "白川",
         "katakana": "シラカワ",
-        "weight": 0.496,
+        "weight": 0.508,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -469,7 +469,7 @@
       {
         "native": "高倉",
         "katakana": "タカクラ",
-        "weight": 0.484,
+        "weight": 0.496,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -480,7 +480,7 @@
       {
         "native": "土御門",
         "katakana": "ツチミカド",
-        "weight": 0.472,
+        "weight": 0.484,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -497,8 +497,7 @@
         "gender": "female",
         "rarity": "uncommon",
         "era": [
-          "modern",
-          "classic"
+          "modern"
         ],
         "casual_forms": [
           {
@@ -518,6 +517,406 @@
             "katakana": "レイカサマ",
             "weight": 0.3
           }
+        ]
+      },
+      {
+        "native": "季継",
+        "katakana": "トキツグ",
+        "weight": 0.95,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "兼季",
+        "katakana": "カネスエ",
+        "weight": 0.935,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "雅房",
+        "katakana": "マサフサ",
+        "weight": 0.92,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "公継",
+        "katakana": "キンツグ",
+        "weight": 0.905,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "定季",
+        "katakana": "サダスエ",
+        "weight": 0.89,
+        "gender": "male",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "房季",
+        "katakana": "フサスエ",
+        "weight": 0.875,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "季房",
+        "katakana": "トキフサ",
+        "weight": 0.86,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "維季",
+        "katakana": "コレトシ",
+        "weight": 0.845,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "宗季",
+        "katakana": "ムネスエ",
+        "weight": 0.83,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "季定",
+        "katakana": "スエサダ",
+        "weight": 0.815,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "兼房",
+        "katakana": "カネフサ",
+        "weight": 0.8,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "雅継",
+        "katakana": "マサツグ",
+        "weight": 0.785,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "継房",
+        "katakana": "ツグフサ",
+        "weight": 0.77,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "定房",
+        "katakana": "サダフサ",
+        "weight": 0.755,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "季忠",
+        "katakana": "トキタダ",
+        "weight": 0.74,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "公房",
+        "katakana": "キンフサ",
+        "weight": 0.725,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "季通",
+        "katakana": "トキミチ",
+        "weight": 0.71,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "兼継",
+        "katakana": "カネツグ",
+        "weight": 0.695,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "維房",
+        "katakana": "コレフサ",
+        "weight": 0.68,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "宗房",
+        "katakana": "ムネフサ",
+        "weight": 0.665,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "小夜",
+        "katakana": "サヨ",
+        "weight": 0.95,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "千歳",
+        "katakana": "チトセ",
+        "weight": 0.935,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "玉緒",
+        "katakana": "タマオ",
+        "weight": 0.92,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "佐保",
+        "katakana": "サホ",
+        "weight": 0.905,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "乙葉",
+        "katakana": "オトハ",
+        "weight": 0.89,
+        "gender": "female",
+        "rarity": "uncommon",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "綾乃",
+        "katakana": "アヤノ",
+        "weight": 0.875,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "志乃",
+        "katakana": "シノ",
+        "weight": 0.86,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "多恵",
+        "katakana": "タエ",
+        "weight": 0.845,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "千代",
+        "katakana": "チヨ",
+        "weight": 0.83,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "初音",
+        "katakana": "ハツネ",
+        "weight": 0.815,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "紫",
+        "katakana": "ムラサキ",
+        "weight": 0.8,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "菊",
+        "katakana": "キク",
+        "weight": 0.785,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "梅",
+        "katakana": "ウメ",
+        "weight": 0.77,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "松",
+        "katakana": "マツ",
+        "weight": 0.755,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "藤",
+        "katakana": "フジ",
+        "weight": 0.74,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "萩",
+        "katakana": "ハギ",
+        "weight": 0.725,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "桐",
+        "katakana": "キリ",
+        "weight": 0.71,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "桂",
+        "katakana": "カツラ",
+        "weight": 0.695,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "楓",
+        "katakana": "カエデ",
+        "weight": 0.68,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "琴",
+        "katakana": "コト",
+        "weight": 0.665,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
         ]
       }
     ],

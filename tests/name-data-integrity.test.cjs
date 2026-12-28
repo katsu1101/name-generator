@@ -98,3 +98,43 @@ test("non-Japanese royalty candidates do not use real dynastic houses as persona
       `${region}/royalty.json must not contain dynastic labels in the family pool`);
   }
 });
+
+
+test("Japanese nobility surnames use court-noble and established elite house names", () => {
+  const data = JSON.parse(fs.readFileSync(
+    path.join(dataRoot, "jp", "nobility.json"), "utf8"));
+  const families = data.parts.family;
+  const names = new Set(families.map((entry) => entry.native));
+  assert.equal(families.length, 44);
+  assert.equal(names.size, families.length, "surname candidates must be unique");
+  assert.ok(families.every((entry) =>
+    entry.era.includes("modern") && entry.era.includes("classic")));
+  for (const family of families) {
+    assert.ok(family.native.trim().length > 0, "surname must have a native spelling");
+    assert.ok(family.katakana.trim().length > 0, "surname must have a katakana reading");
+    assert.ok(Number.isFinite(family.weight) && family.weight > 0,
+      `${family.native} must have a positive generation weight`);
+  }
+});
+
+
+test("Japanese nobility historical personal-name entries have valid structure", () => {
+  const data = JSON.parse(fs.readFileSync(
+    path.join(dataRoot, "jp", "nobility.json"), "utf8"));
+  const historicalNames = data.parts.given.filter((entry) =>
+    entry.era.includes("classic"));
+
+  assert.ok(historicalNames.length > 0,
+    "historical personal-name pool must not be empty");
+
+  for (const entry of historicalNames) {
+    assert.equal(typeof entry.native, "string");
+    assert.ok(entry.native.trim().length > 0, "personal name must have a native spelling");
+    assert.equal(typeof entry.katakana, "string");
+    assert.ok(entry.katakana.trim().length > 0, "personal name must have a katakana reading");
+    assert.ok(["male", "female", "neutral"].includes(entry.gender),
+      "personal name must declare a supported gender");
+    assert.ok(Number.isFinite(entry.weight) && entry.weight > 0,
+      "personal name must have a positive generation weight");
+  }
+});
