@@ -1,7 +1,7 @@
 {
   "region_id": "jp",
   "class_id": "royalty",
-  "name_ja": "皇族（現代）",
+  "name_ja": "皇族",
   "parts": {
     "family": [],
     "given": [
@@ -55,8 +55,509 @@
             "weight": 1
           }
         ]
+      },
+      {
+        "native": "山部",
+        "katakana": "ヤマベ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "安殿",
+        "katakana": "アテ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "神野",
+        "katakana": "カミノ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "大伴",
+        "katakana": "オオトモ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "正良",
+        "katakana": "マサヨシ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "道康",
+        "katakana": "ミチヤス",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "惟仁",
+        "katakana": "コレヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "貞明",
+        "katakana": "サダアキラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "時康",
+        "katakana": "トキヤス",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "定省",
+        "katakana": "サダミ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "敦仁",
+        "katakana": "アツギミ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "寛明",
+        "katakana": "ユタアキラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "成明",
+        "katakana": "ナリアキ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "憲平",
+        "katakana": "ノリヒラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "守平",
+        "katakana": "モリヒラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "師貞",
+        "katakana": "モロサダ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "懐仁",
+        "katakana": "ヤスヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "居貞",
+        "katakana": "オキサダ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "敦成",
+        "katakana": "アツヒラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "敦良",
+        "katakana": "アツヨシ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "親仁",
+        "katakana": "チカヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "尊仁",
+        "katakana": "タカヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "貞仁",
+        "katakana": "サダヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "善仁",
+        "katakana": "ヨシヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "宗仁",
+        "katakana": "ムネヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "顕仁",
+        "katakana": "アキヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "体仁",
+        "katakana": "ナリヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "雅仁",
+        "katakana": "マサヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "守仁",
+        "katakana": "モリヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "順仁",
+        "katakana": "ノブヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "憲仁",
+        "katakana": "ノリヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "言仁",
+        "katakana": "トキヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "尊成",
+        "katakana": "タカヒラ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "為仁",
+        "katakana": "タメヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "守成",
+        "katakana": "モリナリ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "懐成",
+        "katakana": "カネナリ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "茂仁",
+        "katakana": "トヨヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "秀仁",
+        "katakana": "ヒデヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "邦仁",
+        "katakana": "クニヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "久仁",
+        "katakana": "ヒサヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "恒仁",
+        "katakana": "ツネヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "世仁",
+        "katakana": "ヨヒト",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "尊治",
+        "katakana": "タカハル",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "義良",
+        "katakana": "ノリヨシ",
+        "weight": 1,
+        "gender": "male",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "宝",
+        "katakana": "タカラ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "額田部",
+        "katakana": "ヌカタベ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "鸕野讚良",
+        "katakana": "ウノノサララ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "阿閇",
+        "katakana": "アヘ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "氷高",
+        "katakana": "ヒダカ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
+      },
+      {
+        "native": "阿倍",
+        "katakana": "アベ",
+        "weight": 1,
+        "gender": "female",
+        "rarity": "rare",
+        "era": [
+          "classic"
+        ]
       }
     ]
   },
-  "childhood_label": "御称号"
+  "childhood_label": "御称号",
+  "family_mode": "none"
 }
