@@ -88,3 +88,15 @@ test("modern Japanese imperial names use personal names and honorific childhood 
       `${entry.native} must not use ordinary childhood nicknames`);
   }
 });
+
+
+test("Japanese royalty never inherits common surnames and has historical personal-name candidates", () => {
+  const data = JSON.parse(fs.readFileSync(
+    path.join(dataRoot, "jp", "royalty.json"), "utf8"));
+  assert.equal(data.family_mode, "none");
+  assert.deepEqual(data.parts.family, []);
+  assert.ok(data.parts.given.some((entry) => entry.era.includes("classic")),
+    "historical Japanese royalty must have classic-era given names");
+  assert.ok(data.parts.given.some((entry) => entry.native === "定省" && entry.era.includes("classic")));
+  assert.ok(data.parts.given.some((entry) => entry.native === "額田部" && entry.gender === "female"));
+});
