@@ -401,17 +401,6 @@
         ]
       },
       {
-        "native": "橋本",
-        "katakana": "ハシモト",
-        "weight": 0.568,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
         "native": "中御門",
         "katakana": "ナカミカド",
         "weight": 0.556,
@@ -492,39 +481,6 @@
         "native": "土御門",
         "katakana": "ツチミカド",
         "weight": 0.472,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "清岡",
-        "katakana": "キヨオカ",
-        "weight": 0.46,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "中山",
-        "katakana": "ナカヤマ",
-        "weight": 0.448,
-        "gender": "neutral",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ]
-      },
-      {
-        "native": "難波",
-        "katakana": "ナンバ",
-        "weight": 0.436,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
