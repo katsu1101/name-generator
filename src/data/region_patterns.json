@@ -23,7 +23,7 @@
       {
         "id": "childhood_name_only",
         "label": "幼名パーツ（childhood_name）",
-        "template": "{childhood_name}",
+        "template": "{given}",
         "formType": "childhood"
       }
     ]
@@ -305,7 +305,7 @@
       {
         "id": "childhood_name_only",
         "label": "幼名パーツ（childhood_name）",
-        "template": "{childhood_name}",
+        "template": "{given}",
         "formType": "childhood"
       }
     ]
