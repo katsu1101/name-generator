@@ -7,7 +7,7 @@
       {
         "native": "Prawirodirjo",
         "katakana": "プラウィロディルジョ",
-        "weight": 1.0,
+        "weight": 1,
         "gender": "neutral",
         "rarity": "rare",
         "era": [
@@ -227,31 +227,6 @@
     ],
     "given": [
       {
-        "native": "Kartini",
-        "katakana": "カルティニ",
-        "weight": 1.0,
-        "gender": "female",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "Tini",
-            "katakana": "ティニ",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "Tini",
-            "katakana": "ティニ",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
         "native": "Kusumawardhani",
         "katakana": "クスマワルダニ",
         "weight": 0.99,
@@ -265,14 +240,14 @@
           {
             "native": "Dhani",
             "katakana": "ダニ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Dhani",
             "katakana": "ダニ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -290,14 +265,14 @@
           {
             "native": "Wati",
             "katakana": "ワティ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Wati",
             "katakana": "ワティ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -315,14 +290,14 @@
           {
             "native": "Wulan",
             "katakana": "ウラン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Wulan",
             "katakana": "ウラン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -340,14 +315,14 @@
           {
             "native": "Ndang",
             "katakana": "ンダン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ndang",
             "katakana": "ンダン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -365,14 +340,14 @@
           {
             "native": "Lastri",
             "katakana": "ラストリ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Lastri",
             "katakana": "ラストリ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -390,14 +365,14 @@
           {
             "native": "Tini",
             "katakana": "ティニ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tini",
             "katakana": "ティニ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -415,14 +390,14 @@
           {
             "native": "Yani",
             "katakana": "ヤニ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Yani",
             "katakana": "ヤニ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -440,14 +415,14 @@
           {
             "native": "Wati",
             "katakana": "ワティ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Wati",
             "katakana": "ワティ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -465,14 +440,14 @@
           {
             "native": "Tuti",
             "katakana": "トゥティ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tuti",
             "katakana": "トゥティ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -490,14 +465,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -515,14 +490,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -540,14 +515,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -565,14 +540,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -590,14 +565,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -615,89 +590,14 @@
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Ning",
             "katakana": "ニン",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "Soetomo",
-        "katakana": "ストモ",
-        "weight": 1.0,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "Tomo",
-            "katakana": "トモ",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "Tomo",
-            "katakana": "トモ",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "Wahidin",
-        "katakana": "ワヒディン",
-        "weight": 0.99,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "Din",
-            "katakana": "ディン",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "Din",
-            "katakana": "ディン",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "Tjokroaminoto",
-        "katakana": "チョクロアミノト",
-        "weight": 0.98,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "Tjokro",
-            "katakana": "チョクロ",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "Tjokro",
-            "katakana": "チョクロ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -715,14 +615,14 @@
           {
             "native": "Dirjo",
             "katakana": "ディルジョ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Dirjo",
             "katakana": "ディルジョ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -740,14 +640,14 @@
           {
             "native": "Kusumo",
             "katakana": "クスモ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Kusumo",
             "katakana": "クスモ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -765,39 +665,14 @@
           {
             "native": "Kusumo",
             "katakana": "クスモ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Kusumo",
             "katakana": "クスモ",
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "native": "Soedjatmoko",
-        "katakana": "スジャトモコ",
-        "weight": 0.94,
-        "gender": "male",
-        "rarity": "rare",
-        "era": [
-          "modern",
-          "classic"
-        ],
-        "casual_forms": [
-          {
-            "native": "Moko",
-            "katakana": "モコ",
-            "weight": 1.0
-          }
-        ],
-        "childhood_forms": [
-          {
-            "native": "Moko",
-            "katakana": "モコ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -815,14 +690,14 @@
           {
             "native": "Wiro",
             "katakana": "ウィロ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Wiro",
             "katakana": "ウィロ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -840,14 +715,14 @@
           {
             "native": "Sumo",
             "katakana": "スモ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Sumo",
             "katakana": "スモ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -865,14 +740,14 @@
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -890,14 +765,14 @@
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -915,14 +790,14 @@
           {
             "native": "Di",
             "katakana": "ディ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Di",
             "katakana": "ディ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -940,14 +815,14 @@
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Yo",
             "katakana": "ヨ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -965,14 +840,14 @@
           {
             "native": "Nu",
             "katakana": "ヌ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Nu",
             "katakana": "ヌ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -990,14 +865,14 @@
           {
             "native": "Mo",
             "katakana": "モ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Mo",
             "katakana": "モ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       },
@@ -1015,14 +890,14 @@
           {
             "native": "Tro",
             "katakana": "トロ",
-            "weight": 1.0
+            "weight": 1
           }
         ],
         "childhood_forms": [
           {
             "native": "Tro",
             "katakana": "トロ",
-            "weight": 1.0
+            "weight": 1
           }
         ]
       }
