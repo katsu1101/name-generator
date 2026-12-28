@@ -52,16 +52,25 @@ export const metadata: Metadata = {
     siteName: "世界人名ジェネレーター",
     locale: "ja_JP",
     type: "website",
+    images: [
+      {
+        url: "opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: TITLE,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
+    images: ["twitter-image.png"],
   },
   icons: {
-    icon: [{ url: "/name-generator/icon", sizes: "512x512", type: "image/png" }],
+    icon: [{ url: "/name-generator/icon.png", sizes: "512x512", type: "image/png" }],
     apple: [
-      { url: "/name-generator/apple-icon", sizes: "180x180", type: "image/png" },
+      { url: "/name-generator/apple-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   manifest: "/name-generator/manifest.webmanifest",
