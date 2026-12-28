@@ -156,7 +156,8 @@ export function generateNamesFromSpec(params: {
             targetGender,
             era
         );
-        const basePool = mergeBase
+        const canUseBasePool = mergeBase && !(key === "family" && classData?.family_mode === "none");
+        const basePool = canUseBasePool
             ? filterByCriteria(baseData.parts[key] ?? [], targetGender, era)
             : [];
         return {
