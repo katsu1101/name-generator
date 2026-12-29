@@ -31,6 +31,9 @@ export function NameResultList({ results }: NameResultListProps) {
           aria-hidden="true"
           className="h-px flex-1 bg-gradient-to-r from-amber-400/40 to-transparent"
         />
+        <span className="text-[11px] tracking-wide text-slate-400">
+          クリックでコピー
+        </span>
       </div>
       <div className="grid grid-cols-2 gap-2 sm:gap-2.5">
         {results.map((item, idx) => (

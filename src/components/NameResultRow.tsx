@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { NameWithChildhood, extractChildhood } from "@/utils/nameFormatter";
 
 type NameResultRowProps = {
@@ -9,10 +10,56 @@ type NameResultRowProps = {
 
 export function NameResultRow({ item, index }: NameResultRowProps) {
   const childhood = extractChildhood(item);
+  const [copied, setCopied] = useState(false);
+  const timerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current);
+      }
+    };
+  }, []);
+
+  const copyName = async () => {
+    const isJapanese = /[\u3040-\u30ff\u4e00-\u9fff]/.test(item.native);
+    const copyText =
+      !isJapanese && item.katakana
+        ? `${item.native}（${item.katakana}）`
+        : item.native;
+    try {
+      await navigator.clipboard.writeText(copyText);
+    } catch {
+      const textarea = document.createElement("textarea");
+      textarea.value = copyText;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand("copy");
+      document.body.removeChild(textarea);
+    }
+    setCopied(true);
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+    }
+    timerRef.current = window.setTimeout(() => setCopied(false), 1600);
+  };
 
   return (
     <article
-      className="result-card glass-inset group relative overflow-hidden rounded-xl px-3 py-2 sm:px-4 sm:py-2.5"
+      role="button"
+      tabIndex={0}
+      title="クリックでコピー"
+      aria-label={`${item.native} をコピー`}
+      onClick={copyName}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          void copyName();
+        }
+      }}
+      className="result-card glass-inset group relative cursor-pointer overflow-hidden rounded-xl px-3 py-2 transition-colors hover:border-amber-400/40 focus-visible:outline-2 focus-visible:outline-amber-400/70 sm:px-4 sm:py-2.5"
       style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}
     >
       <span
@@ -28,8 +75,15 @@ export function NameResultRow({ item, index }: NameResultRowProps) {
             {item.katakana}
           </span>
         ) : null}
-        <span className="ml-auto font-mono text-[10px] tracking-widest text-slate-500">
-          {String(index + 1).padStart(2, "0")}
+        <span
+          aria-live="polite"
+          className={`ml-auto text-[10px] tracking-widest ${
+            copied
+              ? "font-semibold text-amber-300"
+              : "font-mono text-slate-500"
+          }`}
+        >
+          {copied ? "コピーしました" : String(index + 1).padStart(2, "0")}
         </span>
       </div>
       {childhood?.native ? (
