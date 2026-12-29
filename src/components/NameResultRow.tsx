@@ -22,11 +22,16 @@ export function NameResultRow({ item, index }: NameResultRowProps) {
   }, []);
 
   const copyName = async () => {
+    const isJapanese = /[\u3040-\u30ff\u4e00-\u9fff]/.test(item.native);
+    const copyText =
+      !isJapanese && item.katakana
+        ? `${item.native}（${item.katakana}）`
+        : item.native;
     try {
-      await navigator.clipboard.writeText(item.native);
+      await navigator.clipboard.writeText(copyText);
     } catch {
       const textarea = document.createElement("textarea");
-      textarea.value = item.native;
+      textarea.value = copyText;
       textarea.style.position = "fixed";
       textarea.style.opacity = "0";
       document.body.appendChild(textarea);
