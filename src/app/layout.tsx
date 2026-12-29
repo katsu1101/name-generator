@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   creator: "katsu1101",
   alternates: {
     canonical: "/",
+    types: {
+      "text/plain": [{ url: "/name-generator/llms.txt", title: "llms.txt" }],
+    },
   },
   robots: {
     index: true,
